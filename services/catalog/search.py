@@ -205,7 +205,11 @@ def hydrate(tx, where, parameters, ranked, candidates):
 
 def rank_vector_exact(tx, where, parameters, limit, _text, vector):
     rows = exact_search(tx, where, parameters, vector, limit)
-    return hydrate(tx, where, parameters, [(r["sku"], 1 - r["distance"]) for r in rows], len(rows))
+    # Every eligible row is a candidate: search_catalog refuses to rank with missing embeddings.
+    candidates = tx.execute(
+        f"SELECT count(*) AS n FROM {FROM_ELIGIBLE} WHERE {where}", parameters
+    ).fetchone()["n"]
+    return hydrate(tx, where, parameters, [(r["sku"], 1 - r["distance"]) for r in rows], candidates)
 
 
 def _rank_hybrid(tx, where, parameters, limit, text, vector, branch):
