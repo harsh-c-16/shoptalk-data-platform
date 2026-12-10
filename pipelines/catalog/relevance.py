@@ -3,7 +3,7 @@
 The specification asks for manual labels. The team chose rules instead, so every label file names
 its source and every score repeats it; see docs/harsh/relevance_labels.md for what that limits.
 
-    python -m pipelines.catalog.relevance pool --namespace NS --out pool.csv
+    python -m pipelines.catalog.relevance pool --namespace NS --out pool.csv [--keep old.csv]
     python -m pipelines.catalog.relevance label --pool pool.csv --out labels.csv
     python -m pipelines.catalog.relevance score --namespace NS --labels labels.csv --out ndcg.json
 """
@@ -21,6 +21,7 @@ from uuid import uuid4
 
 import psycopg
 
+from pipelines.catalog.experiments import git_state
 from services.catalog.database import Database
 from services.catalog.embedding import encoder_from_environment
 from services.catalog.search import search_catalog
@@ -90,30 +91,47 @@ def run_query(db, spec, mode, namespace, top_k, encoder):
     return search_catalog(db, NoEvents(), request, _context(namespace), encoder=encoder)
 
 
-def build_pool(db, namespace, out, *, modes, encoder=None, specs=None):
-    """Union of each mode's top results, in a hash order that hides which mode found them."""
+def read_pairs(path):
+    """SKUs by query from an earlier pool or label file."""
+    pairs = {}
+    with Path(path).open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            pairs.setdefault(row["query_id"], []).append(row["sku"])
+    return pairs
+
+
+def build_pool(db, namespace, out, *, modes, encoder=None, specs=None, keep=None):
+    """Union of each mode's top results, in a hash order that hides which mode found them.
+
+    keep adds an earlier pool's SKUs by query, so pooling a new mode never drops a judged row.
+    """
     specs = specs or json.loads(QUERIES.read_text(encoding="utf-8"))["queries"]
+    keep = keep or {}
     rows = []
     for spec in specs:
-        pooled = {}
+        pooled = set(keep.get(spec["query_id"], ()))
         for mode in modes:
             response = run_query(db, spec, mode, namespace, POOL_DEPTH, encoder)
-            pooled.update({hit.sku: hit for hit in response.hits})
+            pooled.update(hit.sku for hit in response.hits)
         if not pooled:
             continue
         with db.transaction() as tx:
-            descriptions = tx.execute(
-                "SELECT sku,left(description,300) AS description FROM products "
+            found = tx.execute(
+                "SELECT sku, title, category, brand, price_minor, "
+                "left(description,300) AS description FROM products "
                 "WHERE namespace=%s AND sku = ANY(%s)",
                 (namespace, list(pooled)),
             ).fetchall()
-        text = {row["sku"]: row["description"] for row in descriptions}
+        products = {row["sku"]: row for row in found}
+        missing = sorted(pooled - products.keys())
+        if missing:
+            raise ValueError(f"{spec['query_id']}: pooled SKUs not in {namespace}: {missing}")
         intent = spec["request"]["intent"]
         constraints = {k: v for k, v in intent.items() if k != "query_text" and v is not None}
         for sku in sorted(
             pooled, key=lambda s: hashlib.sha256(f"{spec['query_id']}{s}".encode()).hexdigest()
         ):
-            hit = pooled[sku]
+            product = products[sku]
             rows.append(
                 {
                     "query_id": spec["query_id"],
@@ -121,11 +139,11 @@ def build_pool(db, namespace, out, *, modes, encoder=None, specs=None):
                     "query_text": intent["query_text"],
                     "constraints": json.dumps(constraints, sort_keys=True),
                     "sku": sku,
-                    "title": hit.title,
-                    "category": hit.category,
-                    "brand": hit.brand,
-                    "price_minor": hit.price_minor,
-                    "description": text.get(sku),
+                    "title": product["title"],
+                    "category": product["category"],
+                    "brand": product["brand"],
+                    "price_minor": product["price_minor"],
+                    "description": product["description"],
                     "label": "",
                 }
             )
@@ -239,6 +257,7 @@ def score(db, namespace, labels_path, *, modes, encoder=None, specs=None):
     )
     result = {
         "status": "MEASURED",
+        "git": git_state(),
         "label_sha256": hashlib.sha256(Path(labels_path).read_bytes()).hexdigest(),
         "label_sources": label_sources(labels_path),
         "judged_queries": len(labels),
@@ -248,19 +267,32 @@ def score(db, namespace, labels_path, *, modes, encoder=None, specs=None):
     }
     for mode in modes:
         scores, no_positive, seen, unjudged = {"dev": [], "held_out": []}, [], 0, 0
+        per_query = []
         for spec in specs:
             judged = labels.get(spec["query_id"])
             if judged is None:
                 continue
             response = run_query(db, spec, mode, namespace, 5, encoder)
             ranked = [hit.sku for hit in response.hits]
+            missed = sum(sku not in judged for sku in ranked)
             seen += len(ranked)
-            unjudged += sum(sku not in judged for sku in ranked)
+            unjudged += missed
             value = ndcg_at_5(ranked, judged)
             if value is None:
                 no_positive.append(spec["query_id"])
             else:
                 scores[spec["split"]].append((spec["query_id"], value))
+            # The ranking itself is kept, so other label files can be scored without the database.
+            per_query.append(
+                {
+                    "query_id": spec["query_id"],
+                    "split": spec["split"],
+                    "stratum": spec.get("stratum"),
+                    "ndcg_at_5": value,
+                    "unjudged": missed,
+                    "ranked": ranked,
+                }
+            )
         result["modes"][mode] = {
             split: {
                 "ndcg_at_5": mean(v for _, v in values) if values else None,
@@ -274,6 +306,7 @@ def score(db, namespace, labels_path, *, modes, encoder=None, specs=None):
             "no_positive_label_queries": no_positive,
             "returned_results": seen,
             "unjudged_results": unjudged,
+            "per_query": per_query,
         }
     return result
 
@@ -284,6 +317,8 @@ def main():
     pool = commands.add_parser("pool")
     pool.add_argument("--namespace", required=True)
     pool.add_argument("--out", required=True)
+    pool.add_argument("--keep", help="earlier pool or label file whose rows stay in the pool")
+    pool.add_argument("--modes", help="comma-separated; hybrid_ann needs the r-ann index")
     labelling = commands.add_parser("label")
     labelling.add_argument("--pool", required=True)
     labelling.add_argument("--out", required=True)
@@ -300,11 +335,16 @@ def main():
     psycopg.connect(db.url).close()
     encoder = encoder_from_environment()
     modes = ("filter_only", "lexical") + (("hybrid_exact",) if encoder else ())
+    if arguments.modes:
+        modes = tuple(arguments.modes.split(","))
     if arguments.command == "pool":
-        print(build_pool(db, arguments.namespace, arguments.out, modes=modes, encoder=encoder))
+        keep = read_pairs(arguments.keep) if arguments.keep else None
+        print(
+            build_pool(
+                db, arguments.namespace, arguments.out, modes=modes, encoder=encoder, keep=keep
+            )
+        )
     else:
-        if arguments.modes:
-            modes = tuple(arguments.modes.split(","))
         report = score(db, arguments.namespace, arguments.labels, modes=modes, encoder=encoder)
         Path(arguments.out).write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
         print(report["status"])
