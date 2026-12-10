@@ -321,7 +321,11 @@ def esci_products(products_path):
         import duckdb
 
         connection = duckdb.connect()
-        connection.execute("SET enable_progress_bar=false; SET memory_limit='1GB'")
+        # One remote row group holds every product: stream it instead of prefetching it whole.
+        connection.execute(
+            "SET enable_progress_bar=false; SET memory_limit='1GB'; SET threads=1; "
+            "SET preserve_insertion_order=false; SET disable_parquet_prefetching=true"
+        )
         if str(products_path).startswith("http"):
             connection.execute("INSTALL httpfs; LOAD httpfs")
         connection.execute("CREATE TABLE wanted (product_id VARCHAR)")
