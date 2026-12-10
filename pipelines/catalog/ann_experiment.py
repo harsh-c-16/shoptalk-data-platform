@@ -278,6 +278,31 @@ def trial(variant, repetition, specs, source, out, vector_rows, query_vectors, e
         drop_schema(schema)
 
 
+def api_latency(api):
+    """Full /v1/search latency per variant: pooled as first reported, and per repetition."""
+    api_summary = {}
+    for variant in ("R-EXACT", "R-ANN"):
+        chosen = [row for row in api if row["variant"] == variant]
+        api_summary[variant] = {}
+        for name in ("client_ms", "embedding_ms", "rank_ms"):
+            per_run = [
+                latency_summary([row[name] for row in chosen if row["repetition"] == repetition])
+                for repetition in range(1, REPETITIONS + 1)
+            ]
+            api_summary[variant][name] = {
+                # Pooled across repetitions, as first reported; the spread is per repetition.
+                **latency_summary([row[name] for row in chosen]),
+                "per_repetition": per_run,
+                **{
+                    f"{quantile}_median_of_repetitions": median(
+                        run[quantile] for run in per_run if run[quantile] is not None
+                    )
+                    for quantile in ("p50", "p95", "p99")
+                },
+            }
+    return api_summary
+
+
 def summarize(records, api, top5_by_variant, facts, manifest, query_hash):
     series = {}
     for label, chosen in (
@@ -308,13 +333,6 @@ def summarize(records, api, top5_by_variant, facts, manifest, query_hash):
                 "zero_eligible_queries": sum(r["eligible"] == 0 for r in rows),
                 "hard_filter_violations": sum(r["violations"] for r in rows),
             }
-    api_summary = {}
-    for variant in ("R-EXACT", "R-ANN"):
-        chosen = [row for row in api if row["variant"] == variant]
-        api_summary[variant] = {
-            name: latency_summary([row[name] for row in chosen])
-            for name in ("client_ms", "embedding_ms", "rank_ms")
-        }
     overlaps = []
     for repetition in range(1, REPETITIONS + 1):
         exact, ann = top5_by_variant["R-EXACT", repetition], top5_by_variant["R-ANN", repetition]
@@ -330,7 +348,7 @@ def summarize(records, api, top5_by_variant, facts, manifest, query_hash):
         "hnsw": {"m": 16, "ef_construction": 64, "iterative_scan": "strict_order"},
         "trials": facts,
         "series": series,
-        "full_search_api": api_summary,
+        "full_search_api": api_latency(api),
         "hybrid_top5_overlap_mean": mean(overlaps) if overlaps else None,
     }
 
