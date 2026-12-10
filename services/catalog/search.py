@@ -96,13 +96,13 @@ def filter_catalog(tx, intent, namespace, exclude_skus=()):
     return where, parameters, count
 
 
+def filter_only_sql(where):
+    return f"""SELECT {HIT_COLUMNS}, 0.0::float8 AS score, count(*) OVER () AS candidates
+        FROM {FROM_ELIGIBLE} WHERE {where} ORDER BY p.price_minor, p.sku LIMIT %(limit)s"""
+
+
 def rank_filter_only(tx, where, parameters, limit, _text, _vector):
-    rows = tx.execute(
-        f"""SELECT {HIT_COLUMNS}, 0.0::float8 AS score, count(*) OVER () AS candidates
-        FROM {FROM_ELIGIBLE} WHERE {where} ORDER BY p.price_minor, p.sku LIMIT %(limit)s""",
-        {**parameters, "limit": limit},
-    ).fetchall()
-    return rows
+    return tx.execute(filter_only_sql(where), {**parameters, "limit": limit}).fetchall()
 
 
 def has_terms(tx, text):
@@ -117,6 +117,15 @@ def lexical_eligibility(where):
     )"""
 
 
+def lexical_sql(where):
+    """The ranking statement; the experiments explain this same text."""
+    return f"""{lexical_eligibility(where)}
+            SELECT sku, ts_rank(search_vector, {TSQUERY})::float8 AS score,
+                   count(*) OVER () AS candidates
+            FROM eligible WHERE search_vector @@ {TSQUERY}
+            ORDER BY score DESC, sku LIMIT %(limit)s"""
+
+
 def rank_lexical(tx, where, parameters, limit, text, _vector):
     if not has_terms(tx, text):
         # Structured search without text: every eligible listing is an equal candidate.
@@ -125,14 +134,7 @@ def rank_lexical(tx, where, parameters, limit, text, _vector):
             FROM {FROM_ELIGIBLE} WHERE {where} ORDER BY p.sku LIMIT %(limit)s""",
             {**parameters, "limit": limit},
         ).fetchall()
-    rows = tx.execute(
-        f"""{lexical_eligibility(where)}
-            SELECT sku, ts_rank(search_vector, {TSQUERY})::float8 AS score,
-                   count(*) OVER () AS candidates
-            FROM eligible WHERE search_vector @@ {TSQUERY}
-            ORDER BY score DESC, sku LIMIT %(limit)s""",
-        {**parameters, "limit": limit, "text": text},
-    ).fetchall()
+    rows = tx.execute(lexical_sql(where), {**parameters, "limit": limit, "text": text}).fetchall()
     return hydrate(
         tx,
         where,

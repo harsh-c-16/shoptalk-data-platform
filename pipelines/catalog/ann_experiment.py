@@ -124,7 +124,8 @@ def facts_for(db, namespace, skus):
     with db.transaction() as tx:
         return tx.execute(
             "SELECT p.sku,p.category,p.size,p.colour,p.material,p.brand,p.price_minor,"
-            "coalesce(s.available,0) AS stock_available,p.active FROM products p "
+            "p.category_path_folded,coalesce(s.available,0) AS stock_available,p.active "
+            "FROM products p "
             "LEFT JOIN stock_projection s USING (namespace,sku) "
             "WHERE p.namespace=%s AND p.sku = ANY(%s)",
             (namespace, skus),
@@ -233,7 +234,12 @@ def trial(variant, repetition, specs, source, out, vector_rows, query_vectors, e
                     )
                     wanted = min(K, len(exact))
                     bad = sum(
-                        len(hit_violations(spec["request"]["intent"], row)) + (not row["active"])
+                        len(
+                            hit_violations(
+                                spec["request"]["intent"], row, row["category_path_folded"]
+                            )
+                        )
+                        + (not row["active"])
                         for row in facts_for(db, namespace, found)
                     )
                     records.append(
