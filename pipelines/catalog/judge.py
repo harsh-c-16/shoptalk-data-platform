@@ -235,17 +235,29 @@ def weighted_kappa(pairs, k=4):
     return None if expected == 0 else 1 - observed / expected
 
 
-def agreement(pairs, *, seed=SEED, resamples=2000):
-    """Pairs are (reference, other). Positive mean_difference means other grades higher."""
+def agreement(pairs, clusters, *, seed=SEED, resamples=2000):
+    """Pairs are (reference, other); clusters names each pair's query.
+
+    Pairs from one query are not independent, so the interval resamples whole queries.
+    Positive mean_difference means the other labeller grades higher.
+    """
     rng = random.Random(seed)
+    groups = {}
+    for pair, cluster in zip(pairs, clusters, strict=True):
+        groups.setdefault(cluster, []).append(pair)
+    names = sorted(groups)
     kappas = sorted(
         value
-        for value in (weighted_kappa([rng.choice(pairs) for _ in pairs]) for _ in range(resamples))
+        for value in (
+            weighted_kappa([p for _ in names for p in groups[rng.choice(names)]])
+            for _ in range(resamples)
+        )
         if value is not None
     )
     confusion = [[sum(a == i and b == j for a, b in pairs) for j in range(4)] for i in range(4)]
     return {
         "pairs": len(pairs),
+        "clusters": len(names),
         "weighted_kappa": weighted_kappa(pairs),
         "kappa_95_ci": [kappas[int(0.025 * len(kappas))], kappas[int(0.975 * len(kappas)) - 1]]
         if kappas
@@ -415,6 +427,7 @@ def check_esci(judge, part, sample=ESCI_SAMPLE, text_path=ESCI_TEXT):
             judged.append(
                 {
                     "example_id": row["example_id"],
+                    "query_id": row["query_id"],
                     "esci_label": row["esci_label"],
                     "human": int(row["grade"]),
                     "judge": grade,
@@ -434,7 +447,9 @@ def check_esci(judge, part, sample=ESCI_SAMPLE, text_path=ESCI_TEXT):
         "calls": calls,
         "unjudged": unjudged,
         "unsure": sum(row["unsure"] for row in judged),
-        "agreement": agreement([(row["human"], row["judge"]) for row in judged]),
+        "agreement": agreement(
+            [(row["human"], row["judge"]) for row in judged], [row["query_id"] for row in judged]
+        ),
         "rows": judged,
     }
 
@@ -480,13 +495,15 @@ def compare_labels(paths):
     names = list(labels)
     for i, first in enumerate(names):
         for second in names[i + 1 :]:
-            pairs = [
-                (grade, labels[second][query][sku])
+            both = [
+                (query, grade, labels[second][query][sku])
                 for query, judged in labels[first].items()
                 for sku, grade in judged.items()
                 if sku in labels[second].get(query, {})
             ]
-            report[f"{Path(first).name} vs {Path(second).name}"] = agreement(pairs)
+            report[f"{Path(first).name} vs {Path(second).name}"] = agreement(
+                [(a, b) for _, a, b in both], [query for query, _, _ in both]
+            )
     return report
 
 

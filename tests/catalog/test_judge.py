@@ -18,7 +18,10 @@ def test_weighted_kappa_known_values():
 
 
 def test_agreement_reports_direction_and_confusion_orientation():
-    report = judge.agreement([(3, 2), (3, 2), (0, 0), (1, 1)], resamples=50)
+    report = judge.agreement(
+        [(3, 2), (3, 2), (0, 0), (1, 1)], ["Q1", "Q1", "Q2", "Q2"], resamples=50
+    )
+    assert report["clusters"] == 2
     assert report["mean_difference"] == pytest.approx(-0.5)
     assert report["other_lower"] == 2 and report["other_higher"] == 0
     assert report["confusion_reference_rows_other_columns"][3][2] == 2
@@ -225,3 +228,14 @@ def test_recorded_answers_replay_through_the_prompts_views_writes(tmp_path):
     assert judge.label_pool(replay, pool, out)["judged"] == 3
     with out.open(encoding="utf-8", newline="") as stream:
         assert [row["label"] for row in csv.DictReader(stream)] == ["2", "1", "0", ""]
+
+
+def test_kappa_interval_resamples_whole_queries():
+    # Each query agrees perfectly. A resample may draw the same query twice, which leaves one
+    # grade only and no kappa; those draws are dropped, never scored as zero.
+    pairs = [(3, 3)] * 5 + [(0, 0)] * 5
+    report = judge.agreement(pairs, ["A"] * 5 + ["B"] * 5, resamples=200)
+    assert report["weighted_kappa"] == 1 and report["clusters"] == 2
+    assert report["kappa_95_ci"] == [1, 1]
+    with pytest.raises(ValueError):
+        judge.agreement(pairs, ["A"], resamples=10)
