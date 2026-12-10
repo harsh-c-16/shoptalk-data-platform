@@ -266,7 +266,8 @@ def score(db, namespace, labels_path, *, modes, encoder=None, specs=None):
         "modes": {},
     }
     for mode in modes:
-        scores, no_positive, seen, unjudged = {"dev": [], "held_out": []}, [], 0, 0
+        scores = {split: [] for split in dict.fromkeys(spec["split"] for spec in specs)}
+        no_positive, seen, unjudged = [], 0, 0
         per_query = []
         for spec in specs:
             judged = labels.get(spec["query_id"])
@@ -327,6 +328,8 @@ def main():
     grade.add_argument("--labels", required=True)
     grade.add_argument("--out", required=True)
     grade.add_argument("--modes", help="comma-separated; hybrid_ann needs the r-ann index")
+    for command in (pool, grade):
+        command.add_argument("--queries", default=str(QUERIES), help="query specification file")
     arguments = parser.parse_args()
     if arguments.command == "label":
         print(label_pool(arguments.pool, arguments.out))
@@ -337,15 +340,24 @@ def main():
     modes = ("filter_only", "lexical") + (("hybrid_exact",) if encoder else ())
     if arguments.modes:
         modes = tuple(arguments.modes.split(","))
+    specs = json.loads(Path(arguments.queries).read_text(encoding="utf-8"))["queries"]
     if arguments.command == "pool":
         keep = read_pairs(arguments.keep) if arguments.keep else None
         print(
             build_pool(
-                db, arguments.namespace, arguments.out, modes=modes, encoder=encoder, keep=keep
+                db,
+                arguments.namespace,
+                arguments.out,
+                modes=modes,
+                encoder=encoder,
+                specs=specs,
+                keep=keep,
             )
         )
     else:
-        report = score(db, arguments.namespace, arguments.labels, modes=modes, encoder=encoder)
+        report = score(
+            db, arguments.namespace, arguments.labels, modes=modes, encoder=encoder, specs=specs
+        )
         Path(arguments.out).write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
         print(report["status"])
 

@@ -128,3 +128,24 @@ def test_refreshed_pool_keeps_earlier_rows_and_is_stable(
         relevance.build_pool(
             db, namespace, second, modes=(), specs=specs(), keep={"D1": ["FK-GONE"]}
         )
+
+
+def test_score_reports_whatever_splits_the_query_file_names(
+    tmp_path, database_url, db, events, outbox_double
+):
+    namespace = "bench-h-" + uuid4().hex[:16]
+    import_rows(tmp_path, database_url, namespace, catalogue())
+    seed_stock(db, events.codec, namespace, ["FK-WATCH1"])
+    labels = tmp_path / "labels.csv"
+    labels.write_text("query_id,sku,label\nH1,FK-WATCH1,3\n", encoding="utf-8")
+    extra = [{**spec, "split": "extra"} for spec in specs() if spec["query_id"] == "H1"]
+    lexical = relevance.score(db, namespace, labels, modes=("lexical",), specs=extra)["modes"][
+        "lexical"
+    ]
+    assert set(lexical) - {
+        "no_positive_label_queries",
+        "returned_results",
+        "unjudged_results",
+        "per_query",
+    } == {"extra"}
+    assert lexical["extra"]["ndcg_at_5"] == pytest.approx(1.0)
