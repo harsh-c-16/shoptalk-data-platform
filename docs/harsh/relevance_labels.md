@@ -15,6 +15,22 @@ human-judged relevance would need a hand-reviewed label file.
 | Pool | 903 rows across 45 queries; the top 10 of each of `filter_only`, `lexical` and `hybrid_exact`, in a hash order that hides the mode |
 | Pool SHA-256 | `33a81b4829da600773ed9464eb9bda7a883eba17b3471545fa4ce834eb48f7e5`, reproduced byte for byte after the `deb084d` fix |
 
+## Refreshed pool (11 December 2026)
+
+The pool was rebuilt at `25ba082`, after the `vector_exact` exhaustion fix, with `hybrid_ann` added
+as a pooled mode. `--keep` holds every earlier row, so no judged row was dropped.
+
+| Item | Value |
+|---|---|
+| Pool | 945 rows across 45 queries: the 903 rows above plus 42 new ones, top 10 of `filter_only`, `lexical`, `hybrid_exact` and `hybrid_ann` |
+| Pool SHA-256 | `1e8f16f003b2b8cb680dc3554955d4298af2ec31c385010efcba045fb5b82701` (file is git-ignored; the command below rebuilds it) |
+| Labels | `contracts/data/catalog/rule_labels.csv`, the same `rules-v2`; the 903 earlier labels are unchanged |
+| `label_sha256` | `59131e0477d55adbac1f4129b8611c199477f381c7da7b2472d5e7cc6e40035d` |
+| New rows | 17 labelled 3, 1 labelled 2, 14 labelled 1, 10 labelled 0 |
+
+The same 945 rows also have **LLM-judged labels, checked against ESCI human labels (κ = 0.60)**; see
+[llm_judge.md](llm_judge.md). Those do not replace these rule labels.
+
 ## How they were made
 
 An LLM assistant drafted the rules and the key, and they are deterministic: nothing calls a model per
@@ -62,15 +78,18 @@ through the hard filters, and the experiments measured 0 violations.
   Reports show the mean with and without them.
 - **Only the first 300 characters of a description are available** to the rules, so an attribute named
   later counts as missing.
-- **`hybrid_ann` was not in the pool.** Its 7 unjudged results out of 192 count as 0.
+- **`hybrid_ann` was not in the original pool.** Its 7 unjudged results out of 192 counted as 0. The
+  refreshed pool includes it, so it now has 0 unjudged results. `vector_exact` is still not pooled:
+  45 of its 182 top-5 results are unjudged and count as 0, so its score is a lower bound.
 
 ## Regenerating
 
 ```bash
-python -m pipelines.catalog.relevance pool --namespace NS --out pool.csv
+python -m pipelines.catalog.relevance pool --namespace NS --out pool.csv \
+    --modes filter_only,lexical,hybrid_exact,hybrid_ann --keep contracts/fixtures/catalog/relevance_labels.csv
 python -m pipelines.catalog.relevance label --pool pool.csv --out labels.csv
 python -m pipelines.catalog.relevance score --namespace NS --labels labels.csv --out ndcg.json \
-    --modes filter_only,lexical,hybrid_exact,hybrid_ann
+    --modes filter_only,lexical,vector_exact,hybrid_exact,hybrid_ann
 ```
 
 `NS` must be imported and stock-seeded, with embeddings loaded for the vector modes and the `r-ann`
