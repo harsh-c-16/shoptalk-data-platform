@@ -226,6 +226,28 @@ def test_daily_quota_leaves_the_remaining_queries_blank(tmp_path):
         assert [row["label"] for row in csv.DictReader(stream)] == ["", "", "", ""]
 
 
+def test_esci_check_reports_queries_the_daily_quota_stopped(tmp_path):
+    class QuotaAfterFirst(FakeJudge):
+        calls = 0
+
+        def grade(self, query, constraints, listings):
+            self.calls += 1
+            if self.calls > 1:
+                raise judge.QuotaExhausted("fake: free-tier daily quota used up")
+            return {"model_version": "fake-v1"}, {1: (3, False, "fits")}
+
+    sample, text = tmp_path / "sample.csv", tmp_path / "text.csv"
+    sample.write_text(
+        "example_id,query_id,query,product_id,esci_label,grade,part\n"
+        "1,q1,bottle,P1,E,3,test\n2,q2,mug,P2,I,0,test\n",
+        encoding="utf-8",
+    )
+    text.write_text("product_id,title\nP1,Bottle\nP2,Lamp\n", encoding="utf-8")
+    report = judge.check_esci(QuotaAfterFirst(), "test", sample, text)
+    assert report["calls"] == 1 and report["quota_unjudged_queries"] == ["q2"]
+    assert report["agreement"]["pairs"] == 1
+
+
 def test_recorded_answers_replay_through_the_prompts_views_writes(tmp_path):
     pool = write_pool(tmp_path / "pool.csv")
     cache, views, out = tmp_path / "answers.jsonl", tmp_path / "views.jsonl", tmp_path / "l.csv"

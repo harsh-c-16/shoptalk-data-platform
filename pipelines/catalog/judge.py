@@ -415,10 +415,14 @@ def write_views(judge, batches, out):
 
 
 def check_esci(judge, part, sample=ESCI_SAMPLE, text_path=ESCI_TEXT):
-    judged, versions, unjudged, calls = [], set(), 0, 0
+    judged, versions, unjudged, calls, stopped = [], set(), 0, 0, []
     for query, _, listings, query_rows in esci_batches(part, sample, text_path):
+        try:
+            entry, grades = judge.grade(query, None, listings)
+        except QuotaExhausted:
+            stopped.append(query_rows[0]["query_id"])
+            continue
         calls += 1
-        entry, grades = judge.grade(query, None, listings)
         versions.add(entry["model_version"])
         for number, row in enumerate(query_rows, 1):
             if number not in grades:
@@ -447,6 +451,7 @@ def check_esci(judge, part, sample=ESCI_SAMPLE, text_path=ESCI_TEXT):
         "rubric_sha256": hashlib.sha256(RUBRIC.read_bytes()).hexdigest(),
         "calls": calls,
         "unjudged": unjudged,
+        "quota_unjudged_queries": stopped,
         "unsure": sum(row["unsure"] for row in judged),
         "agreement": agreement(
             [(row["human"], row["judge"]) for row in judged], [row["query_id"] for row in judged]
