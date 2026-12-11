@@ -10,9 +10,9 @@ format, so its kappa describes the judge as it is used on the pool.
     python -m pipelines.catalog.judge agree --labels A.csv B.csv --out report.json
     python -m pipelines.catalog.judge views --model M (--part test | --pool pool.csv) --out v.jsonl
 
-GEMINI_API_KEY must be set for any command that may call a Gemini model. A judge that is not a
-Gemini model never calls anything: its answers were recorded against the exact prompts `views`
-writes, in a cache file passed with --cache.
+GEMINI_API_KEY must be set for any command that may call a model served by the Gemini API
+(`gemini-*` or `gemma-*`). Any other judge never calls anything: its answers were recorded against
+the exact prompts `views` writes, in a cache file passed with --cache.
 """
 
 import argparse
@@ -560,7 +560,7 @@ def main():
             arguments.model,
             key=os.environ.get("GEMINI_API_KEY"),
             cache=arguments.cache,
-            post=None if arguments.model.startswith("gemini-") else recorded_only,
+            post=None if arguments.model.startswith(("gemini-", "gemma-")) else recorded_only,
         )
         if arguments.command == "views":
             batches = (
