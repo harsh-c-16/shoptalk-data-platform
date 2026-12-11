@@ -2,7 +2,7 @@
 
 Owner: Harsh Chaudhari (B24CM1027). Measured 10–11 December 2026; final reports at `ca89ad4`.
 
-**How to quote them:** *LLM-judged labels, checked against ESCI human labels (κ = 0.60)*. No person
+**Naming.** These are *LLM-judged labels, checked against ESCI human labels (κ = 0.60)*. No person
 judged any row, so they are not human labels. The rule labels in
 [relevance_labels.md](relevance_labels.md) are unchanged and keep their caveats. Jaineel's
 `configs/evaluation.yaml` is unchanged too: `label_sha256` stays unset, so none of this is an official
