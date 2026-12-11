@@ -1,0 +1,510 @@
+query_id,sku,label,label_source,label_reason
+X01,FK-TSHE3HJWSZ2AZGPR,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Clothing item (t-shirt), completely irrelevant to jewellery or neck chains."
+X01,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Electrical switch, completely irrelevant to neck chain."
+X01,FK-DREDVP64YG7HTYJY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's dress, completely irrelevant to neck chains."
+X01,FK-NKCEG26PMGGQWG27,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Chain jewellery, but gender for ladies is unconfirmed in listing."
+X01,FK-NKCEG26PZCG3HKDF,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Chain jewellery, but gender for ladies is unconfirmed in listing."
+X01,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pencil box, completely irrelevant to neck chains."
+X01,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Ruler, completely irrelevant to neck chains."
+X01,FK-TSHEBMZ9STP7ZVRP,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"T-shirt, completely irrelevant to jewellery or neck chains."
+X01,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pencil box, completely irrelevant to neck chains."
+X01,FK-SWTEGAG26DSUPQZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Sweater, completely irrelevant to neck chains."
+X01,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Broom, completely irrelevant to neck chains."
+X01,FK-SWTEGFMKJT3BYHG6,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Sweater, completely irrelevant to neck chains."
+X01,FK-NKCEG26QNDF7EFHG,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Chain jewellery, but gender for ladies is unconfirmed in listing."
+X01,FK-BLOEJFFYH62ZDGFG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blouse, completely irrelevant to neck chains."
+X01,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pencil box, completely irrelevant to neck chains."
+X01,FK-DREE58QRW5T5T8MK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Dress, completely irrelevant to neck chains."
+X01,FK-TSHEGZKMZYGHZPRV,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"T-shirt, completely irrelevant to neck chains."
+X01,FK-BLOEJWAKHBBUGRES,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blouse, completely irrelevant to neck chains."
+X01,FK-NKCEJTV9DHZJTJYY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Gold plated brass neck chain explicitly listed as ideal for women.
+X01,FK-NKCEDAN8ZMVMTDMB,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Beaded metal necklace for women, close substitute to plain neck chain."
+X01,FK-NKCEG26PENJCRU2V,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Chain jewellery, but gender for ladies is unconfirmed in listing."
+X01,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pencil box, completely irrelevant to neck chains."
+X01,FK-CSPEHETE5PZBVAHS,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Camisole, completely irrelevant to neck chains."
+X01,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pencil box, completely irrelevant to neck chains."
+X01,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pizza cutter, completely irrelevant to neck chains."
+X01,FK-SWTEC893HAYEAWHV,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Girl's sweater, completely irrelevant to neck chains."
+X01,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Box file, completely irrelevant to neck chains."
+X01,FK-BLOEJFFYAA84WZAE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blouse, completely irrelevant to neck chains."
+X01,FK-TSHEEFKQHY3VVB5H,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"T-shirt, completely irrelevant to neck chains."
+X02,FK-CNDEGVK2ZMCGSCEQ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Hair conditioner containing tea tree oil, not a tea cup."
+X02,FK-CNSEHF8FGDHAGGGR,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Set of tea cups; handle is implied but not explicitly stated.
+X02,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pencil box, completely unrelated to a tea cup."
+X02,FK-USGEE4FHQZEUQHFA,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,USB cup warmer is an accessory for tea cups.
+X02,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pencil box, completely unrelated to a tea cup."
+X02,FK-SICEDUQB2QJDHU3Y,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Baby trainer cup, wrong target audience."
+X02,FK-GLSEEDTXEEJDZWDN,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Stoneware tumblers lack handles and differ from tea cups.
+X02,FK-CTTEH9FTNJRCRDHX,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car tray table with cup holder is an unrelated automotive item.
+X02,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Electrical switch, completely unrelated."
+X02,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pencil box, completely unrelated."
+X02,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pencil box, completely unrelated."
+X02,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Box file stationery item, completely unrelated."
+X02,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pencil box, completely unrelated."
+X02,FK-VAREGUMXHVBZYZ7K,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Car armrest with cup holder, unrelated automotive accessory."
+X02,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pizza cutter, completely unrelated kitchen tool."
+X02,FK-CTTEH9FTTMQQHD9V,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Car tray table with cup holder, unrelated automotive accessory."
+X02,FK-CNSEJMBCCXWF3BAD,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Tea cups and saucers set; handle attribute not explicitly confirmed.
+X02,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Ruler, completely unrelated stationery item."
+X02,FK-MENEGM3KHBAZGCHY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Menstrual cup, completely unrelated personal care item."
+X02,FK-GLSEEDTXVX3DP9W6,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Stoneware tumblers lack handles and differ from tea cups.
+X02,FK-CNSEJMBC6X4KHW2N,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Tea cup set; handle attribute is standard but not explicitly confirmed.
+X02,FK-MUGEB7J7VYQXGFM3,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic tea/coffee mug is a close substitute for a tea cup.
+X02,FK-MSOE7D95ZBVSDKSX,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Tea tree oil, completely unrelated personal care item."
+X02,FK-CTTEH9FTCU5QD4CT,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Car tray table with cup holder, unrelated automotive accessory."
+X02,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Broom, completely unrelated cleaning tool."
+X02,FK-MUGEJWBRFZJHGSBG,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic mug for tea/coffee is a close substitute for tea cup.
+X03,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is completely unrelated to scent for men.
+X03,FK-DEOEG9GYD746P2DH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's deodorant spray fragrance matches scent for men.
+X03,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely unrelated to scent for men.
+X03,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely unrelated to scent for men.
+X03,FK-DEOEG9GYYKDHWH8B,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's deodorant spray fragrance matches scent for men.
+X03,FK-DEOEG9GYTRECGKPY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's deodorant spray fragrance matches scent for men.
+X03,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely unrelated to scent for men.
+X03,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is completely unrelated to scent for men.
+X03,FK-BCHEF5MAVC8GEXTA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's lapel pin brooch is unrelated to scent.
+X03,FK-BCHEF5M5JQBVBVEN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's lapel pin brooch is unrelated to scent.
+X03,FK-WATDZNSHJHDTS9GN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's watch is completely unrelated to scent.
+X03,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely unrelated to scent for men.
+X03,FK-DEOEGBBCBBEJGRAW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's body spray fragrance matches scent for men.
+X03,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely unrelated to scent for men.
+X03,FK-WATEJAE8DFSKJDQE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's watch is completely unrelated to scent.
+X03,FK-VESEGRBAPZ58NKMV,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's vest clothing is unrelated to scent.
+X03,FK-SWTEEYDSNHH6BYU5,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's sweater clothing is unrelated to scent.
+X03,FK-CAGE5GYKTZWZSHXN,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Fragrance gift set does not specify men's gender attribute.
+X03,FK-DEOEGCYJVH7BGHTY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's body spray fragrance matches scent for men.
+X03,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely unrelated to scent for men.
+X03,FK-CBKEHUYWBEUUCHAP,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's fragrance set is wrong target audience for men.
+X03,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely unrelated to scent for men.
+X03,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely unrelated to scent for men.
+X03,FK-BCHEF5MEGYHU2RGB,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's lapel pin brooch is unrelated to scent.
+X03,FK-VESEGRBBR2ZGYCQW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's vest clothing is unrelated to scent.
+X03,FK-DEOEG9GYZZAFPDPC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's deodorant spray fragrance matches scent for men.
+X04,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to tablet sleeves.
+X04,FK-ACCEDQ5CWGUW4VGV,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for a tablet.
+X04,FK-ACCE6SJGGXQE3E8A,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for iPad tablets.
+X04,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is irrelevant to tablet sleeves.
+X04,FK-ACCDXZK5MGRCNARW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective neoprene sleeve designed for a tablet.
+X04,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant to tablet sleeves.
+X04,FK-ACCECVMN8RYWCW7Z,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for a tablet.
+X04,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to tablet sleeves.
+X04,FK-ACCE6SJGGYETZZNY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for iPad tablets.
+X04,FK-ACCE6SJGCZFFKHFF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for iPad tablets.
+X04,FK-ACCE6SJGDDSVUPMU,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for iPad tablets.
+X04,FK-ACCE5K5HMGMMYCHH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for a tablet.
+X04,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to tablet sleeves.
+X04,FK-ACCDXZK5H9WPZ84Q,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for a tablet.
+X04,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is irrelevant to tablet sleeves.
+X04,FK-ACCEDQ5CYXS7E7HZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for a tablet.
+X04,FK-ACCE6SJGGZHTGHKN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for iPad tablets.
+X04,FK-ACCE6SJGBEZGGGUZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for iPad tablets.
+X04,FK-ACCE5K5HZVHYCQHY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for a tablet.
+X04,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is irrelevant to tablet sleeves.
+X04,FK-ACCE5K5HXZHYJAHF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for a tablet.
+X04,FK-ACCE6SJGBGXYHG5P,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for iPad tablets.
+X04,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is irrelevant to tablet sleeves.
+X04,FK-ACCEJSKZZGRHRGQH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for tablets.
+X04,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to tablet sleeves.
+X04,FK-ACCEDQ5CSFTU5QSG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Protective sleeve designed for a tablet.
+X04,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to tablet sleeves.
+X05,FK-BDSEJSEZYPCYRTHS,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bedsheet for double bed is a close substitute for a bedspread.
+X05,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to bedspread for double bed.
+X05,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is completely irrelevant to bedspread for double bed.
+X05,FK-SBEEH3QGAYAEPRCG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sofa bed furniture piece is irrelevant to a bedspread.
+X05,FK-SBEEH3QGWRGG3J6Q,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sofa bed furniture piece is irrelevant to a bedspread.
+X05,FK-BDSE7WQ37UVSX7SK,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Double bedsheet is a close substitute for a double bedspread.
+X05,FK-BDSEGGFARZSB4SHY,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Double bedsheet is a close substitute for a double bedspread.
+X05,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is completely irrelevant to a bedspread.
+X05,FK-BDSEJTHQJSEAEEJZ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Double bedsheet is a close substitute for a double bedspread.
+X05,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant to a bedspread.
+X05,FK-BDSEGJBRDTHP5VMS,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Double bedsheet is a close substitute for a double bedspread.
+X05,FK-BLAEFNYCWVERCSRX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Double top sheet acts directly as a top cover or bedspread.
+X05,FK-SBEEH3QGYGHFUEXN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sofa bed furniture piece is irrelevant to a bedspread.
+X05,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to a bedspread.
+X05,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to a bedspread.
+X05,FK-MNTE6KZDS6KKNJZK,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mosquito net for double bed is a bed accessory.
+X05,FK-BDSEGZCEKFVE5WXY,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Double bedsheet is a close substitute for a double bedspread.
+X05,FK-BDSEGJBRDPGXNJSZ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Double bedsheet is a close substitute for a double bedspread.
+X05,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely irrelevant to a bedspread.
+X05,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to a bedspread.
+X05,FK-BDSEGJBRY7SRXBCH,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Double bedsheet is a close substitute for a double bedspread.
+X05,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to a bedspread.
+X05,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to a bedspread.
+X05,FK-BDSEGZCETASFKSBF,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Double bedsheet is a close substitute for a double bedspread.
+X05,FK-SBEEH3QGU7MFYJFY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sofa bed furniture piece is irrelevant to a bedspread.
+X06,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant for a newborn baby.
+X06,FK-SHIE9J6PVG9ZE9M5,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Decorative elephant showpiece is not a direct newborn gift.
+X06,FK-SOCEHFAYXFJ4NB39,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Baby socks are a suitable gift for a newborn.
+X06,FK-SHIEHWZZJGZYHQSZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Silver idol showpiece is a general gift, not specific to newborns."
+X06,FK-DREEJCBAHVKSBGMZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Newborn baby dress is an exact gift for a newborn.
+X06,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is completely irrelevant for a newborn baby.
+X06,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant for a newborn baby.
+X06,FK-MATDAHY8TCGBPRHD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Baby mattress with mosquito net is an ideal newborn gift.
+X06,FK-BLAEEDMURAWADW54,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Hooded baby blanket designed for newborns is an exact gift.
+X06,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant for a newborn baby.
+X06,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant for a newborn baby.
+X06,FK-RUGEHCDG6DKDUCDZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Baby clothing item suitable as a newborn gift.
+X06,FK-DREEJBKDNDZFM3EZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Newborn baby dress is an exact gift for a newborn.
+X06,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant for a newborn baby.
+X06,FK-DREEGCS8RJAYEGAR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Baby dress suitable as a gift for a newborn.
+X06,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is completely irrelevant for a newborn baby.
+X06,FK-BOLEGTGHZXZM3HHG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cotton baby romper is an exact gift for a newborn.
+X06,FK-BOLEGZXAXYHAJMZY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Baby bodysuit (0-18m) is a great newborn gift.
+X06,FK-BRFEGJAGCGMUZ7UH,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Kids briefs are for older toddlers, wrong age for newborns."
+X06,FK-BOLEE6ZGSCXFKTQY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Baby bodysuit set marketed as a baby gift.
+X06,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely irrelevant for a newborn baby.
+X06,FK-DRPEHZABCC2H27FM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Baby romper set is an exact gift for a newborn.
+X06,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant for a newborn baby.
+X06,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant for a newborn baby.
+X06,FK-DREEJCBAHS3DAJNR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Newborn baby dress is an exact gift for a newborn.
+X07,FK-STIE7VYZRDVMCHFH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker suitable for decorating living room walls.
+X07,FK-STIEAE2Z8QXAZSD7,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker suitable for decorating living room walls.
+X07,FK-STIEGPHX5WZESFKZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Self-adhesive wall sticker designed for living room wall decoration.
+X07,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,A cleaning broom is not wall decor.
+X07,FK-STIEGGF46MN27YRM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Adhesive wall sticker suitable for living room decor.
+X07,FK-STIEGKHUWG8GTKFB,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Large adhesive wall sticker suitable for living room decor.
+X07,FK-STIEAE2Z2JKZHKNH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker suitable for decorating living room walls.
+X07,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to wall decor.
+X07,FK-STIEAE2ZRKWBFNSP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker suitable for decorating living room walls.
+X07,FK-SHIE9J6PRGFHJHRY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Decorative wooden wall jharokha for wall decoration.
+X07,FK-STIE67GJBCF7YFGX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker suitable for decorating living room walls.
+X07,FK-STIEGPNXUZ7MJHNF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Adhesive wall sticker designed for living room decor.
+X07,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to wall decor.
+X07,FK-STIEGGG5X7XFSCRJ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Adhesive wall sticker suitable for living room decor.
+X07,FK-STIEAE2ZAHKFJJMU,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker suitable for decorating living room walls.
+X07,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to wall decor.
+X07,FK-STIEGGF3ZAHJUCH2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Adhesive wall sticker suitable for living room decor.
+X07,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to wall decor.
+X07,FK-STIE67GJZUHZG9C6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker suitable for decorating living room walls.
+X07,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Office box file is completely irrelevant to wall decor.
+X07,FK-STIEGKHUVAMEZMV3,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Adhesive wall sticker suitable for living room decor.
+X07,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Stationery ruler is completely irrelevant to wall decor.
+X07,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is not wall decor.
+X07,FK-STIE67GJUZVM3ZR4,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker suitable for decorating living room walls.
+X07,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to wall decor.
+X07,FK-STIEGGF6DZHYPYK4,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Adhesive wall sticker suitable for living room decor.
+X07,FK-WLPEGHDFJ4UKCRMY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Decorative wallpaper/decal suitable for living room walls.
+X07,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to wall decor.
+X07,FK-STIE78RVZS6NH3SW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker suitable for decorating living room walls.
+X08,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant pencil box, does not protect phone screen."
+X08,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant ruler, does not protect phone screen."
+X08,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant pencil box, does not protect phone screen."
+X08,FK-ACCEGH6SEMYHF34Y,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-ACCEGH6QZH3EDXK5,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-ACCEGH6QGCGAZBFZ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-ACCEGH6SF9X3PD9P,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant pencil box, does not protect phone screen."
+X08,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant pencil box, does not protect phone screen."
+X08,FK-ACCEGH6QCJSFGH6W,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-ACCEGH6SF89RGZQD,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-ERPEGPWPBMFTQYSQ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Screen expander does not prevent screen cracking.
+X08,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant electrical switch.
+X08,FK-ACCEYYFYNFKKTZSZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Screen protector directly prevents screen cracking.
+X08,FK-ACCEGH6SSPNXVMWQ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-ACCEGH6SQEPM7FDE,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant pencil box, does not protect phone screen."
+X08,FK-ACCEGH6SND8XZXTS,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-ACCEGH6RNERXNQHW,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-ACCEGH6RHZMYYWPQ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant box file, does not protect phone screen."
+X08,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant broom, does not protect phone screen."
+X08,FK-ACCEGH6RPWY9DHAB,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Protective phone pouch helps prevent damage, reasonable substitute."
+X08,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant pizza cutter, does not protect phone screen."
+X09,FK-TOPEBUTMCXPBY7FK,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual top is not suitable attire for a wedding function.
+X09,FK-TOPE5KFBTGKWZF6V,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Plain top listed for wedding use is a weak outfit substitute.
+X09,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to women's wedding attire.
+X09,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to women's wedding attire.
+X09,FK-TOPE7FR6ZHSKHFQZ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Embellished festive top works as a substitute outfit piece.
+X09,FK-ETHEGBVP6N5NEVGA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Traditional Indian salwar set suitable for a wedding function.
+X09,FK-KRTE4PXM3U9MTYPH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Festive embroidered kurti suitable for a wedding function.
+X09,FK-ETHEGBVZYY5VGZU4,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Traditional Indian salwar set suitable for a wedding function.
+X09,FK-ETHEGBVZX6WHXAK6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Traditional Indian kurta and dupatta set suitable for a wedding.
+X09,FK-KRTEJHFEDSHWJXKA,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Embroidered maternity kurti for wedding functions.
+X09,FK-DREEEYGRYGXYB9BU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual mini dress is not suitable for a wedding function.
+X09,FK-WATE54YZWYXR6Z7J,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Party and wedding watch is an accessory, not main attire."
+X09,FK-SNDDYKR8THSHVFCE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ethnic footwear designed to wear with wedding outfits.
+X09,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Stationery ruler is completely irrelevant to wedding attire.
+X09,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to women's wedding attire.
+X09,FK-DREEFJ44SMEHZZFV,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual day dress is not appropriate for a wedding function.
+X09,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to women's wedding attire.
+X09,FK-ETHEGBVZJJWYVKVQ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Traditional Indian ethnic salwar set suitable for a wedding.
+X09,FK-TOPEB7DZ5YSNTRUU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual cotton top is not suitable for a wedding function.
+X09,FK-ETHEGBVZSVRDGPBC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Traditional Indian ethnic salwar set suitable for a wedding.
+X09,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely irrelevant to wedding attire.
+X09,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to women's wedding attire.
+X09,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to women's wedding attire.
+X09,FK-DREEFJ44EBBUEKKY,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual striped dress is not appropriate for a wedding function.
+X09,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant to women's wedding attire.
+X09,FK-KRTE77XHSKPFQ9NY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Festive printed kurti suitable to wear to a wedding function.
+X09,FK-BRAEARZHKSTMZSZ5,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bridal bra pack is an undergarment add-on, not main outfit."
+X09,FK-TOPEB7DNYWQHG7AE,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual cotton top is not suitable for a wedding function.
+X09,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is completely irrelevant to women's wedding attire.
+X09,FK-ETHEGBVZCUGD8FVA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Traditional Indian ethnic salwar set suitable for a wedding.
+X10,FK-BDEEHQXBEBPVDFXX,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Fashion badge/brooch is not a standard school item for kids.
+X10,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is irrelevant to school supplies for kids.
+X10,FK-BDGEGEGDEKYKWS3C,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Board game toy is educational but not a direct school requirement.
+X10,FK-BAGEEDYFGZHGQAVS,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,School bag for kids is an essential school item.
+X10,FK-PBXE4Q7YW6GNMRTE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is an essential school supply item.
+X10,FK-BKPEHD443RRF8PN3,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Kids school backpack is an essential item for school.
+X10,FK-PBXE9WEVHF3ZBQHW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is an essential school supply for kids.
+X10,FK-RLRDY36SXZNHEQWA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is an essential school stationery item.
+X10,FK-PBXE4Q7YF5KUYJYW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is an essential school supply item.
+X10,FK-KBBEFTKDHNZMCHSK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bean bag furniture is not a school requirement.
+X10,FK-BAGDY6DXXV7FZHQY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,School backpack is an essential item needed for school.
+X10,FK-ETYEJFSTCF6XF4VF,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Toy learning iPad is a toy, not a school essential."
+X10,FK-KBBEG9KFMQJKS2VW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bean bag chair is home furniture, not a school item."
+X10,FK-BAGDY6DXVHYBVQPN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,School backpack is an essential school requirement.
+X10,FK-DIAEEUAM8QXHB7BD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Notebook is an essential stationery item for school.
+X10,FK-ETYEGW59FFDEFGMU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Learning toy for toddlers is not a school essential.
+X10,FK-FAFEGBUQHQCSNJZK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file folder is a useful school stationery item.
+X10,FK-THBEJR5FKXUBZFEP,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Kids toothbrush is a personal hygiene item, not school related."
+X10,FK-ETYEFUFF2DWXNYV2,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Building block toy is not a school requirement.
+X10,FK-BAGDXDN4ZHH7XTDE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,School backpack is an essential item needed for school.
+X10,FK-PBXE4Q7YBMXJ53ZG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is an essential school supply item.
+X10,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is a household cleaning item irrelevant to school.
+X10,FK-PBXE4Q7YJFDBEHFH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is an essential school supply for kids.
+X10,FK-SHOEHZMMPFYUGBGD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,White school shoes are an essential part of school uniform.
+X10,FK-PLLEHQTTGJSKEGXQ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Study writing table for kids is useful for home schoolwork.
+X10,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely irrelevant to school items.
+X11,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to women's bracelet.
+X11,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is completely irrelevant to women's bracelet.
+X11,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to women's bracelet.
+X11,FK-TOPE3YS5CWHKTAHS,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's top is irrelevant to women's bracelet.
+X11,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to women's bracelet.
+X11,FK-WATEHZN5BG4SUKBY,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Wristwatch is a related wrist accessory, not a bracelet."
+X11,FK-TOPEGH2EMFNHGMFK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's top is irrelevant to women's bracelet.
+X11,FK-SHTE7ZGETHKESTZP,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's shirt is irrelevant to women's bracelet.
+X11,FK-TOPEGH27GZK5XG7P,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's top is irrelevant to women's bracelet.
+X11,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to women's bracelet.
+X11,FK-SHTE34TJVTPCMB2N,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's shirt is irrelevant to women's bracelet.
+X11,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to women's bracelet.
+X11,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Rubber ruler is completely irrelevant to women's bracelet.
+X11,FK-LJGECMEPYYNV8HRH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's leggings are irrelevant to women's bracelet.
+X11,FK-SHVE89S4NUZFB6HC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's shaver is irrelevant to women's bracelet.
+X11,FK-SHTE34TJTDDGP8TH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's shirt is irrelevant to women's bracelet.
+X11,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant to women's bracelet.
+X11,FK-BRAEJTH5VRZPMG9J,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's bra is irrelevant to women's bracelet.
+X11,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to women's bracelet.
+X11,FK-LJGECNPENSGGBDYN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's leggings are irrelevant to women's bracelet.
+X11,FK-LJGEGJJ3A3YPGNMP,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's leggings are irrelevant to women's bracelet.
+X11,FK-SNDECHZFESTFWGTA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's footwear is irrelevant to women's bracelet.
+X11,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely irrelevant to women's bracelet.
+X11,FK-SNDDY9RZPHET6BHX,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's footwear is irrelevant to women's bracelet.
+X11,FK-LJGECMEPPZN9BJMV,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's leggings are irrelevant to women's bracelet.
+X12,FK-BBAEBK8KHEAXFCDT,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Leather bracelet set is not a wrist watch.
+X12,FK-WTBEJZNYZESBJZRT,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silicone wristband is not a wrist watch.
+X12,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant to wrist watches.
+X12,FK-WATEEGTHCNRZFZ5Y,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's analog wrist watch exactly matches the query.
+X12,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is completely irrelevant to wrist watches.
+X12,FK-WATEHYJS3XNCZUSE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's analog wrist watch matches query text.
+X12,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely irrelevant to wrist watches.
+X12,FK-WATDDXF3D4SGXCW8,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Analog wrist watch for men and women matches query.
+X12,FK-BBAEBMNFGRF6U49M,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Leather bracelet set is not a wrist watch.
+X12,FK-WATE7QKBJMGNXQRQ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's analog wrist watch matches query exactly.
+X12,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to wrist watches.
+X12,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to wrist watches.
+X12,FK-WTBEJ6ZNMSWNYHEU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Leather bracelet is not a wrist watch.
+X12,FK-WTBEJ9RTQQMB9VYE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silicone wristband is not a wrist watch.
+X12,FK-WTBDPEWSAHZZSHB3,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wrist band is not a wrist watch.
+X12,FK-WTBEJ6ZEQPRXGJZE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Leather bracelet is not a wrist watch.
+X12,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to wrist watches.
+X12,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to wrist watches.
+X12,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is completely irrelevant to wrist watches.
+X12,FK-WATE7QKBYZGYYF43,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's analog wrist watch matches query exactly.
+X12,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to wrist watches.
+X12,FK-WATEBGPF2YN8ZRHN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Analog wrist watch suitable for men matches query.
+X12,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to wrist watches.
+X12,FK-WATEDZ9FUHPEQQZF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's sports analog wrist watch matches query exactly.
+X12,FK-BBAEBJGBGZU4ERXZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Leather bracelet set is not a wrist watch.
+X13,FK-MUGE7DUFGUZDQMTQ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug exactly matches the query.
+X13,FK-MUGE8DAUVTATCUYH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to coffee mug.
+X13,FK-DECEG7K7Y3URGWXH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-MUGE7DUFB3MZZN79,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely irrelevant.
+X13,FK-MUGE6S9YZ25CHZRN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant.
+X13,FK-MUGE6ZDZRKBKEHPF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant.
+X13,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is completely irrelevant.
+X13,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant.
+X13,FK-MUGE92Z4SGPZP3JJ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant.
+X13,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant.
+X13,FK-MUGE8S9K9YBFCGQV,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-MUGEB7J7GPWUH6Q5,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-MUGE7DUFEC3VUZMF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-MUGEB7J7GMQTWDP6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-MUGEBJ7XBXMRUHQC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-MUGE6SYUDDPPJDKT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is completely irrelevant.
+X13,FK-MUGE75ZZ2ZYSR3TR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matches the query.
+X13,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant.
+X14,FK-NKCEBKWHPFP3FDUS,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Necklace instead of earrings; related item in jewelry category.
+X14,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is irrelevant to gold plated earrings.
+X14,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to gold plated earrings.
+X14,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to gold plated earrings.
+X14,FK-NKCE9Q93CUEMGS46,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Necklace instead of earrings; related item in jewelry category.
+X14,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is irrelevant to gold plated earrings.
+X14,FK-NKCE9Q93CMQD3FUG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Necklace instead of earrings; related item in jewelry category.
+X14,FK-ERGE86NTHPZJKK65,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silver drop earring instead of gold plated; suitable substitute.
+X14,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is irrelevant to gold plated earrings.
+X14,FK-NKCEBKWHJE7TWABZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Necklace instead of earrings; related item in jewelry category.
+X14,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to gold plated earrings.
+X14,FK-NKCEC9FM5A8PJSHZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Necklace instead of earrings; related item in jewelry category.
+X14,FK-NKCEG26PENJCRU2V,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Chain necklace instead of earrings; related item in jewelry category.
+X14,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is irrelevant to gold plated earrings.
+X14,FK-NKCEG26QNDF7EFHG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Chain necklace instead of earrings; related item in jewelry category.
+X14,FK-ERGE86NTSCGHJD2G,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silver drop earring instead of gold plated; suitable substitute.
+X14,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is irrelevant to gold plated earrings.
+X14,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to gold plated earrings.
+X14,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to gold plated earrings.
+X14,FK-NKCEG26PMGGQWG27,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Chain necklace instead of earrings; related item in jewelry category.
+X14,FK-NKCEBKWHGV6VDZBS,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Necklace instead of earrings; related item in jewelry category.
+X14,FK-NKCEBHGAHNETNHPA,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Choker necklace instead of earrings; related item in jewelry category.
+X14,FK-ERGE8E8NHDWAZBF6,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Earring without gold plating confirmed; close substitute.
+X14,FK-NRSEEAG2VG6ZNBEP,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Nose ring instead of earrings; related item in jewelry category.
+X14,FK-NKCEBUSTZRTHWKNB,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Necklace instead of earrings; related item in jewelry category.
+X14,FK-NKCEBG9BWANRRRS2,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Necklace instead of earrings; related item in jewelry category.
+X14,FK-ERGE8E8NDTPUFFWQ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silver drop earring instead of gold plated; suitable substitute.
+X15,FK-BKPEGE7ZWDJ5JSGG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match: a laptop backpack.
+X15,FK-BKPEGE8YCJTWDFTC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match: a laptop backpack.
+X15,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant: pencil box.
+X15,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant: pencil box.
+X15,FK-LACEGEZAFNV6YHHF,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop skin and mouse pad set.
+X15,FK-LACEGEZDFYZYZQ7B,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop skin and mouse pad set.
+X15,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant: pencil box.
+X15,FK-ACCDXFFDW2X8MRFF,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop battery.
+X15,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant: electrical switch.
+X15,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant: box file stationery.
+X15,FK-LTBEJTHWEWWGGKUY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match: a laptop backpack.
+X15,FK-LACEGF4N6ZGSBH6C,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop skin and mouse pad set.
+X15,FK-LTBEJGVNHVHPUZ9G,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match: a laptop backpack.
+X15,FK-LACEGEZD7WRGFAAG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop skin and mouse pad set.
+X15,FK-LACEGEZBUKFAFH2E,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop skin and mouse pad set.
+X15,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant: broom.
+X15,FK-BKPEGAHY2PQZHGYZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match: a laptop backpack.
+X15,FK-LACEGEZBC67ZS5NR,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop skin and mouse pad set.
+X15,FK-CLKEGH4ADYDTQFHE,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: vacuum cleaner for laptops.
+X15,FK-LTBEBN239WTWHSHK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match: a laptop messenger bag.
+X15,FK-LACEGEZANRT84UMY,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop skin and mouse pad set.
+X15,FK-LACEGEZDCYHQM2WG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop skin and mouse pad set.
+X15,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant: pencil box.
+X15,FK-LACEGEZBYUAA7ZWB,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop skin and mouse pad set.
+X15,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant: pizza cutter.
+X15,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant: pencil box.
+X15,FK-LACEGEZA6MYSFYHT,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Related accessory: laptop skin and mouse pad set.
+X15,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant: rubber ruler.
+X16,FK-SWDEGP9BEMJMED3F,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matching kurti and leggings set for girls/women.
+X16,FK-KRTE84EBG5SAXMJT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's kurti matching the requested clothing item.
+X16,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to kurti query.
+X16,FK-KRTECQSNY3GFESAZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's kurti matching the requested clothing item.
+X16,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is irrelevant to kurti query.
+X16,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to kurti query.
+X16,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is irrelevant to kurti query.
+X16,FK-SWDEGP9B8BQ3MJDE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matching kurti and leggings set for girls/women.
+X16,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to kurti query.
+X16,FK-ETHEGKHCHH8GAFD6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Girl's kurti set exactly matching the query.
+X16,FK-ETHEGKHCZPNHD2QR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Girl's kurti set exactly matching the query.
+X16,FK-ETHEGJBAZPGQBURA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Girl's kurti set exactly matching the query.
+X16,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is irrelevant to kurti query.
+X16,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is irrelevant to kurti query.
+X16,FK-KRTEJNZSXUR2ZZWY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's kurti matching the requested clothing item.
+X16,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to kurti query.
+X16,FK-KRTECEGGYURK73ZK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's kurti matching the requested clothing item.
+X16,FK-SWDEGP9AFNF3JFMB,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Kurti and leggings set for girls/women.
+X16,FK-SWDEGP9ASG5Z5WAR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Kurti and leggings set for girls/women.
+X16,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is irrelevant to kurti query.
+X16,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is irrelevant to kurti query.
+X16,FK-KRTEJ9GHTVHHGQHM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's kurti matching the requested clothing item.
+X16,FK-KRTECTF4GCCTTX3H,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's kurti matching the requested clothing item.
+X16,FK-SWDEGP9AHSFHRSUF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Kurti and leggings set for girls/women.
+X16,FK-KRTECQSNHJZPWYCS,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's kurti matching the requested clothing item.
+X17,FK-SHIE4DJHAYYJCKKY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a Ganesha showpiece.
+X17,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is an electrical switch.
+X17,FK-BRFEHTTQHPRGKZZY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is men's underwear.
+X17,FK-ETHEGYHADMPVFJ89,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is boy's ethnic wear.
+X17,FK-RNGEYCJTKYZWR4GK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a gold ring.
+X17,FK-VANEGDV9VWHGCEBN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a vanity tray.
+X17,FK-PYJEJY5ZFUMTXEHR,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is baby girl pyjamas.
+X17,FK-IDMEHY86YP4NFZUG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is an idli maker.
+X17,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a pizza cutter.
+X17,FK-VANEGDV8HEGKHDAQ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a gift box.
+X17,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a ruler.
+X17,FK-SHIE693MM2N4BNER,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a Ganesha showpiece.
+X17,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a box file.
+X17,FK-NKCE9ZPVFDNM6HCR,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a necklace.
+X17,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a pencil box.
+X17,FK-SHOE6HGNZZCTHBUC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is footwear.
+X17,FK-ETHEGYHAFDDBFUV3,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is boy's ethnic wear.
+X17,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a pencil box.
+X17,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a broom.
+X17,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a pencil box.
+X17,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a pencil box.
+X17,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Query asks for men's watch; this is a pencil box.
+X18,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant to children's clothing.
+X18,FK-PBXED3USHARGGZYU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-VANEGDV8HEGKHDAQ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Jewelry vanity box is completely irrelevant to children's clothing.
+X18,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Paper box file is completely irrelevant to children's clothing.
+X18,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-PBXED6AV4G8BYGNF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-VANEGDV9VWHGCEBN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Serving tray is completely irrelevant to children's clothing.
+X18,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-PBXEBSMZKB3GTTS8,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-PBXEC8ASYZ7YS7EZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-ETHEGDFG6MBCVEHY,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's clothing is wrong audience for kids' clothing query.
+X18,FK-PBXEAREZRNRE8BBY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-PBXEASGQ6YPXKQ4H,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-PBXEB4Y84YABFGCG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely irrelevant to children's clothing.
+X18,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is completely irrelevant to children's clothing.
+X18,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to children's clothing.
+X18,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to children's clothing.
+X19,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to saree query.
+X19,FK-FABE92NUSYEWSG56,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blouse material is a related item, not a full saree."
+X19,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is completely irrelevant to saree query.
+X19,FK-FABE92NUZWQATUBQ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blouse material is a related item, not a full saree."
+X19,FK-SAREGSFVH6BFMRAK,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual printed saree is a substitute for a wedding saree.
+X19,FK-KRTEJNFUHUUXGPZT,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Kurti is related ethnic clothing, but not a saree."
+X19,FK-SAREGSFVBWGSZACA,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cotton fashion saree is a substitute for a wedding saree.
+X19,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant to query.
+X19,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely irrelevant to query.
+X19,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to saree query.
+X19,FK-FABE92NVVHWSKHAX,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blouse material is a related item, not a full saree."
+X19,FK-SAREJWN4Y4AE8AHQ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Daily wear style saree is a substitute for wedding saree.
+X19,FK-FABE92NUQYTAKUNG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blouse material is a related item, not a full saree."
+X19,FK-SAREG44SGVXFFJZJ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Embroidered party/festival saree is exact match for wedding saree.
+X19,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to saree query.
+X19,FK-SAREGSFW6RDSHGNU,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cotton fashion saree is a substitute for a wedding saree.
+X19,FK-SAREGSFVAUTRGFMG,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Printed raw silk saree is a substitute for a wedding saree.
+X19,FK-BCHEGTZFDWMDGEJB,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Saree pin is an accessory for a saree.
+X19,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to saree query.
+X19,FK-SAREG7KUZTFADYW4,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bollywood designer net saree is exact match for wedding wear.
+X19,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is completely irrelevant to saree query.
+X19,FK-SAREGSFVGA9ZCPT2,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cotton fashion saree is a substitute for a wedding saree.
+X19,FK-DIAE7QHED9JXSJEU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Notebook featuring saree picture is irrelevant.
+X19,FK-SAREGSFWFMAUATSX,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cotton fashion saree is a substitute for a wedding saree.
+X19,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to saree query.
+X19,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to saree query.
+X20,FK-SHIEBTG7F8AZNWYS,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant home decor showpiece for silver ring query.
+X20,FK-KTSEGYZQASMGG6SD,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant kitchen tool set for silver ring query.
+X20,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant pencil box for silver ring query.
+X20,FK-APREGUTB4HYPZQVX,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant kitchen apron for silver ring query.
+X20,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant pencil box for silver ring query.
+X20,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant electrical switch for silver ring query.
+X20,FK-BBAECVGX7ZKEM3UC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Lac bangle set is irrelevant for silver ring query.
+X20,FK-SHIECVF4BG6VGDG3,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant Ganesha showpiece for silver ring query.
+X20,FK-APREGUT8FZF9ZJDF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant kitchen apron for silver ring query.
+X20,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant box file stationery for silver ring query.
+X20,FK-NKCEBGJZEMQ4FK2F,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Stone necklace is irrelevant for silver ring query.
+X20,FK-NKCEBGJZSBED3DYZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Stone necklace is irrelevant for silver ring query.
+X20,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant pencil box for silver ring query.
+X20,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant pizza cutter for silver ring query.
+X20,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant pencil box for silver ring query.
+X20,FK-PTDEGYSENYHHCER9,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant stainless steel plate for silver ring query.
+X20,FK-RNGEAHG8GKFRK38B,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Gold ring instead of silver ring requested.
+X20,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant rubber ruler for silver ring query.
+X20,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant pencil box for silver ring query.
+X20,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Irrelevant cleaning broom for silver ring query.

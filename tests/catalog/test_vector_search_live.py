@@ -44,6 +44,15 @@ def test_vector_exact_ranks_by_meaning_and_reports_inference(semantic, encoder):
     assert {hit["retrieval_mode"] for hit in result["hits"]} == {"vector_exact"}
 
 
+def test_vector_exact_is_exhausted_only_when_every_eligible_listing_is_returned(semantic):
+    client, namespace = semantic
+    cut = search(client, namespace, query_text="wristwatch", mode="vector_exact", top_k=2)
+    assert cut["returned_count"] == 2 and cut["exhausted"] is False
+    full = search(client, namespace, query_text="wristwatch", mode="vector_exact", top_k=20)
+    assert full["returned_count"] == full["eligible_count"] == 6
+    assert full["exhausted"] is True
+
+
 @pytest.mark.parametrize("mode", ["vector_exact", "hybrid_exact"])
 def test_semantic_modes_never_relax_hard_filters(semantic, mode):
     client, namespace = semantic

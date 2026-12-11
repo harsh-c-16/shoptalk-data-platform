@@ -31,9 +31,11 @@ from psycopg.conninfo import make_conninfo
 
 from pipelines.catalog.adapter import database_url, run_import
 from pipelines.catalog.migrate import apply_variant
+from pipelines.catalog.normalize import clean_text
 from services.catalog import products, search
 from services.catalog.database import Database
 from services.catalog.errors import ServiceError
+from services.catalog.product_types import restrict_product_type
 from shared.contracts.catalog import PriceUpdateRequest, SearchRequest
 from shared.contracts.common import RequestContext
 
@@ -236,9 +238,35 @@ def clone_catalogue(connection, namespace, scale):
         )
 
 
-def hit_violations(intent, hit):
-    """Independent re-check of each returned hit against the requested constraints."""
+def category_paths(db, namespace, skus, known):
+    """category_path_folded by SKU, fetched once per SKU and never inside a timed call."""
+    missing = sorted(set(skus) - known.keys())
+    if missing:
+        with db.transaction() as tx:
+            known.update(
+                (row["sku"], row["category_path_folded"])
+                for row in tx.execute(
+                    "SELECT sku, category_path_folded FROM products "
+                    "WHERE namespace = %s AND sku = ANY(%s)",
+                    (namespace, missing),
+                ).fetchall()
+            )
+    return known
+
+
+def hit_violations(intent, hit, path=None):
+    """Independent re-check of each returned hit against the requested constraints.
+
+    A hit carries no category path, so a path-prefix query needs the listing's path passed in.
+    """
     violations = []
+    prefix = intent.get("category_path_prefix")
+    if prefix:
+        if path is None:
+            raise ValueError(f"{hit['sku']}: category path needed to check the path prefix")
+        wanted = [clean_text(segment).lower() for segment in prefix]
+        if list(path[: len(wanted)]) != wanted:
+            violations.append("category_path")
     if hit["stock_available"] <= 0:
         violations.append("stock")
     if intent.get("category") and hit["category"] != intent["category"]:
@@ -268,9 +296,13 @@ def make_request(spec, mode):
 
 
 def explain(connection, spec, namespace, mode, directory, variant):
-    """Plans for the two statements a search runs, kept as raw text."""
+    """Plans for the filter count and the ranking statement, the same text the service runs.
+
+    The lexical path's later hydrate of the top rows by SKU is not explained.
+    """
     variant = variant.replace("+", "-")
     request = make_request(spec, mode)
+    text = request.intent.query_text
     where, parameters = search.hard_filters(request.intent, namespace)
     statements = {
         "filter": (
@@ -278,19 +310,15 @@ def explain(connection, spec, namespace, mode, directory, variant):
             parameters,
         )
     }
+    rank_where, rank_parameters = restrict_product_type(where, parameters, text)
+    values = {**rank_parameters, "limit": request.top_k}
+    terms = connection.execute(f"SELECT numnode({search.TSQUERY}) > 0", {"text": text}).fetchone()[
+        0
+    ]
     if mode == "filter_only":
-        statements["rank"] = (
-            f"SELECT {search.HIT_COLUMNS} FROM {search.FROM_ELIGIBLE} WHERE {where} "
-            "ORDER BY p.price_minor, p.sku LIMIT 5",
-            parameters,
-        )
-    elif request.intent.query_text.strip():
-        statements["rank"] = (
-            f"SELECT {search.HIT_COLUMNS}, ts_rank(p.search_vector, {search.TSQUERY}) AS score "
-            f"FROM {search.FROM_ELIGIBLE} WHERE {where} AND p.search_vector @@ {search.TSQUERY} "
-            "ORDER BY score DESC, p.sku LIMIT 5",
-            {**parameters, "text": request.intent.query_text},
-        )
+        statements["rank"] = (search.filter_only_sql(rank_where), values)
+    elif terms:
+        statements["rank"] = (search.lexical_sql(rank_where), {**values, "text": text})
     used_index = False
     for name, (statement, values) in statements.items():
         lines = connection.execute("EXPLAIN (ANALYZE, BUFFERS) " + statement, values).fetchall()
@@ -371,7 +399,7 @@ def search_trial(variant, repetition, specs, out, source, scale, executions):
     url = scoped_url(schema)
     namespace = f"bench-search-{variant.lower().replace('+', '-')}-{repetition}"
     db = Database(url, reuse_connections="P1" in variant)
-    rows, plans_used = [], {}
+    rows, plans_used, paths = [], {}, {}
     context = experiment_context(namespace)
     try:
         build, table_bytes = prepare_variant(
@@ -383,7 +411,8 @@ def search_trial(variant, repetition, specs, out, source, scale, executions):
             rng.shuffle(order)
             for spec in order:
                 for _ in range(WARMUPS):
-                    search.search_catalog(db, NoEvents(), make_request(spec, mode), context)
+                    warm = search.search_catalog(db, NoEvents(), make_request(spec, mode), context)
+                    category_paths(db, namespace, [hit.sku for hit in warm.hits], paths)
                 for _ in range(executions):
                     started = perf_counter()
                     response = search.search_catalog(
@@ -391,6 +420,7 @@ def search_trial(variant, repetition, specs, out, source, scale, executions):
                     )
                     client_ms = (perf_counter() - started) * 1000
                     hits = [hit.model_dump(mode="json") for hit in response.hits]
+                    category_paths(db, namespace, [hit["sku"] for hit in hits], paths)
                     rows.append(
                         {
                             "variant": variant,
@@ -403,7 +433,12 @@ def search_trial(variant, repetition, specs, out, source, scale, executions):
                             "returned_skus": [hit["sku"] for hit in hits],
                             "scores": [hit["score"] for hit in hits],
                             "violations": sum(
-                                len(hit_violations(spec["request"]["intent"], hit)) for hit in hits
+                                len(
+                                    hit_violations(
+                                        spec["request"]["intent"], hit, paths.get(hit["sku"])
+                                    )
+                                )
+                                for hit in hits
                             ),
                             "filter_ms": response.timings_ms.filter,
                             "rank_ms": response.timings_ms.rank,
@@ -522,7 +557,7 @@ def summarize_search(rows, trials, scale, variants, executions):
     return summary
 
 
-def stress_level(db, requests, context, clients, seconds):
+def stress_level(db, requests, context, clients, seconds, paths):
     """Closed loop: each client thread sends its next request when the last one ends.
 
     Threads share one Database, as handler threads do in a service process, so waits for a free
@@ -544,8 +579,13 @@ def stress_level(db, requests, context, clients, seconds):
                 rejected += 1
                 continue
             latencies.append((perf_counter() - started) * 1000)
+            category_paths(db, context.namespace, [hit.sku for hit in response.hits], paths)
             violations += sum(
-                len(hit_violations(spec["request"]["intent"], hit.model_dump(mode="json")))
+                len(
+                    hit_violations(
+                        spec["request"]["intent"], hit.model_dump(mode="json"), paths.get(hit.sku)
+                    )
+                )
                 for hit in response.hits
             )
         return latencies, rejected, violations
@@ -590,10 +630,12 @@ def run_stress_experiment(arguments):
                     Path(arguments.source),
                     out / "import" / f"{variant}-{repetition}",
                 )
+                paths = {}
                 for spec, mode in requests:
-                    search.search_catalog(db, NoEvents(), make_request(spec, mode), context)
+                    warm = search.search_catalog(db, NoEvents(), make_request(spec, mode), context)
+                    category_paths(db, namespace, [hit.sku for hit in warm.hits], paths)
                 for clients in STRESS_CLIENTS:
-                    level = stress_level(db, requests, context, clients, arguments.seconds)
+                    level = stress_level(db, requests, context, clients, arguments.seconds, paths)
                     levels.append({"variant": variant, "repetition": repetition, **level})
                     print(f"rep {repetition} {variant}: {level}", flush=True)
             finally:

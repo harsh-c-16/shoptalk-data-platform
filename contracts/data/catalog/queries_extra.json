@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "rules_version": "flipkart-v1",
+ "purpose": "Extra W-SEARCH queries for vocabulary mismatch: paraphrase, use-case, typo and Hinglish. Written and committed before any search ran on them; 'meant' records what the writer had in mind and is never shown to a judge.",
+ "strata": {
+  "paraphrase": 5,
+  "use_case": 5,
+  "typo": 5,
+  "hinglish": 5
+ },
+ "split": {
+  "extra": 20
+ },
+ "queries": [
+  {
+   "query_id": "X01",
+   "stratum": "paraphrase",
+   "split": "extra",
+   "meant": "necklace or chain for women",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "neck chain for ladies",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X02",
+   "stratum": "paraphrase",
+   "split": "extra",
+   "meant": "mug",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "tea cup with handle",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X03",
+   "stratum": "paraphrase",
+   "split": "extra",
+   "meant": "perfume or deodorant for men",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "scent for men",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X04",
+   "stratum": "paraphrase",
+   "split": "extra",
+   "meant": "tablet cover or case",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "protective sleeve for tablet",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X05",
+   "stratum": "paraphrase",
+   "split": "extra",
+   "meant": "double bed sheet",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "bedspread for double bed",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X06",
+   "stratum": "use_case",
+   "split": "extra",
+   "meant": "infant wear, baby gift set",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "gift for a newborn baby",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X07",
+   "stratum": "use_case",
+   "split": "extra",
+   "meant": "wall decor, wall clock, painting",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "something to decorate my living room wall",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X08",
+   "stratum": "use_case",
+   "split": "extra",
+   "meant": "screen guard or tempered glass",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "stop my phone screen from cracking",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X09",
+   "stratum": "use_case",
+   "split": "extra",
+   "meant": "saree, lehenga, ethnic dress",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "what to wear to a wedding function for women",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X10",
+   "stratum": "use_case",
+   "split": "extra",
+   "meant": "school bag, pencil box, stationery",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "things my kid needs for school",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X11",
+   "stratum": "typo",
+   "split": "extra",
+   "meant": "bracelet for women",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "brcelet for women",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X12",
+   "stratum": "typo",
+   "split": "extra",
+   "meant": "wrist watch for men",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "wrist wach for men",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X13",
+   "stratum": "typo",
+   "split": "extra",
+   "meant": "coffee mug",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "cofee mug",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X14",
+   "stratum": "typo",
+   "split": "extra",
+   "meant": "gold plated earrings",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "gold plated earings",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X15",
+   "stratum": "typo",
+   "split": "extra",
+   "meant": "laptop bag",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "laptop bagg",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X16",
+   "stratum": "hinglish",
+   "split": "extra",
+   "meant": "kurti for girls or women",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "ladkiyon ke liye kurti",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X17",
+   "stratum": "hinglish",
+   "split": "extra",
+   "meant": "wrist watch for men",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "gents ke liye ghadi",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X18",
+   "stratum": "hinglish",
+   "split": "extra",
+   "meant": "kids' clothing",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "bacchon ke kapde",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X19",
+   "stratum": "hinglish",
+   "split": "extra",
+   "meant": "saree for a wedding",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "shaadi ke liye saree",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  },
+  {
+   "query_id": "X20",
+   "stratum": "hinglish",
+   "split": "extra",
+   "meant": "silver ring",
+   "request": {
+    "top_k": 5,
+    "mode": "lexical",
+    "intent": {
+     "query_text": "chandi ki angoothi",
+     "category": null,
+     "size": null,
+     "colour": null,
+     "material": null,
+     "max_price_minor": null,
+     "occasion": null,
+     "currency": "INR",
+     "brand": null,
+     "category_path_prefix": null
+    }
+   }
+  }
+ ]
+}

@@ -93,3 +93,59 @@ def test_pool_is_blinded_unlabelled_and_score_needs_labels(
     assert report["uniform_label_queries"] == ["H1"]
     assert lexical["held_out"]["ndcg_at_5_excluding_uniform"] is None
     assert lexical["dev"]["queries_excluding_uniform"] == 1
+    assert set(report["git"]) == {"commit", "dirty"}
+    by_query = {row["query_id"]: row for row in lexical["per_query"]}
+    assert set(by_query) == {"D1", "H1"}
+    assert by_query["D1"]["ranked"][0] == "FK-SHIRT1" and by_query["D1"]["unjudged"] == 0
+    assert by_query["H1"] == {
+        "query_id": "H1",
+        "split": "held_out",
+        "stratum": None,
+        "ndcg_at_5": pytest.approx(1.0),
+        "unjudged": 0,
+        "ranked": ["FK-WATCH1"],
+    }
+
+
+def test_refreshed_pool_keeps_earlier_rows_and_is_stable(
+    tmp_path, database_url, db, events, outbox_double
+):
+    namespace = "bench-h-" + uuid4().hex[:16]
+    import_rows(tmp_path, database_url, namespace, catalogue())
+    seed_stock(db, events.codec, namespace, ["FK-SHIRT1", "FK-SHIRT2", "FK-WATCH1"])
+    first, second = tmp_path / "first.csv", tmp_path / "second.csv"
+    # FK-DRESS1 has no stock, so no mode can return it: only keep puts it in the pool.
+    keep = {"D1": ["FK-DRESS1"]}
+    relevance.build_pool(db, namespace, first, modes=("lexical",), specs=specs(), keep=keep)
+    pairs = relevance.read_pairs(first)
+    assert "FK-DRESS1" in pairs["D1"] and len(pairs["D1"]) == len(set(pairs["D1"]))
+    with first.open(encoding="utf-8", newline="") as stream:
+        dress = next(row for row in csv.DictReader(stream) if row["sku"] == "FK-DRESS1")
+    assert dress["title"] == "Summer dress" and dress["label"] == ""
+    relevance.build_pool(db, namespace, second, modes=("lexical",), specs=specs(), keep=pairs)
+    assert second.read_bytes() == first.read_bytes()
+    with pytest.raises(ValueError, match="FK-GONE"):
+        relevance.build_pool(
+            db, namespace, second, modes=(), specs=specs(), keep={"D1": ["FK-GONE"]}
+        )
+
+
+def test_score_reports_whatever_splits_the_query_file_names(
+    tmp_path, database_url, db, events, outbox_double
+):
+    namespace = "bench-h-" + uuid4().hex[:16]
+    import_rows(tmp_path, database_url, namespace, catalogue())
+    seed_stock(db, events.codec, namespace, ["FK-WATCH1"])
+    labels = tmp_path / "labels.csv"
+    labels.write_text("query_id,sku,label\nH1,FK-WATCH1,3\n", encoding="utf-8")
+    extra = [{**spec, "split": "extra"} for spec in specs() if spec["query_id"] == "H1"]
+    lexical = relevance.score(db, namespace, labels, modes=("lexical",), specs=extra)["modes"][
+        "lexical"
+    ]
+    assert set(lexical) - {
+        "no_positive_label_queries",
+        "returned_results",
+        "unjudged_results",
+        "per_query",
+    } == {"extra"}
+    assert lexical["extra"]["ndcg_at_5"] == pytest.approx(1.0)

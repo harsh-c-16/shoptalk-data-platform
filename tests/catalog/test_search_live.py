@@ -2,9 +2,11 @@
 
 from uuid import uuid4
 
+import psycopg
 import pytest
 from starlette.testclient import TestClient
 
+from pipelines.catalog import experiments
 from services.catalog.app import create_app
 from services.catalog.events import SharedEvents
 from services.catalog.search import (
@@ -204,3 +206,24 @@ def test_namespace_without_a_catalogue_is_not_found(world):
     client, _, _ = world
     other = "bench-h-" + uuid4().hex[:16]
     assert search(client, other, expect=404)["error"]["code"] == "NOT_FOUND"
+
+
+@pytest.mark.parametrize("mode", ["lexical", "filter_only"])
+def test_explain_plans_the_ranking_statement_the_service_runs(world, database_url, tmp_path, mode):
+    _, namespace, _ = world
+    intent = dict.fromkeys(
+        ("category", "size", "colour", "material", "max_price_minor", "occasion")
+    )
+    spec = {
+        "query_id": "Q",
+        "request": {
+            "top_k": 5,
+            "intent": {**intent, "query_text": "blue shirt", "currency": "INR"},
+        },
+    }
+    with psycopg.connect(database_url, autocommit=True) as connection:
+        experiments.explain(connection, spec, namespace, mode, tmp_path, "B0")
+    plan = (tmp_path / "B0" / mode / "Q-rank.txt").read_text(encoding="utf-8")
+    # "shirt" restricts the product type, as search_catalog does before ranking.
+    assert "category_path_folded &&" in plan
+    assert ("CTE Scan on eligible" in plan) is (mode == "lexical")

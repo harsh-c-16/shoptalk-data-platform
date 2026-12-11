@@ -1,0 +1,946 @@
+query_id,sku,label,label_source,label_reason
+B01,FK-TSHE3HHZZMUH2HHA,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,T-shirt instead of a collared casual shirt.
+B01,FK-SHTEFAN3PQEHT4XY,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's shirt, wrong target gender."
+B01,FK-SHTECFPYKSAGHGH2,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's shirt, wrong target gender."
+B01,FK-BRAE3TSHXQXHZFZH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's bra, completely irrelevant product type."
+B01,FK-SHTEGQ6KKZAANJVZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for cotton men's shirt.
+B01,FK-SHTE4HZWKVAZHEDA,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's shirt, wrong target gender."
+B01,FK-BRAE3TSHYZHBYFBU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's bra, completely irrelevant product type."
+B01,FK-SHTEGQCHDMCA3TFD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for 100% cotton men's shirt.
+B01,FK-TSHE2MAEJSYE7ZQN,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,T-shirt instead of a collared casual shirt.
+B01,FK-BRAE3TSHYZTHHE2F,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's bra, completely irrelevant product type."
+B01,FK-SHTEGZZCHCEYJJ2J,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for cotton men's shirt.
+B01,FK-SHTE7RM6SDNRDNAP,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Poly cotton fabric blend instead of pure cotton.
+B01,FK-SHTEGZB8HYN9BCZK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for 100% cotton men's formal shirt.
+B01,FK-SHTE7HGFX3VAYKZ8,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's shirt, wrong target gender."
+B01,FK-SHTEGQCHN7FM4QDY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for 100% cotton men's shirt.
+B01,FK-SHTEJWHZKQGRNFG7,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for cotton men's shirt.
+B01,FK-SHTEJT4DCZAKK3YW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for cotton men's shirt.
+B01,FK-SHTE7RM6C8HKZGB6,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Poly cotton fabric blend instead of pure cotton.
+B01,FK-SHTE75NFZEQHJGVY,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cotton material is unconfirmed in product listing.
+B01,FK-SHTE7HGFXSVHFHTV,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's shirt, wrong target gender."
+B01,FK-BRAE3TSHYTS4FCU4,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's bra, completely irrelevant product type."
+B01,FK-SHTEGQCHMHPU9XFX,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cotton linen blend instead of pure cotton.
+B01,FK-BRAE3TSHVWYHGGWH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's bra, completely irrelevant product type."
+B01,FK-SHTEGQCHG5TRFMBC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for 100% cotton men's shirt.
+B01,FK-BRAE3TSHUSJJYKM7,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's bra, completely irrelevant product type."
+B01,FK-SHTE7HGFZD6RXZFZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's shirt, wrong target gender."
+B01,FK-SHTE26UEWQAQZTFQ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's shirt, wrong target gender."
+B01,FK-SHTEGQCHBEWQBVBT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for 100% cotton men's shirt.
+B01,FK-BRAE3TSHXZFRYAZQ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's bra, completely irrelevant product type."
+B01,FK-BRAE3TSHRTGMZA44,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's bra, completely irrelevant product type."
+B01,FK-SHTE7HGYGYWSBQGC,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's shirt, wrong target gender."
+B01,FK-BRAE3TSHVMCW7NDZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's bra, completely irrelevant product type."
+B01,FK-SHTDXYNYZBPHFFFX,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's shirt, wrong target gender."
+B01,FK-SHTEGQCH3BTXUHAH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for 100% cotton men's shirt.
+B01,FK-SHTE2FCTN7MYJCUW,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's shirt, wrong target gender."
+B01,FK-SHTEEV5FXESXZC6C,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for cotton men's shirt.
+B01,FK-TSHEJQ2FHCZZMUZB,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Henley T-shirt instead of regular shirt.
+B01,FK-SHTEJGESKVEMGRYR,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Linen fabric shirt instead of cotton shirt.
+B01,FK-TSHEGNVDSSTAG8C3,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,T-shirt instead of regular shirt.
+B01,FK-BRAE3TSHZ6KZBBZH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Women's bra, completely irrelevant product type."
+B02,FK-BRAE3TSHXQXHZFZH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a women's kurta."
+B02,FK-KTAEJJCHNHBQ9YFN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-BRAE3TSHVMCW7NDZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a women's kurta."
+B02,FK-KTAEGYZZNB6CDSEH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-BRAE3TSHRTGMZA44,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a women's kurta."
+B02,FK-BRAE3TSHVWYHGGWH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a women's kurta."
+B02,FK-KTAEJM2HDVVMKKSD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-BRAE3TSHYZHBYFBU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a women's kurta."
+B02,FK-KTAEGPBZAGHZJ9AG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-KTAEJM2HBGVBURPX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-KTAEGPBZFPCGGFKZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-KTAEJJCGNBEVSDFZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-BRAE3TSHZ6KZBBZH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a women's kurta."
+B02,FK-KTAEGPBZ6XEZTRWV,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-BRAE3TSHYTS4FCU4,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a women's kurta."
+B02,FK-BRAE3TSHUSJJYKM7,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a women's kurta."
+B02,FK-KTAEGZBRBFRH3MTF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-KTAEGYZZWT9ZYDQW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-KTAEGP95ZGVHWHT3,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-BRAE3TSHXZFRYAZQ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a women's kurta."
+B02,FK-KTAEGYZPAWSNTKGM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-KTAEGXWFWAUJTGWR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B02,FK-BRAE3TSHYZTHHE2F,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a women's kurta."
+B02,FK-KTAEJJCMAW9AZGZY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurta.
+B03,FK-NKCEBKWHGV6VDZBS,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Yellow gold plated necklace exact match for query.
+B03,FK-NKCEASN6TXJGHZUE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Rose gold plated necklace exact match for query.
+B03,FK-NKCE2F5HXGKRMKYZ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Necklace with unconfirmed gold plating.
+B03,FK-NKCEAPCWHHHAJHMT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Yellow gold plated necklace exact match for query.
+B03,FK-NKCEB3GZSB8GTXCT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Yellow gold plated necklace exact match for query.
+B03,FK-NKCEBUSTZRTHWKNB,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,18K yellow gold plated necklace exact match for query.
+B03,FK-NKCE69P8PMETSMRH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Gold plated zinc necklace exact match for query.
+B03,FK-NKCE9W4ZNQGHCENM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Yellow gold plated acrylic necklace exact match for query.
+B03,FK-NKCEBHGBYC9ZH3ZX,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Gold-toned metal necklace, not explicitly gold plated."
+B03,FK-NKCEBKWHJE7TWABZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Rose gold plated necklace exact match for query.
+B03,FK-NKCE5H4XW2PH6KFH,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Alloy necklace with unconfirmed gold plating.
+B03,FK-NKCEC9FM5A8PJSHZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,18K yellow gold plated necklace exact match for query.
+B03,FK-NKCEBVGGUEZCJZZR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,22K yellow gold plated necklace exact match for query.
+B03,FK-NKCECGVBKYNJGZZQ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silver plated necklace instead of gold plated.
+B03,FK-BBAE73VF6GBYSXQN,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bangle set, related jewellery item but wrong product type."
+B03,FK-BCHEGTZFDWMDGEJB,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Saree pin brooch, related jewellery item but wrong product type."
+B03,FK-NKCEC9FMCGECBZZT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,18K yellow gold plated necklace exact match for query.
+B03,FK-NKCEGNP35GW3UKNY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Yellow gold plated plastic necklace exact match for query.
+B03,FK-BBAEAX9RJMZKFY3H,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Glass bracelet, related jewellery item but wrong product type."
+B03,FK-NKCEBKWHPFP3FDUS,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Yellow gold plated necklace exact match for query.
+B03,FK-NKCEBG9BWANRRRS2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Rose gold plated necklace exact match for query.
+B03,FK-NKCED842FSG9PEQN,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silk dori necklace with unconfirmed gold plating.
+B03,FK-NKCEB3PRFEV5BERA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Yellow gold plated necklace exact match for query.
+B03,FK-NKCDYSR9YGEZHE9D,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Metal necklace with unconfirmed gold plating.
+B03,FK-NKCE7Y2Y4BFFU9A4,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Plastic necklace with unconfirmed gold plating.
+B03,FK-BBAECPQAHY5U8C9D,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Metal bangle, related jewellery item but wrong product type."
+B03,FK-NKCE8JUJEUE3HR4H,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Crystal glass necklace with unconfirmed gold plating.
+B04,FK-SHOEGDT7PZMGHKQF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Formal school shoes are not running shoes.
+B04,FK-SFFEHQVA8DK4UJYH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are completely irrelevant to running shoes.
+B04,FK-SFFEGJHUECHGZMZS,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are completely irrelevant to running shoes.
+B04,FK-SHOEHFH8RH7WHMZW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for running shoes.
+B04,FK-SHOEH76627H5HRHM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for running shoes.
+B04,FK-SFFEHTGHZGMHTZA7,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are completely irrelevant to running shoes.
+B04,FK-SHOEHGYNUNVJZYMZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for running shoes.
+B04,FK-SNDDYE2M83GSMVEJ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's flats are irrelevant to running shoes.
+B04,FK-SHOEGRUNZPJDGG2Y,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for running shoes.
+B04,FK-SHOEJ5YSJMX2HXRF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for running shoes.
+B04,FK-SHOEH7SY8PZPF9NE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for running shoes.
+B04,FK-SHOEBG6ZUGTSDGBU,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,unsure: Title says running shoes but description mentions flats.
+B04,FK-SHOEBYXXAZQYTHPG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Formal lace up shoes are not running shoes.
+B04,FK-SHOEH7622HVGTZUF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for running shoes.
+B04,FK-SFFEGJCHXGHYYYZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Flip flops are completely irrelevant to running shoes.
+B04,FK-SFFEHQVASF8FGSD7,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are completely irrelevant to running shoes.
+B04,FK-SHOEBG6ZDGSSUTHP,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,unsure: Title says running shoes but description mentions flats.
+B04,FK-SFFEGJHS8Z7DSTH3,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are completely irrelevant to running shoes.
+B04,FK-SHOEGEV4PTVSQTER,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for running shoes.
+B04,FK-SHOEHZMMPFYUGBGD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for kids running/school shoes.
+B04,FK-SFFEGWP99ZYHSHFM,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Flip flops are completely irrelevant to running shoes.
+B04,FK-SHOEG7FXJFJDFPBD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for running shoes.
+B05,FK-ACCE6DZC4YWVGMZH,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B05,FK-ACCE24MCBZCRCNBH,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screen guard for phone, not a back cover"
+B05,FK-ACCE2V5AZJ6UHPFW,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screen guard for phone, not a back cover"
+B05,FK-ACCEJUD8SHZPSDWQ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB cable for phone, not a back cover"
+B05,FK-ACCE4WJKQGGVYGT4,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screen guard for phone, not a back cover"
+B05,FK-ACCE6DZCHNHYHZZJ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B05,FK-ACCEJUD92GWTPCN2,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB cable for phone, not a back cover"
+B05,FK-ACCDCYB8NCGPEYEU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Case for tablet, not a phone"
+B05,FK-ECOEH4BXGVMBYEMG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Earphone cable organizer, not a back cover"
+B05,FK-ACCEABW85UJZ7BMZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B05,FK-ACCE6DZC4SANU636,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B05,FK-ACCE6DZCAGSQEW3B,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B05,FK-ACCE6DZC3FYVKWHK,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B05,FK-ACCEABW8QWGJANDU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B05,FK-SADEGYY4GFWHB68N,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"SIM adapter, not a phone back cover"
+B05,FK-ACCEABVYXNHCT8UE,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B05,FK-ACCE6DZCFX6JK8ZJ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B05,FK-ACCEYWF8SHVQDXP4,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screen guard for phone, not a back cover"
+B05,FK-ACCE6DZC6Y5ZYCZ7,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B05,FK-ACCEYYFYNFKKTZSZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screen guard for phone, not a back cover"
+B05,FK-ACCE6CRF92JBR2HT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match phone back cover
+B05,FK-ACCEABW8VUK4NHQS,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Back cover for tablet, not a phone"
+B06,FK-HLKEG2G4ZVHE7M9M,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Helmet lock is irrelevant to car seat covers.
+B06,FK-ACCEA66TZQRT23RN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Phone mount is irrelevant to car seat covers.
+B06,FK-ACCE74HCM54BZFAX,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Tablet and phone mount is irrelevant to car seat covers.
+B06,FK-CCVEFV4RRNH9FAHH,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Exterior car body cover, not an interior car seat cover."
+B06,FK-COVEJVF7ENJZTYCJ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query for car seat cover exactly.
+B06,FK-CCVEFV4XN2TQDQJZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Exterior car body cover, not an interior car seat cover."
+B06,FK-CCVE6FQUJHNHQVNQ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Exterior car body cover, not an interior car seat cover."
+B06,FK-CCVEFX3Y9DFJVJUU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Exterior car body cover, not an interior car seat cover."
+B06,FK-CGCEG28UCFAFNXBH,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Car grill cover, not a car seat cover."
+B06,FK-ACCE6J23PMCFS9ST,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone holder is irrelevant to car seat covers.
+B06,FK-CCVEFVXGHKNCVZ5A,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Exterior car body cover, not an interior car seat cover."
+B06,FK-CSOE94WXZHYY9AYH,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Steering wheel cover is a related car interior accessory.
+B06,FK-CCVEG4ENZJCWD3C6,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Exterior car body cover, not an interior car seat cover."
+B06,FK-VAREJGRDFHF3QNRK,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car armrest is a related car interior accessory.
+B06,FK-TWCEBZZUUZS54TFU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Two wheeler cover is irrelevant to car seat covers.
+B06,FK-ACCEBEZZEQZ3SSAZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile stand is irrelevant to car seat covers.
+B06,FK-VAREJGRFHDKSGZT9,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car armrest is a related car interior accessory.
+B06,FK-CCVEFX3WAZFJA92K,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Exterior car body cover, not an interior car seat cover."
+B06,FK-CCVEFX3XNKFEF843,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Exterior car body cover, not an interior car seat cover."
+B06,FK-TWCEA96ED9EZN9UW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Two wheeler cover is irrelevant to car seat covers.
+B06,FK-ACCE73VFWU9JYKEF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Steering phone holder is irrelevant to car seat covers.
+B06,FK-ACCE93ZDRDSJD3RG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car phone holder is irrelevant to car seat covers.
+B06,FK-CCVEFX5JZHYKHHHF,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Exterior car body cover, not an interior car seat cover."
+B07,FK-SHIE9J6PUWBGKCAJ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a decorative wooden wall decor showpiece.
+B07,FK-STIEAE2Z8QXAZSD7,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker is a substitute for wall decor showpieces.
+B07,FK-RCLEE2NJGGZXXA3Q,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Rice lights are general decor lights, not a wall showpiece."
+B07,FK-STIE78RVZS6NH3SW,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker is a substitute for wall decor showpieces.
+B07,FK-SHIEA47THGAJETFH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall-mounted clock showpiece matches wall decor showpiece.
+B07,FK-SHIEGRYVSHD9HAF2,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Showpiece that is not explicitly for wall decor.
+B07,FK-SHIEBCQZFENB4BGC,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Tealight stand showpiece, not explicitly wall-mounted decor."
+B07,FK-STIEGGF6DZHYPYK4,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker is a substitute for a wall showpiece.
+B07,FK-SHIEGFC2FMKUGNZZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a wall hanging showpiece.
+B07,FK-SHIEGSDVTESTQFAQ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,A desk pen stand is not a wall decor showpiece.
+B07,FK-SHIE9J6PRGFHJHRY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wooden Jharokas are traditional wall hanging decor showpieces.
+B07,FK-WLPEGHDFJ4UKCRMY,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Wallpaper is wall decor, but not a showpiece."
+B07,FK-SHIE9J6QKG4SD5WG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an iron wall decorative showpiece.
+B07,FK-SHIDYPABZUZ7PZVW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a wall showpiece.
+B07,FK-SHIE5HBGWKWJWFRA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a wall decor showpiece set.
+B07,FK-STIE34TGNPF6MC8K,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker is a substitute for wall decor showpieces.
+B07,FK-STIEAE2ZRKWBFNSP,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker is a substitute for wall decor showpieces.
+B07,FK-SHIE9J6PFGP9DZAH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall hanging letter box showpiece matches wall decor showpiece.
+B07,FK-STIE67GJZUHZG9C6,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker is a substitute for wall decor showpieces.
+B07,FK-RCLEYW4PKHPWGSDV,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Rice lights are decor accessories, not a wall showpiece."
+B07,FK-RCLEYW4P9GHDHBFR,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Rice lights are decor accessories, not a wall showpiece."
+B07,FK-SHIE9J6PH5ZKV7YX,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Showpiece statue not specified for wall mounting.
+B07,FK-RCLEYW4PFFSAFZKT,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Rice lights are decor accessories, not a wall showpiece."
+B07,FK-SHIE954FZSSHYFGG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a wall hanging showpiece.
+B07,FK-SHIE5HBGDYSHVA5R,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a wall decor showpiece set.
+B07,FK-RCLEYW4QUXFKRMGU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Rice lights are decor accessories, not a wall showpiece."
+B07,FK-STIE7VYZRDVMCHFH,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wall sticker is a substitute for wall decor showpieces.
+B07,FK-RCLEYW4PFKNHDUHX,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Rice lights are decor accessories, not a wall showpiece."
+B08,FK-CBKEAHJXG8EJYDY6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Contains fruit massage cream for face.
+B08,FK-CBKEGSG7XXSCTME7,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Nourishing face skin cream matches query exactly.
+B08,FK-CBKEAHJXG59ZQPH4,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes fruit massage cream for face.
+B08,FK-SNREBR5MZHSPP6SQ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sunscreen lotion is a usable substitute for face cream.
+B08,FK-CBKEAHJXYZ5EHUFX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes fruit massage cream for face.
+B08,FK-LPBEGAKKCYHXZKJH,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Lip balm is for lip care, not face cream."
+B08,FK-CBKEBFJWZX38FQSK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes fruit massage cream for face.
+B08,FK-CBKEHGUY3GEHDSFY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes anti-marks face cream.
+B08,FK-CBKEAHJXUF3XZVC2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes fruit massage cream for face.
+B08,FK-CBKE9WKTKZDY7GGH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes fruit massage cream for face.
+B08,FK-LSKE9HQNUZMHBSDJ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Lipstick is a cosmetic product, not face cream."
+B08,FK-CBKEAHJXBZEJJ8JN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes fruit massage cream for face.
+B08,FK-SNRE6DNNHRCCZ6VK,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sunscreen lotion is a usable substitute for face cream.
+B08,FK-CBKEBFJWFQZZ2KGZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes fruit massage cream for face.
+B08,FK-MNKE8ZWFT44GRURB,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Unrelated product, not face cream."
+B08,FK-SMPEJWCKPNNPDVKG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Beard wash is for beard care, related item."
+B08,FK-LSKE5U4JKDMDSVF5,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Lipstick is a cosmetic product, not face cream."
+B08,FK-CAGDYPBWA7RBUBYT,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Vague gift set combo, not face cream."
+B08,FK-SOPDFZRFNPZKTDG8,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bath soap is a related personal care cleansing product.
+B08,FK-CBKEAHJXYMKYBFJC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes fruit massage cream for face.
+B08,FK-CBKEBFJWGCTVNSVJ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes fruit massage cream for face.
+B08,FK-CBKEAHJXYGJHFCBT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes fruit massage cream for face.
+B08,FK-LPBEG9CUAWK3TF33,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Lip balm is for lip care, not face cream."
+B09,FK-CPCEFH9YCGUDCXYH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cushion cover is irrelevant to double bed sheet.
+B09,FK-BTWEBTHDXYWMTHZY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bath towel is irrelevant to double bed sheet.
+B09,FK-CPCEJCCPYGHSTWTF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cushion cover is irrelevant to double bed sheet.
+B09,FK-CPCDZT9ZRGTKANYZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cushion cover is irrelevant to double bed sheet.
+B09,FK-BDSE7WQ37UVSX7SK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for double bed sheet.
+B09,FK-BDSEJT9UQWHDUBH4,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for king sized double bed sheet.
+B09,FK-CPCEJCCPQKBGD2NH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cushion cover is irrelevant to double bed sheet.
+B09,FK-CPCE6RHH7EKSBV5X,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cushion cover is irrelevant to double bed sheet.
+B09,FK-CPCECTDWUSGCYB7B,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cushion cover is irrelevant to double bed sheet.
+B09,FK-BLAEEHE5PXHBZ5MB,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blanket is a related bedding product, not a bed sheet."
+B09,FK-BLAEFNYCRGTHXXEX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Top sheet is a flat bed sheet.
+B09,FK-BDSE7FQ52B4P2Y6G,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for double bed sheet.
+B09,FK-BDSEJTHGGZH3HSJF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for double bed sheet.
+B09,FK-BDSEJSEZYPCYRTHS,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for double bed sheet.
+B09,FK-CPCE49C9W7EFFSSS,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cushion cover is irrelevant to double bed sheet.
+B09,FK-BTWDYMY2AY556WZV,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Towel set is irrelevant to double bed sheet.
+B09,FK-BDSEGGFARZSB4SHY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for double bed sheet.
+B09,FK-BLAEFNYCWVERCSRX,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,unsure: Top sheet/blanket is a substitute or related bedding product.
+B09,FK-BDSEJTHQJSEAEEJZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for double bed sheet.
+B09,FK-BDSEJJCKFGYZR4GS,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for double bed sheet.
+B09,FK-CPCE5YKSD8HVN6NG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cushion cover is irrelevant to double bed sheet.
+B09,FK-BDSEJTHNGWVGWWQU,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for double bed sheet.
+B10,FK-MUGE5HG8VVGMBN5M,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-MUGE92Z4SGPZP3JJ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-PACE7QHJGYKXGM5W,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to a coffee mug.
+B10,FK-PACEY7PZX958DH5S,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to a coffee mug.
+B10,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to a coffee mug.
+B10,FK-PACE3P9ASGJSV5KW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to a coffee mug.
+B10,FK-MUGE6S9YZ25CHZRN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-MUGE6SYUDDPPJDKT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-MUGE7DUFGUZDQMTQ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-PACE7RRFT47PZGPU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to a coffee mug.
+B10,FK-MUGEB7J7GMQTWDP6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-MUGEB7J7SPWJTRDC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-MUGECEVFKB5RER6P,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant to a coffee mug.
+B10,FK-PACE5P38T4FEUHZC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to a coffee mug.
+B10,FK-MUGE75ZZ2ZYSR3TR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-PACEBQ5THBFZZYUX,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to a coffee mug.
+B10,FK-MUGEYYXFNGQ6A3FP,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Kids mug for a general query; wrong audience.
+B10,FK-MUGEJWBRFZJHGSBG,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Personalized mug with a specific name not requested.
+B10,FK-MUGE7DUFB3MZZN79,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-MUGE6ZDZRKBKEHPF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-PACEBHCUHAYSM8PF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to a coffee mug.
+B10,FK-MUGECEVFKZHBDRWM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-MUGECEVF6QB99RWA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-MUGE7DUFEC3VUZMF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B10,FK-MUGE8DAUVTATCUYH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ceramic coffee mug matching the search query.
+B11,FK-USGEDSGQDG8VUQWT,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-LACEGEZAFNV6YHHF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-USGEDPZZN22CNEUT,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-ACCDSY8EGJPW7RJB,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Laptop battery is a laptop replacement part, not a skin."
+B11,FK-USGE9BCMJNVX6ZGV,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-USGE9ZHVSVH9FVHP,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-LACEGEZDGBBEJGZ6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-USGEBZZ3Y567FZKP,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-LACEGEZDXJMYZFMA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-LACEGEZBC67ZS5NR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-USGEDSGQYHMHBZGH,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-USGE9ZNJ2JKFNKH6,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-USGEBHHGHGUYVCZ8,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-LACEGEZDGRYHKZWT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-LACEGEZBUKFAFH2E,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-ACCDSY8EAED5TGZY,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Laptop battery is a laptop replacement part, not a skin."
+B11,FK-USGEDSGQRARFSKZC,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-LACEGEZDFYZYZQ7B,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-LACEGEZBYUAA7ZWB,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-LACEGEZA6MYSFYHT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-USGE8R7KG4TYZPV5,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-LACEGEZD7WRGFAAG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-USGEDSGQ9W2FYVYT,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-ACCDSY8E3XGY8UFZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Laptop battery is a laptop replacement part, not a skin."
+B11,FK-USGEDSGQPYKN9YKU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"USB LED light is a laptop accessory, not a laptop skin."
+B11,FK-LACEGEZANRT84UMY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-ACCDSY8ERUYRYSUA,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Laptop battery is a laptop replacement part, not a skin."
+B11,FK-ACCDPDJVGNGNX7QE,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Laptop battery is a laptop replacement part, not a skin."
+B11,FK-LACEGF4N3CAXZDKH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-LACEGEZDCYHQM2WG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-LACEGEZGTVHNGAF2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Laptop skin set matches the requested product.
+B11,FK-ACCDSY8EHHF5TSKC,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Laptop battery is a laptop replacement part, not a skin."
+B12,FK-WATEHYHNCANKP5VZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATE5ZJZCGQUNQYF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATD9H76PGK9R3E2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATEHYVPGMHURTKG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATEHYHPZSDEGFBT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATEBGPF2YN8ZRHN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WTBEJ6ZNMSWNYHEU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Leather bracelet accessory, not a watch."
+B12,FK-WATEHYVPYJFYVTYE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATEAYZJBFJXB4FZ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Digital watch instead of requested analog watch.
+B12,FK-WATECZKY7QX38DNH,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Digital watch instead of requested analog watch.
+B12,FK-WATEHYJBSKK8HHKC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATE9R7HUBNEKXRQ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Digital watch instead of requested analog watch.
+B12,FK-WATEHYUDCRJMEMQC,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Digital watch instead of requested analog watch.
+B12,FK-WATE6GAQSZYB3FKY,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Digital watch instead of requested analog watch.
+B12,FK-WTBEJ9RTQQMB9VYE,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Silicone wristband accessory, not a watch."
+B12,FK-WATDDXF3D4SGXCW8,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATEEGTHCNRZFZ5Y,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATD9H76YMYPCMCK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATE7QKBJMGNXQRQ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATD9H76GF3QFV22,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATD9H76UHVYGDPA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATEHYJS3XNCZUSE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATE7QKBYZGYYF43,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATEDZ9FUHPEQQZF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATD9H766HFJKMBM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B12,FK-WATEAUABHVPGRBAS,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Digital watch instead of requested analog watch.
+B12,FK-WATEHYU2ZR3UTGRK,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Digital watch instead of requested analog watch.
+B12,FK-WATEYAP3K2QQQWDH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for an analog wrist watch.
+B13,FK-SRTEEYREHHHZZGGG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Baby shorts are related baby clothing, not a romper."
+B13,FK-DRPEHYHG9YYHD2HH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-FDUE6ZHHR9AAKU2B,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Food grade plastic item is irrelevant to baby romper.
+B13,FK-DRPEHYHH78DZHUZG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-DRPEHYHETEJFKK94,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-BOLEGTGHZXZM3HHG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-FDUE6ZHHEEHEHRQD,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Party supply item is irrelevant to baby romper.
+B13,FK-DRPEGXZSYEBPKP46,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-DRPEGXZUPDVVDCZV,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-PHFDWUHW25WAWXHY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Photo frame is irrelevant to baby romper.
+B13,FK-DRPEHS7GGAEJHWGH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-SRTEEYRERRHA543N,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Baby shorts are related baby clothing, not a romper."
+B13,FK-BTWEHQVQ5VBYE54K,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Hair towel is irrelevant to baby romper.
+B13,FK-DRPEGXZTUFCYFU6J,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-DRPEHYHE9ZXNVZFD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-TSHECNFS9HYANZZP,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Baby t-shirt is related baby clothing, not a romper."
+B13,FK-SRTEEYRFQD9V9YBT,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Baby shorts are related baby clothing, not a romper."
+B13,FK-DRPEHZABCC2H27FM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-JUMECNJURHHGKSXR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Product is a pack of baby rompers.
+B13,FK-DRPEHYHFQ8KHHZHW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for baby romper.
+B13,FK-SRTEEYREBSQJ9XEG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Baby shorts are related baby clothing, not a romper."
+B14,FK-PCSE4SFFJSWJZVH4,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Self watering planter, unrelated to drill machine"
+B14,FK-PCSED7G5QSRGNGTW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, unrelated to drill machine"
+B14,FK-CUTDTXFGNGUGSKXH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Glass cutter, unrelated to drill machine"
+B14,FK-SHMECRRMZRZKQEHM,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Construction helmet, unrelated to drill machine"
+B14,FK-PCSEAYRTWFFHXZF7,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, unrelated to drill machine"
+B14,FK-SHMECRHENT38D2TD,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Construction helmet, unrelated to drill machine"
+B14,FK-SBSDUTY7VSABNSCK,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screwdriver bit set, accessory for drill machines"
+B14,FK-KBHEGN9ZV9CGHHBP,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Cabinet knob, unrelated to drill machine"
+B14,FK-SBSDUTY7VBTVKMFF,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screwdriver bit set, accessory for drill machines"
+B14,FK-PCSEBDFUMFZZQDJW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, unrelated to drill machine"
+B14,FK-KBHEGPKX86TJTTFY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Cabinet knob, unrelated to drill machine"
+B14,FK-SHMECQWKZVRQJVY7,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Construction helmet, unrelated to drill machine"
+B14,FK-SBSDUTY7AZYZWSQS,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screwdriver bit set, accessory for drill machines"
+B14,FK-SBSDUTY7HTCTHD5V,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screwdriver bit set, accessory for drill machines"
+B14,FK-SHMECRRNMKDPFVNF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Fire fighting helmet, unrelated to drill machine"
+B14,FK-SBSDUTY7JJXG2ZNK,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screwdriver bit set, accessory for drill machines"
+B14,FK-SBSDUTY7DB4PDJJS,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screwdriver bit set, accessory for drill machines"
+B14,FK-PCSEBD5MCK4SUCHD,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, unrelated to drill machine"
+B14,FK-PCSDY5AFFQG43YQW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, unrelated to drill machine"
+B14,FK-SBSDWUCHYMHGG4NT,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Screwdriver bit set, accessory for drill machines"
+B15,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is not a soft toy.
+B15,FK-STFE9EQ8NNHPV9TC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Teddy bear is a soft toy.
+B15,FK-ETYEGW59FFDEFGMU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wooden learning toy is not a soft toy.
+B15,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is not a soft toy.
+B15,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is not a soft toy.
+B15,FK-PBXE9242JZFTYT28,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is not a soft toy.
+B15,FK-PBXE6ZHNEV6RHNYG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Soft fur pencil box is stationery, not a soft toy."
+B15,FK-PBXE4Q7YQTAVQEFG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is not a soft toy.
+B15,FK-RCTECNPQGGB4ZGAZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Remote control toy car is not a soft toy.
+B15,FK-ETYEGYDFUSD2HGAU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Educational science toy is not a soft toy.
+B15,FK-ETYEFUYSEGFP6E3T,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Learning laptop toy is not a soft toy.
+B15,FK-MTYEJKESAJVRTGSS,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Musical stuffed teddy bear is a soft toy.
+B15,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is not a soft toy.
+B15,FK-MTYEJK8YQWJQUFY5,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Musical drum toy is not a soft toy.
+B15,FK-PBXE8GCDESXMGVNM,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Soft fur pencil box is stationery, not a soft toy."
+B15,FK-PBXE6ZHNGZREWWHR,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Soft fur pencil box is stationery, not a soft toy."
+B15,FK-PBXE6P4FHJJCQZXZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Pouch pencil box is stationery, not a soft toy."
+B15,FK-RCTDWTG6YVYEMHEA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Remote control toy car is not a soft toy.
+B15,FK-PBXE5SUCMQSQA7G8,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is not a soft toy.
+B15,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Metal pencil box is not a soft toy.
+B15,FK-STFDTGQZGEVP2HAM,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Stuffed pillow toy is a close substitute for soft toy.
+B15,FK-STFEEDTY2ZGNZFTH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Stuffed bear is a soft toy.
+B15,FK-STFE9EQ8MZRNQMJF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Teddy bear is a soft toy.
+B15,FK-TWPEJY2GE44RBSEC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Disk shooter toy is not a soft toy.
+B15,FK-AFGEFM63YQH4WHRH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Marble run toy set is not a soft toy.
+B16,FK-TOPEHZNZ9YZYYAPU,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Top instead of dress, but works as a party wear substitute."
+B16,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely irrelevant to party wear dress.
+B16,FK-DREEFJ44SMEHZZFV,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"It is a dress, but party wear attribute is not confirmed."
+B16,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is completely irrelevant to clothing.
+B16,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is completely irrelevant to party wear dress.
+B16,FK-SHOE6ZEBTRHQ4DDG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Footwear is an accessory, not a dress."
+B16,FK-TOPEHZNZ6BCHRYZC,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Top instead of dress, but works as a party wear substitute."
+B16,FK-SHOE6ZEBZXH2KMGN,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Footwear is an accessory, not a dress."
+B16,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to clothing.
+B16,FK-DREEDVHXSAAZSBTZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Party wear maxi dress/gown matches the query perfectly.
+B16,FK-TOPEBUTMCXPBY7FK,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Top instead of dress, but works as a party wear substitute."
+B16,FK-SHOEGSNVQN4HAGV2,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Party wear shoes are footwear accessories, not a dress."
+B16,FK-TOPEHZNP4QZHVTDW,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Top instead of dress, but works as a party wear substitute."
+B16,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to clothing.
+B16,FK-SHOE9YD3REFDCPBR,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Footwear is an accessory, not a dress."
+B16,FK-SHODX6XFHPZUHNDX,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Footwear is an accessory, not a dress."
+B16,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to clothing.
+B16,FK-SHOE3EZFRNXJHVDP,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Footwear is an accessory, not a dress."
+B16,FK-DREEFJ44EBBUEKKY,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"It is a dress, but party wear attribute is not confirmed."
+B16,FK-DREEBZB5XEMEEF3Z,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Dress described explicitly as a party pick.
+B16,FK-DREEEYGRYGXYB9BU,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual dress; party wear attribute is missing.
+B16,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely irrelevant to clothing.
+B16,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to clothing.
+B16,FK-DREEDVHXDYJCAEBP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Party wear maxi dress/gown matches the query perfectly.
+B16,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely irrelevant to clothing.
+B16,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely irrelevant to clothing.
+B16,FK-TOPEHZNNEKEGYNQE,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Top instead of dress, but works as a party wear substitute."
+B16,FK-DREEDVHXJGJWQHVE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Party wear maxi dress/gown matches the query perfectly.
+B16,FK-KRTEJHFEDSHWJXKA,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Party wear kurti serves as a close dress substitute.
+B17,FK-PACED7HVHJQHDZQC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pizza cutter is completely unrelated to a wallet.
+B17,FK-FAFEGBUQHQCSNJZK,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Box file is completely unrelated to a leather wallet.
+B17,FK-CLTEGE4SGRTVHXAW,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Artificial leather clutch is a close substitute for a leather wallet.
+B17,FK-BBAE9K7BXFUTDNBK,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Leather bracelet is a related leather accessory, not a wallet."
+B17,FK-PBXE9WEVHF3ZBQHW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely unrelated to a wallet.
+B17,FK-BELEG68SBMZFFN5Z,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Leather belt is a related leather accessory, not a wallet."
+B17,FK-CLTEJ5ZZ4NDQF2MV,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Genuine leather clutch is a close substitute for a leather wallet.
+B17,FK-PBXE4Q7YBMXJ53ZG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely unrelated to a wallet.
+B17,FK-FAFEGERRHKYQWVKE,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Leather document file is a related leather organizer, not a wallet."
+B17,FK-PBXE4Q7YJFDBEHFH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely unrelated to a wallet.
+B17,FK-CLTEJ5ZZMTBYXWZQ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Genuine leather clutch is a close substitute for a leather wallet.
+B17,FK-RLRDY36SXZNHEQWA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ruler is completely unrelated to a wallet.
+B17,FK-BKPEHTGBH5GGWENP,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Leather backpack is a related leather bag, not a wallet."
+B17,FK-PBXE4Q7YW6GNMRTE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely unrelated to a wallet.
+B17,FK-SFFEGF6KZ9PPM4SN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Slippers are footwear, unrelated to a wallet."
+B17,FK-PBXE4Q7YF5KUYJYW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pencil box is completely unrelated to a wallet.
+B17,FK-ACCEJR2FXPFFX5H3,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,iPad wallet case cover is an accessory for a tablet.
+B17,FK-SOFEE7ACBVAGKYUV,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Leather sofa is completely unrelated to a wallet.
+B17,FK-CLTEJ5ZZGWBAZUWR,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Genuine leather clutch is a close substitute for a leather wallet.
+B17,FK-CLTEJ5ZZUZKHHYDK,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Genuine leather clutch is a close substitute for a leather wallet.
+B17,FK-SHOEJKQNFKGHKDWS,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Leather loafers are footwear, unrelated to a wallet."
+B17,FK-SCHE3Z7QSZFDN5HA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Electrical switch is completely unrelated to a wallet.
+B17,FK-CLTEJ5ZZGBP4JGGE,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Genuine leather clutch is a close substitute for a leather wallet.
+B17,FK-BMBEHPAGGDSSYMUZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Broom is completely unrelated to a wallet.
+B18,FK-BRAE3TSHVMCW7NDZ,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-ACBEA4498A9CBFRX,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-BRAE3TSHYZHBYFBU,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-BRAE3TSHZ6KZBBZH,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-ACBEA449GB89ADNG,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-ACBEA449EDYHB9ZA,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-ACBEA4496CMCQZCU,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-ABQEJ7YQTNQGMXZV,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-ACBEA4495H4WS89A,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-BRAE3TSHXZFRYAZQ,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-BRAE3TSHVWYHGGWH,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-BRAE3TSHRTGMZA44,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-ACBEA4494GNXG3TZ,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-ACBEA449AW9GBEUE,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-ACBEA4496TX8ZZV4,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-BRAE3TSHUSJJYKM7,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-ACBEA4498TDPW6JP,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-BRAE3TSHYZTHHE2F,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-BRAE3TSHYTS4FCU4,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B18,FK-BRAE3TSHXQXHZFZH,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+B19,FK-RNGEH3ESHHQAGGTP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver gemstone ring matches the query.
+B19,FK-RNGEAY8GRWYMYSAK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silver turquoise ring matches the query.
+B19,FK-RNGEBD45KWPUJG3F,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silver rhodium ring with Swarovski crystal matches the query.
+B19,FK-RNGEH3ESCEYFDG6V,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver quartz ring matches the query.
+B19,FK-RNGE7GVYTUPHQRYK,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,White gold ring is a close substitute for silver ring.
+B19,FK-RNGEB8AG2HHBGBH5,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,92.5 sterling silver crystal ring matches the query.
+B19,FK-RNGEH3ESYHZF3GHM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver gemstone ring matches the query.
+B19,FK-RNGEH3EV5SBNBHCC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver ring matches the query.
+B19,FK-RNGEH3EVAD3HVPPR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver hematite ring matches the query.
+B19,FK-RNGEB84Z6NCDPEVN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silver crystal ring matches the query.
+B19,FK-RNGEH3EVGJ9YGYHX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver turquoise ring matches the query.
+B19,FK-RNGEH3EUZSMGYMU2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver garnet ring matches the query.
+B19,FK-RNGE9B79KRZG5UWK,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Yellow gold ring contradicts requested silver material.
+B19,FK-RNGECQP4BZZ8HYBA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,925 sterling silver amethyst ring matches the query.
+B19,FK-RNGEFKBYME7B3AVK,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,White gold ring is a close substitute for silver ring.
+B19,FK-RNGEJUGGQYXFWMET,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silver pearl ring matches the query.
+B19,FK-RNGEH3ESGH2PTCHE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver ruby ring matches the query.
+B19,FK-RNGEH3ERFUQUV3UN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver onyx ring matches the query.
+B19,FK-RNGEAY8GGPJTHDVB,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silver turquoise ring matches the query.
+B19,FK-RNGEH3ESZASB7FHM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver pearl ring matches the query.
+B19,FK-RNGEH3ERSQJC6JVQ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver pearl ring matches the query.
+B19,FK-RNGEAY8GWSHGGMQ6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Silver turquoise ring matches the query.
+B19,FK-RNGED5YAZMEZYGGB,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver diamond ring matches the query.
+B19,FK-RNGEH3EUYRBNXK9N,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver gemstone ring matches the query.
+B19,FK-RNGE7KFY3XZNZS48,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sterling silver diamond ring matches the query.
+B20,FK-SHOEBG6ZDGSSUTHP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Running shoes match the requested sports shoes.
+B20,FK-SHOEEPF8KWHTJ9A7,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Cricket shoes are a specific type of sports shoes.
+B20,FK-SNDEBDGSBAGMVRBE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Flats/flip-flops are not sports shoes.
+B20,FK-SHOEGJK85Z3TSXZE,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual canvas sneakers serve as a plausible substitute for sports shoes.
+B20,FK-SFFEHK9JZTUFV3HN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are not sports shoes.
+B20,FK-SFFEJUBUUFGT6TYA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Flip flops are not sports shoes.
+B20,FK-SHOE58EKXSEYAYX6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sport walking shoes match the requested sports shoes.
+B20,FK-SHOECKEYFVTA6E8S,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sneakers are a close substitute for sports shoes.
+B20,FK-SHOEGVQCT2ZSGUHY,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual canvas shoes are a plausible substitute for sports shoes.
+B20,FK-SHOEGPFVFYEUEA5F,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual canvas sneakers are a plausible substitute for sports shoes.
+B20,FK-SNDEJMK8J2ZEZJKX,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wedges are not sports shoes.
+B20,FK-SHODZ5YHTEHZTR3V,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Boat shoes are casual shoes, acting as a substitute."
+B20,FK-SHOEJTNN3EATFHFG,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual canvas shoes are a plausible substitute for sports shoes.
+B20,FK-SNDDYE2M83GSMVEJ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Flats are not sports shoes.
+B20,FK-SHOEGVPQHZ5VUGAB,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual canvas shoes are a plausible substitute for sports shoes.
+B20,FK-SHOEBG6ZUGTSDGBU,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Running shoes match the requested sports shoes.
+B20,FK-SHOEJRF2TEXACAKZ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual canvas shoes are a plausible substitute for sports shoes.
+B20,FK-SNDE3SNFMHARS463,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sports sandals are a variant/substitute for sports shoes.
+B20,FK-SNDEBDGSABAC5MMV,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Flats/flip-flops are not sports shoes.
+B20,FK-SNDE8AVMTGHYSJZH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Flats are not sports shoes.
+B20,FK-SHOEHDF4PSUGJXAQ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Walking sports shoes match the requested query.
+B20,FK-SNDEJMK8HWAQEPQY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wedges are not sports shoes.
+B20,FK-SNDEBDGSCHSVQYYE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Flats are not sports shoes.
+S01,FK-BRAEGG4P8HYHRAC9,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sports bra is not a shirt
+S01,FK-FABEGPFVMDQBDMBY,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Unstitched fabric is not a ready-made shirt
+S01,FK-FABEGPFVF5CEHHDV,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Unstitched fabric is not a ready-made shirt
+S01,FK-BRAEAM6P8NGS3EYZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bra is not a shirt
+S01,FK-BRAEB2ZTMFRTJDDF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bra is not a shirt
+S01,FK-FABE92NVJWFVRWTZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blouse fabric is unstitched material, not a shirt"
+S01,FK-FABE9TBEMXEJWZYG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Salwar suit material is not a shirt
+S01,FK-BRAE6YVWFYHZRV5Z,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bra is not a shirt
+S01,FK-BRAEB2ZTTWEGF3DD,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bra is not a shirt
+S01,FK-BRAEB2ZTYW2ZVNAZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bra is not a shirt
+S01,FK-BRAE3TSHYZTHHE2F,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bra is not a shirt
+S01,FK-BRAEBBMQZHSZNF4N,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bra is not a shirt
+S01,FK-BRAE2NF6QBUFMJTU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bra is not a shirt
+S01,FK-BRAECGQ4GW73HJFV,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"T-shirt bra is an undergarment, not a shirt"
+S01,FK-BRAE3TSHVMCW7NDZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bra is not a shirt
+S01,FK-FABE9336YZVWPEZ3,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blouse fabric is unstitched material, not a shirt"
+S01,FK-FABEGPFVBJGCF5GD,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Unstitched fabric is not a ready-made shirt
+S01,FK-FABE93H9AGWMNDJR,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Blouse fabric is unstitched material, not a shirt"
+S01,FK-FABEH2JKYTARAYRD,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Semi-stitched suit material is not a shirt
+S01,FK-BRAE8GDGSKTVFQZE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bra is not a shirt
+S02,FK-FABEHAEDAWVHTXB2,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Unstitched fabric for making a kurti is a related item.
+S02,FK-KRTECQSNY3GFESAZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurti.
+S02,FK-BRAE3TSHXZFRYAZQ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant item, bra is not a kurti."
+S02,FK-BRAE3TSHVWYHGGWH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant item, bra is not a kurti."
+S02,FK-KRTEEGTKC6PZZAHG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurti.
+S02,FK-BRAE3TSHUSJJYKM7,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant item, bra is not a kurti."
+S02,FK-BRAE3TSHYZHBYFBU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant item, bra is not a kurti."
+S02,FK-KRTECTVAEGPYJBHB,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurti.
+S02,FK-BRAE3TSHZ6KZBBZH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant item, bra is not a kurti."
+S02,FK-KRTEJNZSXUR2ZZWY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurti.
+S02,FK-BRAE3TSHYZTHHE2F,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant item, bra is not a kurti."
+S02,FK-SWDEGP9AHSFHRSUF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Kurti and leggings set where kurti is the main item.
+S02,FK-SWDEGP9ASG5Z5WAR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Kurti and leggings set where kurti is the main item.
+S02,FK-BRAE3TSHYTS4FCU4,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant item, bra is not a kurti."
+S02,FK-BRAE3TSHRTGMZA44,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant item, bra is not a kurti."
+S02,FK-FABEHAED9RGAMGHN,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Unstitched fabric for making a kurti is a related item.
+S02,FK-KRTECQSNFQVPNEND,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurti.
+S02,FK-KRTEEGTKS9KZFGXD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurti.
+S02,FK-KRTECEGGYURK73ZK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurti.
+S02,FK-BRAE3TSHVMCW7NDZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant item, bra is not a kurti."
+S02,FK-KRTEDCPG285BD4SY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurti.
+S02,FK-BRAE3TSHXQXHZFZH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Irrelevant item, bra is not a kurti."
+S02,FK-KRTEDCQBYWN4CVXM,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurti.
+S02,FK-KRTECTF4GCCTTX3H,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for women's kurti.
+S03,FK-BBAE96RPUGWMTDFM,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Product is bangles, not a necklace."
+S03,FK-NKCECYGG2EHHKG4D,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCE57RNNPHXZ6U8,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEBHGBYC9ZH3ZX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEB3GZSB8GTXCT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEAPCWHHHAJHMT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEA5FHTTNBHR2J,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEGE6VY83SUHQ9,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCE57RNP2CDWTGE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCDSCF3QD5EGFJ2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-BBAE73VF6GBYSXQN,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Product is bangles, not a necklace."
+S03,FK-NKCDXHWZGDPDJG7X,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEGG487BXDYHGW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCE57RNFHJADNTG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEB6ZB8NS8GAFG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCE5GJ3YZQ8UFUR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEB3PRFEV5BERA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEFGFURYNWH2DR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCE3H9SBZDGNHCX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCE57RNSUMMAQCT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEGE6V8DZ9PHBV,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCE5GJ3HYMV7BBP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCE9YX2PG9ZNCP2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S03,FK-NKCEGG4FGCXYTFPC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for necklace.
+S04,FK-SNDEG7DRWSX8HFXZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SNDEG7MZHHKZ58D2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SNDEJCWXXFWQRCJU,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SFFEHTGHZGMHTZA7,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are a close substitute for sandals.
+S04,FK-SNDEJGYFP2AT3FMH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SFFEHQVASF8FGSD7,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are a close substitute for sandals.
+S04,FK-SNDEHFQA8YU6WANZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SNDEGAJFFK2KKKRF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SNDDYE2M83GSMVEJ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Flat sandals, exact match for requested query."
+S04,FK-SNDEAF3Y34EZRCMT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SFFEHQVA8DK4UJYH,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are a close substitute for sandals.
+S04,FK-SFFEGWP99ZYHSHFM,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Flip flops are a close substitute for sandals.
+S04,FK-SNDE7BYJPKRZEZER,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SHOEGDT7PZMGHKQF,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Lace-up school shoes are related footwear, not sandals."
+S04,FK-SFFEGJHUECHGZMZS,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are a close substitute for sandals.
+S04,FK-SHOEBYXXAZQYTHPG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Lace-up formal shoes are related footwear, not sandals."
+S04,FK-SFFEGJCHXGHYYYZG,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Flip flops are a close substitute for sandals.
+S04,FK-SNDEHW9GP5PQGYKH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Flat sandals, exact match for requested query."
+S04,FK-SNDEJCVWQNZUSVFY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SFFEGJHS8Z7DSTH3,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are a close substitute for sandals.
+S04,FK-SNDEJHKUWVDHMGQY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SNDEAF3YBRGZAFYK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S04,FK-SNDEH2EHSJXVGZRR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for sandals.
+S05,FK-ACCEAZCV9DGDZDDD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone back cover/case matches query.
+S05,FK-ACCEAZCVBHKKDVMZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone back cover/case matches query.
+S05,FK-ECOEH3DPYUSTWUE6,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Earphone cable organizer is an accessory, not a case."
+S05,FK-ACCE9E2RYP2JXVBY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,iPad protective back cover/case matches query.
+S05,FK-ACCEAZCVGDCYTVYA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone back cover/case matches query.
+S05,FK-ACCEAZCVDZH4YF57,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone back cover/case matches query.
+S05,FK-ACCEAZCVGHVNJ5YX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone back cover/case matches query.
+S05,FK-ACCEAZCVK24U8KVZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone back cover/case matches query.
+S05,FK-ACCE9E2RT56M3GSU,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,iPad protective back cover/case matches query.
+S05,FK-MBPEJMV5GAY9SZX5,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Replacement back panel housing part, not a protective case."
+S05,FK-MBPEFHRT4Q8EVGNU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Replacement body panel part, not a protective case."
+S05,FK-MBPEJMV6ADZK33SF,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Replacement back panel housing part, not a protective case."
+S05,FK-MBPEJMV6CHZHHHKM,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Replacement back panel housing part, not a protective case."
+S05,FK-MBPEJMV8TZQRBF9N,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Replacement back panel housing part, not a protective case."
+S05,FK-ACCEAZCVEKWMNSEY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone back cover/case matches query.
+S05,FK-ACCEDNXYRZWBPFDF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,iPad protective back cover/case matches query.
+S05,FK-ACCEDCYTFNHAVRKN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,iPad protective back cover/case matches query.
+S05,FK-ECOEHBYZSUAHXEA8,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Cable winder organizer is an accessory, not a case."
+S05,FK-ACCEAZCV5BHHDHFK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone back cover/case matches query.
+S05,FK-MBPEJMV862YUENUP,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Replacement back panel housing part, not a protective case."
+S05,FK-ACCEAZCVGGGWZGKU,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone back cover/case matches query.
+S05,FK-ACCEAZCVAMFHDPY7,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Mobile phone back cover/case matches query.
+S06,FK-BHGEGTAVWRZQTU6T,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Listing is a bike handle grip, not a mat."
+S06,FK-BHGEJQY4GJ9PEZX5,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Listing is a bike handle grip, not a mat."
+S06,FK-CRTECN2QS6YHKQ3G,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-BHGEGTAU6PQYT9HY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Listing is a bike handle grip, not a mat."
+S06,FK-CRTEJQ9XTZWDFSTX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car floor mat exactly matches the requested product query.
+S06,FK-CRTECN2QSVZAXMVG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTECN2QS6UTHZJG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTECN2QS7YHAKV2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTEJQ9X2ZWJG2HW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car floor mat exactly matches the requested product query.
+S06,FK-CRTECN2QSARKNGNV,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTECN2QS6ZFWPEY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTECN2QTHZGY88Z,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-BHGEGTAVSWG4ZTGH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Listing is a bike handle grip, not a mat."
+S06,FK-CRTECN2QSDTHGBEH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTECN2QSXEHJHR5,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTECN2QSDV5BZ8T,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTECN2QS5JJAFVP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTE8389ZZJS6W9E,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car rubber mat exactly matches the requested product query.
+S06,FK-CRTECN2QSGCA6CSF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTEJQ9W3VZRQKCY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car floor mat exactly matches the requested product query.
+S06,FK-CRTECN2QSEMZDCCH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-CRTECN2QUCD97JY3,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-BHGEGTAV2TMUKR9J,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Listing is a bike handle grip, not a mat."
+S06,FK-CRTECN2QS6EBXAGP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Car mat exactly matches the requested product query.
+S06,FK-BHGEGTAVV8YFRFGZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Listing is a bike handle grip, not a mat."
+S07,FK-MUGE6A5HZQ564AWG,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE5HG8G63YKHFB,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE5PZ6NQHW7GZY,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE9WYRNRCC5W65,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE6A5HVZYHMHKW,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE6A5HP6TG9YCQ,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE5PZ6HEKU5YN8,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE6A5HYZZVG5Y3,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE5HG8VVGMBN5M,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE5HG8AZTFDZ4T,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE4PXNXSEFGFZU,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE6A5HZUJ924WH,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-MUGE5HG8FG7YJHMD,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S07,FK-CDSEG6ANKKXHFEVX,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S08,FK-WATE7H4UYKQP363Z,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEHYVPYJFYVTYE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEHYVPGMHURTKG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATE6GAQSZYB3FKY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATE5ZJZCGQUNQYF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WTBEJ6ZNMSWNYHEU,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Leather bracelet, not a watch."
+S08,FK-WATECZKY7QX38DNH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATE9MVXDEVHGHAU,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATED3ZJHMGJQ8EY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEJAE8DFSKJDQE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEHYU2ZR3UTGRK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEAUABHVPGRBAS,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEDZ9FUHPEQQZF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATECGPSDSFRHUSY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATE9R7HUBNEKXRQ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WTBEJ9RTQQMB9VYE,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Silicone wristband, not a watch."
+S08,FK-WATE9MVXJXHZHEJU,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATD9H76PGK9R3E2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATDZNSHJHDTS9GN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATECVGYJXPGREKD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEBYZGCFGUP9HG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEBYZGFCZPUJAR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEAYZJBFJXB4FZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATDDXF3D4SGXCW8,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEHYUDCRJMEMQC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEHZN5BG4SUKBY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S08,FK-WATEEGTHCNRZFZ5Y,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch.
+S09,FK-BRAE3RFCGHJGVJ9Y,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-BRAE2NF6E8SVUPTD,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-BRAE6Z79CG9ZH75H,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-BRAE4S2FYF4RN49J,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-BRAE7FNDZG77GEZH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-BRAE6ZCHAHQE5HD9,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-BRAE6Z79ZEURU5ZN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-BRAE3TSHUUUJSXXN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-BRAE6ZCHV2ZAA9US,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-FABE92NVKXGFYBWC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is unstitched blouse fabric, not a jacket."
+S09,FK-BRAEBBMQYTTTFUNW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-BRAE8MVUMSMBMNJS,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-BRAE3TSHYHHD8ZK5,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-TROE5FGCZ5UX7YR7,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"These are trousers, not a jacket."
+S09,FK-BRAEDSGQVSTGKAYQ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-TROEC86VHUNBQW2J,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"These are trousers, not a jacket."
+S09,FK-BRAE3TSHYZHBYFBU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S09,FK-TROECG4WPVWPFRYZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"These are trousers, not a jacket."
+S09,FK-BRAE9G83CUBM56TA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"This is a bra, not a jacket."
+S10,FK-SAREGTVFGRYRDCNH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for requested saree.
+S10,FK-TOPEC8AR9XBZHQGH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's top is completely irrelevant to a saree.
+S10,FK-SAREH75XP4PDVJVW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for requested saree.
+S10,FK-FABE9335WS77N9FZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Blouse material is an accessory/part for a saree.
+S10,FK-SAREJHHUWBDYMHX5,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for requested saree.
+S10,FK-SAREGTVFFTURURNH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for requested saree.
+S10,FK-SHTE9MSYHGNZUNUW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shirt is irrelevant to a saree query.
+S10,FK-SHTE2PZGPYGVGGAP,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shirt is irrelevant to a saree query.
+S10,FK-SRTEJHAAV5MH3GFM,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Shorts are irrelevant to a saree query.
+S10,FK-FABE92NUZZENGGJF,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Blouse material is an accessory/part for a saree.
+S10,FK-FABE9336ZKZVTZTB,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Blouse material is an accessory/part for a saree.
+S10,FK-SAREGTVFZG6KEGHB,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for requested saree.
+S10,FK-SAREGVTE4CZ24RYK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for requested saree.
+S10,FK-SHTE2FGCWYMDW4VR,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shirt is irrelevant to a saree query.
+S10,FK-SHTEBSMGTZVTH3DE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shirt is irrelevant to a saree query.
+S10,FK-SAREGQFGZ68DH3T8,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for requested saree.
+S10,FK-SAREJHHUGRH4HPJX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for requested saree.
+S10,FK-SAREGTVEX3ZNBJNY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for requested saree.
+S10,FK-SAREG44UGXQU7AJD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for requested saree.
+S10,FK-SHTE9XBFQDE4HPGF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shirt is irrelevant to a saree query.
+S11,FK-JWSE22B4VZJH797Z,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Includes a pendant set with chain.
+S11,FK-NKCDYQ3RMQKPZVZN,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Beaded necklace with a pendant, a close substitute."
+S11,FK-NKCDU4RZRKCZWYQH,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Generic necklace, presence of a pendant is unconfirmed."
+S11,FK-NKCDU4RZTTVQGVDY,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Generic necklace, presence of a pendant is unconfirmed."
+S11,FK-NKCE5GJ3HYMV7BBP,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Generic necklace, presence of a pendant is unconfirmed."
+S11,FK-NKCDU4RZHY9WW9FT,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Generic necklace, presence of a pendant is unconfirmed."
+S11,FK-NKCE2YCPAPGYFVZP,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bib necklace, substitute for a pendant."
+S11,FK-NKCDWBPZEBRJRYH5,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Beaded necklace, presence of a pendant is unconfirmed."
+S11,FK-NKCEC8AZHBUEHH6Y,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Long chain necklace featuring a beaded pendant.
+S11,FK-JWSE6NTHJNDW4YUN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Standalone drop design pendant set without a chain.
+S11,FK-NKCDYQ3R8RNV2TQW,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Beaded necklace with pendant, a close substitute."
+S11,FK-NKCDY8S8PH7ZAQYD,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Multilayered beaded neckpiece without a pendant.
+S11,FK-NKCE8Z4NFFDSA8MQ,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Generic necklace, presence of a pendant is unconfirmed."
+S11,FK-NKCE2YCPMYGTHDKD,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Generic necklace, presence of a pendant is unconfirmed."
+S11,FK-JWSDVZ95WSVTZF7E,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pendant set with matching floral earrings.
+S11,FK-NKCE5GJ3YZQ8UFUR,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Generic necklace, presence of a pendant is unconfirmed."
+S11,FK-JWSDZJB8YBA5ESCP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Pendant set without chain.
+S11,FK-JWSE6NTHZJQWZK2C,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Peacock design pendant set without chain.
+S11,FK-NKCE2YCPGMPDFUPF,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Generic necklace, presence of a pendant is unconfirmed."
+S11,FK-NKCDZHF7YJM5HBFP,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Generic necklace, presence of a pendant is unconfirmed."
+S12,FK-CDBECTRVD5HFXNPZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Door guard is an unrelated automotive accessory.
+S12,FK-CDBE8Q7N27HQHMPG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bumper guard is an unrelated automotive accessory.
+S12,FK-VMREGZPQGV6ENXFG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Rear view mirror is an unrelated automotive accessory.
+S12,FK-SUDEHYGUFAGB4NYH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sun shade is an unrelated automotive accessory.
+S12,FK-VHREB3ZY4FDJGJ5E,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Vehicle horn is an unrelated automotive accessory.
+S12,FK-VHREB3ZYZSEMKBGH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Vehicle horn is an unrelated automotive accessory.
+S12,FK-SUDEHYGUD6ZMX9AU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Sun shade is an unrelated automotive accessory.
+S12,FK-VSKEC9SFEQVKCWVG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Steering knob is an unrelated automotive accessory.
+S12,FK-VHREB3NZEN8HGQHT,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Vehicle horn is an unrelated automotive accessory.
+S12,FK-VMREGZPQVBXT7HFR,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Rear view mirror is an unrelated automotive accessory.
+S12,FK-BHGEGTAVSWG4ZTGH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bike handle grip is an unrelated motorcycle accessory.
+S12,FK-CDBE8Q7NKHSB7CYJ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bumper guard is an unrelated automotive accessory.
+S12,FK-HLKEGGXG7A2VCNJQ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Helmet lock is an unrelated accessory.
+S12,FK-VHREB3ZYZAFWTNXJ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Vehicle horn is an unrelated automotive accessory.
+S12,FK-CDBE8TZ2GHU67PRF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bumper guard is an unrelated automotive accessory.
+S12,FK-HLUEFUXMZVZYGYHX,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,LED headlight is an unrelated motorcycle accessory.
+S12,FK-VHREB3NZAKNHNQFY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Vehicle horn is an unrelated automotive accessory.
+S12,FK-VHREB3ZYYDTFGAGH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Vehicle horn is an unrelated automotive accessory.
+S12,FK-VHREB3NZKU68PRVB,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Vehicle horn is an unrelated automotive accessory.
+S12,FK-BHGEGTAU6PQYT9HY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Bike handle grip is an unrelated motorcycle accessory.
+S13,FK-ACCE9WVGXDRXPZE8,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGYG6URUHA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGRNJSJW8G,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGYABHS8J4,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGYZSX5FG2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGZBNWHNRF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9Y6M2WD4HAGZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGMFMTASR2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGV8H86JSH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGVJ4GKTKJ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGPZPZHYZC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGVKYCUXEC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGKW5SD6AW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S13,FK-ACCE9WVGMNBSGNUR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for broad search term cover.
+S14,FK-BDSEGGFARZSB4SHY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-BDSEJJ7CMKHRWVCZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-CPCE4ZPPVAZE2VBG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Cushion cover is a related home product, not a bed sheet."
+S14,FK-BTWDYMY2AY556WZV,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Towel set is a related home textile, not a bed sheet."
+S14,FK-MATEGX23XSZHD9VK,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Door mat is a related home product, not a bed sheet."
+S14,FK-BDSEGQ32ZQVH7DP5,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-BDSEJSJZ6HYKU3KK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-BDSEJJ6USEQZS3QA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-CPCEA4ZCHPHGHCYN,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Cushion cover is a related home product, not a bed sheet."
+S14,FK-BDSEJJ7CDYYK8V8Y,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-CPCE6RHH7EKSBV5X,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Cushion cover is a related home product, not a bed sheet."
+S14,FK-CPCE5YKSD8HVN6NG,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Cushion cover is a related home product, not a bed sheet."
+S14,FK-BTWEBTHDXYWMTHZY,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bath towel is a related home textile, not a bed sheet."
+S14,FK-CPCE7Z3WCGYSGTR3,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Cushion cover is a related home product, not a bed sheet."
+S14,FK-CPCEA4ZCYYKCHARZ,1,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Cushion cover is a related home product, not a bed sheet."
+S14,FK-BDSEJJ6U2FXUM3S9,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-BDSEJTHGGZH3HSJF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-BDSEJTHQJSEAEEJZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-BDSEGG8BKWBVMPZK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-BDSE6WKCFTWQZAKF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S14,FK-BDSEJTHNGWVGWWQU,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a cotton bed sheet.
+S15,FK-BRAE3TSHUNYCRAST,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAE3TSHXQXHZFZH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAE3TSHVGGGXRHT,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAEDSENZ9WFTCES,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAE3TSHZGQRFVWZ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAEE4UZZVMJUGE3,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAECCJJSZWYYSPC,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAE3TSHXZFRYAZQ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAEE3GEYSHHAYQN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAE3TSHUSJJYKM7,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAEDSH2GSCZN4XF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAECFAQRUQMTZYG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAEAM5DR9NS5XPE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAEB3KBY393GUHA,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAEDSG92FGZZXCT,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAECT26XXBDSZWJ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAE2NF7GHGHTURG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAEAJXR6YE8AZDN,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAEE3RMMRRFQ9AD,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAEDSHQ6X5YYX6N,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAE3TSHVWYHGGWH,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S15,FK-BRAE3TSHWHCZVZW6,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Bra is underwear, not a shirt."
+S16,FK-BRAE3TSHVMCW7NDZ,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE2M4Q4QTNHTWF,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE3TSHXQXHZFZH,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE2M4QWF2FVMH5,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRADX3A8SH2GGZ7Z,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE3TSHVWYHGGWH,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE3TSHYZTHHE2F,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE2NF6S2ZYBQWQ,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE2NF6E8SVUPTD,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE3TSHRTGMZA44,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE2GWBKZZTD3VH,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE2NF6JYPGHQEF,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE3TSHXZFRYAZQ,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE2NF6JA5GUEXG,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE3TSHUSJJYKM7,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE3TSHYZHBYFBU,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE3TSHZ6KZBBZH,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE3TSHYTS4FCU4,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE2NF6QBUFMJTU,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S16,FK-BRAE2GWB6GSSCFGT,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE5AKCDFDZ2FWQ,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE3YT8UF6KNEKW,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE5TXZYPGHGEDX,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE5GG4DYDAG4XG,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BCHEGTZFDWMDGEJB,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE4DS7AJPPPZ96,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE66EFESWZBPG6,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE3YT8VDB5QSG2,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE3YT9UF7XDEXK,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAECPQAHY5U8C9D,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-NKCE5H4XW2PH6KFH,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-NKCE8JUJEUE3HR4H,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAEAX9RJMZKFY3H,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-NKCED842FSG9PEQN,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE73VF6GBYSXQN,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE3YT8EJ2S3PWA,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-NKCDYSR9YGEZHE9D,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-NKCE2F5HXGKRMKYZ,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-NKCE7Y2Y4BFFU9A4,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S17,FK-BBAE5AKCUNGWRFGZ,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+S18,FK-SNDEDG6HF8EDVZTV,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Women's heels are a type of shoe.
+S18,FK-SFFEG763F38URMXA,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Slippers are open-toed footwear, serving as a substitute for shoes."
+S18,FK-SFFEGEZCEJRG9HVF,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are an open-toed substitute for closed shoes.
+S18,FK-SHODYZ6SYRMHDYPB,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Ballerina bellies are flat shoes.
+S18,FK-SHODYQE7UKHU3ZHE,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shoes match the query exactly.
+S18,FK-SHOE9T33EJDNTZ68,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Loafers are a type of shoe.
+S18,FK-SHOE24GJYF8FAPWK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shoes match the query exactly.
+S18,FK-SFFEJSGAKSZA8K9K,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are open-toed footwear substitute for shoes.
+S18,FK-SHOECV2JZFGSSUSR,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Boat shoes are a type of shoe.
+S18,FK-SFFEGGJYFJWAV4HV,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slippers are open-toed footwear substitute for shoes.
+S18,FK-SHOE34YXWXZ9PCFF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shoes match the query exactly.
+S18,FK-SHOE3PFHZMH9RZGY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Leather casual shoes match the query exactly.
+S18,FK-SHOE9WDKXRHBF8GG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shoes match the query exactly.
+S18,FK-SNDDXFQHUDJDHZG2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Wedges are a type of women's shoe.
+S18,FK-SHOEATSZWUNKW8ZK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shoe matches the query exactly.
+S18,FK-SHOEJCKBGJGZQJHN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Formal shoes match the query exactly.
+S18,FK-SHOEDZZYZYGXGQZZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shoes match the query exactly.
+S18,FK-SHODYYX9N2ZM7CYY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slip-on shoes match the query exactly.
+S18,FK-SHOE7QJJXY4NZZUP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Loafers are a type of shoe.
+S18,FK-SFFEHVAVYGCD3HSD,2,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Flip flops are open-toed footwear, substitute for shoes."
+S18,FK-SHODYZ7QYUEYDEZ2,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Casual shoes match the query exactly.
+S18,FK-SHOECH8DTDMVKGGS,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slip-on shoes match the query exactly.
+S18,FK-SHOE9YD5XF7KK39U,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Party wear shoes match the query exactly.
+S18,FK-SHOE7U642BAVQGX6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Slip-on shoes match the query exactly.
+S19,FK-PCSE62VYGKSQGKHF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSEAYRTZYDSPGMB,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSEBDFUMFZZQDJW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSEBD5MCK4SUCHD,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSEAH5WDKWZZ2AU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSEB3FAUUWKEPEF,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSE4FKCKZZMHKYG,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSDY5AHEENB3Q9X,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSEAYRTWFFHXZF7,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSE4FKCZ23EPQFS,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSE3YFFCYQVRNYX,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSEBDFUFJWGARNX,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSDY5AFFQG43YQW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSE7Y9XGFAEZMMM,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSE98DZMYDTBNG9,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSE76X4K44HZ5YY,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSEDN38QJGPN6JU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSE73MZDRKZXTWW,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSEA7HBHMUNHZRP,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSEAYRTZXHEJJHJ,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S19,FK-PCSE6SJGY3ZSWGZ3,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,"Plant container set, not gloves."
+S20,FK-SOCEJPT5EGSQNRYU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Socks are not t-shirts.
+S20,FK-TSHECB65GWKFP2HF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-SOCEJPT5YDSZ7QQP,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Socks are not t-shirts.
+S20,FK-BRFEG89JNCVGBVTR,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Underwear brief is not a t-shirt.
+S20,FK-TSHEBQFMZXHTVCWZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-SOCEJPT5ZR5ADJA5,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Socks are not t-shirts.
+S20,FK-TSHEBQFHQTYRV2JG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-SOCEJPT5QW94BHWE,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Socks are not t-shirts.
+S20,FK-SCFEFXSGTNYZ9EC2,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Men's scarf is not a t-shirt.
+S20,FK-TSHDZ6S2RZYGB8PG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHECJAYTY4YDUGT,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-SOCEJPT5FU7JGVYU,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Socks are not t-shirts.
+S20,FK-TSHECJAYRBVQG4WC,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-SOCEJPT5AHPUGYX4,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Socks are not t-shirts.
+S20,FK-TSHE8KKZRMHYY5T6,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHECJAYXWW4NQZZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHE9RVGV5TQK2TK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHECTY5BWXJV4GZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHE9RVGQU8FNYAZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHED4Y9VGDEA4BW,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHECB4EJ6SXWRPF,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHE8JZHJPUPWDKZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHE5NEERGY8HJFY,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-SOCEJPT5FMWQKHV2,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Socks are not t-shirts.
+S20,FK-TSHECB2GBG3D2AWH,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHE9RVF5GFVRXF8,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHECJAYBRHZHFWA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHE9CGGP6VHNMZ5,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+S20,FK-TSHDZ6S2AG6EQXZZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
+U01,FK-SFAEEGTFKDTHTGAD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for saree falls.
+U01,FK-SFAEEGTF6PZ82MFX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for saree falls.
+U01,FK-ABQEJ7YQTNQGMXZV,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,An abaya dress is completely irrelevant to saree falls.
+U02,FK-ABQEJ7YQTNQGMXZV,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for blue abaya.
+U03,FK-WTBDPEWSAHZZSHB3,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for wrist band
+U04,FK-WATEHZTQHHDMFZQZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch by Carlos.
+U04,FK-WATEHZP5RHMMCBPZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch by Carlos.
+U04,FK-WATEHZP4KYR8JVHP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch by Carlos.
+U05,FK-WATEHVHJMDH9ME88,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a watch.
+U05,FK-WATEHVHJHMCGW3VN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a watch.
+U05,FK-WATEHVHJSUBGKZVG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a watch.
+U05,FK-WATEHVHJTFRSSSYK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a watch.
