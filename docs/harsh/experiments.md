@@ -20,7 +20,8 @@ code. After `deb084d`,
 `candidate_count` changed meaning (see [handoff.md](handoff.md#review-of-your-workflow-against-the-real-service));
 that field plays no part in any result here, and hits and ranking did not change. Sections 2b and 6a
 ran at `cdf16cf`. The search run started at `b597b5b`; the two commits made while it ran changed only
-the LLM judge and label files. Section 8b's rankings come from `25ba082` and 8c's from `bb8497a`. Raw results stay in
+the LLM judge and label files. Section 8b's rankings come from `25ba082` and 8c's from `bb8497a`; their
+tests ran at `ca89ad4`. Raw results stay in
 the ignored `artifacts/experiments/` directory, and the commands at the end regenerate them.
 Expectations below come from the design stage. A trial run had already shown rough import and index
 numbers, so they were not blind predictions.
@@ -441,8 +442,9 @@ claimed:** they swap places between dev and held-out, with only 10 to 23 queries
 ### 8b. Refreshed pool, LLM-judged labels and paired tests (11 December)
 
 **Labels:** LLM-judged labels, checked against ESCI human labels (κ = 0.60); see
-[llm_judge.md](llm_judge.md). The rule labels and a second LLM judge are rerun as sensitivity checks.
-Like 8a, these scores are not an official evaluation result.
+[llm_judge.md](llm_judge.md). The rule labels and two more LLM judges, Gemini 3.6 Flash (κ = 0.63)
+and Gemma 4 31B (κ = 0.57), are rerun as sensitivity checks. Like 8a, these scores are not an
+official evaluation result.
 
 **Expectation:** hybrid beats lexical, because embeddings match meaning and not only words.
 
@@ -451,13 +453,16 @@ modes, and the 36 queries with at least one relevant result are pooled, dev and 
 `vector_exact` was not pooled: 45 of its 182 top-5 results are unjudged and count as 0, so its score
 is a lower bound.
 
-| Mode, mean NDCG@5 | Claude labels (36 queries) | Rule labels (36) | Gemini labels (33) |
-|---|---|---|---|
-| `filter_only` | 0.311 | 0.307 | 0.277 |
-| `lexical` | 0.873 | 0.868 | 0.831 |
-| `vector_exact` | 0.657 | 0.669 | 0.611 |
-| `hybrid_exact` | 0.881 | 0.880 | 0.849 |
-| `hybrid_ann` | 0.858 | 0.863 | 0.832 |
+| Mode, mean NDCG@5 | Claude labels (36 queries) | Rule labels (36) | Gemini labels (37) | Gemma labels (37) |
+|---|---|---|---|---|
+| `filter_only` | 0.311 | 0.307 | 0.355 | 0.335 |
+| `lexical` | 0.873 | 0.868 | 0.849 | 0.829 |
+| `vector_exact` | 0.657 | 0.669 | 0.653 | 0.637 |
+| `hybrid_exact` | 0.881 | 0.880 | 0.865 | 0.826 |
+| `hybrid_ann` | 0.858 | 0.863 | 0.850 | 0.808 |
+
+Gemini and Gemma find a relevant result for S01, which Claude and the rules do not, so they score
+37 queries.
 
 Three contrasts were fixed (`846b549`) before the LLM-judged labels existed, though after the
 rule-label scores in 8a were known. Paired bootstrap 95% interval
@@ -474,9 +479,10 @@ The smallest detectable difference is for 80% power at α = 0.05 with this sprea
 the last column is the number of queries needed to detect 0.05. Both are planning figures, not the
 power of these tests.
 
-**Sensitivity: no conclusion changes.** With the rule labels and with Gemini's labels, each contrast
-has the same sign and the same significance call. Gemini's run covers 33 queries because its daily
-quota stopped it before four few-result queries.
+**Sensitivity: no significance call changes.** Under the rule labels and both other judges,
+`lexical` over `filter_only` is significant (Holm p 0.00003 each) and the other two contrasts are
+not. One sign changes: under Gemma's labels `hybrid_exact` − `lexical` is −0.003 (interval −0.056 to
++0.047) instead of +0.007, still nowhere near significant.
 
 **Conclusion: the expectation is not shown on these queries.** Only `lexical` over `filter_only` is
 significant. `hybrid_exact` and `lexical` tie on 26 of 36 queries, and 23 of 36 queries score 1.0 under
@@ -502,8 +508,8 @@ The main set ties at the ceiling, so I added 20 queries written to need meaning 
 paraphrases ("scent for men"), 5 use cases ("stop my phone screen from cracking"), 5 typos ("laptop
 bagg") and 5 Hinglish ("chandi ki angoothi"). They are in `contracts/data/catalog/queries_extra.json`,
 committed (`fcffa7c`) before any search ran on them, with no filters, all in one split. They were pooled
-(509 rows) and judged the same way. X17 has no relevant result, so 19 are scored. Only the Claude
-labels exist: the rules have no key for these queries, and Gemini's quota ran out first.
+(509 rows) and judged by the same three LLM judges. The rules have no key for these queries, so
+there are no rule labels. X17 has no relevant result, so 19 are scored. Claude labels:
 
 | Mode, mean NDCG@5 | All (19) | Paraphrase (5) | Use case (5) | Typo (5) | Hinglish (4) |
 |---|---|---|---|---|---|
@@ -515,17 +521,23 @@ labels exist: the rules have no key for these queries, and Gemini's quota ran ou
 
 `vector_exact` has 42 unjudged results out of 100 here, so its score is again a lower bound.
 
-| Contrast | Mean difference | 95% interval | Better / worse / tied | p | Holm p |
-|---|---|---|---|---|---|
-| `hybrid_exact` − `lexical` | +0.163 | +0.034 to +0.300 | 11 / 4 / 4 | 0.028 | 0.057 |
-| `hybrid_ann` − `hybrid_exact` | −0.002 | −0.022 to +0.013 | 2 / 2 / 15 | 0.88 | 0.88 |
-| `lexical` − `filter_only` | **+0.416** | +0.268 to +0.570 | 14 / 0 / 5 | 0.0001 | **0.0004** |
+`hybrid_exact` − `lexical` under each judge (19 queries each):
 
-**Conclusion: hybrid is ahead of lexical on these queries, but not significantly after correction.**
-The gap is 0.163 against 0.007 on the main set, and the interval excludes zero, but the Holm p-value
-is 0.057. The gain is largest for Hinglish and paraphrases and close to zero for use cases.
-Two limits: the judge also wrote these queries, so it knew what each one meant, and 19 queries are
-few. HNSW and exact remain level.
+| Labels | `lexical` | `hybrid_exact` | Mean difference | 95% interval | Better / worse / tied | p | Holm p |
+|---|---|---|---|---|---|---|---|
+| Claude (primary) | 0.439 | 0.603 | +0.163 | +0.034 to +0.300 | 11 / 4 / 4 | 0.028 | 0.057 |
+| Gemini 3.6 Flash | 0.475 | 0.635 | +0.160 | +0.053 to +0.275 | 11 / 3 / 5 | 0.013 | **0.025** |
+| Gemma 4 31B | 0.509 | 0.696 | +0.187 | +0.074 to +0.312 | 12 / 2 / 5 | 0.005 | **0.009** |
+
+Under every judge, `lexical` − `filter_only` is significant (Holm p 0.0004 or lower), and
+`hybrid_ann` − `hybrid_exact` is within ±0.006 and not significant.
+
+**Conclusion: hybrid beats lexical on these queries by 0.16 to 0.19, but significance depends on the
+judge.** After Holm correction the gain is significant under Gemini's and Gemma's labels and just
+misses under the primary labels (0.057). The gap compares with 0.007 on the main set. It is largest
+for Hinglish and paraphrases under every judge. The primary judge also wrote these queries, so it
+knew what each one meant; the other two did not. Still, 19 queries are few, and the primary result,
+fixed in advance, is not significant. HNSW and exact remain level.
 
 ## Reproducing
 
@@ -550,7 +562,8 @@ python -m pipelines.catalog.relevance score --namespace NS --labels contracts/da
     --modes filter_only,lexical,vector_exact,hybrid_exact,hybrid_ann --out ndcg_rules_pool_v2.json
 python -m pipelines.catalog.significance compare --run ndcg_rules_pool_v2.json \
     --labels contracts/data/catalog/llm_labels_claude-opus-5-5.csv \
-    contracts/data/catalog/llm_labels_gemini-3.6-flash.csv contracts/data/catalog/rule_labels.csv \
+    contracts/data/catalog/llm_labels_gemini-3.6-flash.csv \
+    contracts/data/catalog/llm_labels_gemma-4-31b-it.csv contracts/data/catalog/rule_labels.csv \
     --out significance_main.json
 python -m pipelines.catalog.relevance score --namespace NS \
     --labels contracts/data/catalog/llm_labels_extra_claude-opus-5-5.csv \
@@ -558,6 +571,8 @@ python -m pipelines.catalog.relevance score --namespace NS \
     --modes filter_only,lexical,vector_exact,hybrid_exact,hybrid_ann --out ndcg_extra_claude.json
 python -m pipelines.catalog.significance compare --run ndcg_extra_claude.json \
     --labels contracts/data/catalog/llm_labels_extra_claude-opus-5-5.csv \
+    contracts/data/catalog/llm_labels_extra_gemini-3.6-flash.csv \
+    contracts/data/catalog/llm_labels_extra_gemma-4-31b-it.csv \
     --queries contracts/data/catalog/queries_extra.json --out significance_extra.json
 python -m pipelines.catalog.significance branches --namespace NS --query B11 --out b11.json
 ```

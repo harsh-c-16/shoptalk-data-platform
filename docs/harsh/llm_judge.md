@@ -1,6 +1,6 @@
 # LLM-judged relevance labels, checked against ESCI human labels
 
-Owner: Harsh Chaudhari (B24CM1027). Measured 10–11 December 2026.
+Owner: Harsh Chaudhari (B24CM1027). Measured 10–11 December 2026; final reports at `ca89ad4`.
 
 **How to quote them:** *LLM-judged labels, checked against ESCI human labels (κ = 0.60)*. No person
 judged any row, so they are not human labels. The rule labels in
@@ -15,29 +15,36 @@ decided not to label the pool by hand. Instead an LLM judge labels it with the a
 [rubric](relevance_rubric.md) as its prompt, and the judge is first checked against human labels
 that someone else made: Amazon's public Shopping Queries dataset (ESCI).
 
-## The two judges
+## The three judges
 
-| | Primary judge | Second judge |
-|---|---|---|
-| Model | Claude Opus 5.5 (`claude-opus-5-5`) | Gemini 3.6 Flash (`gemini-3.6-flash`; served version recorded per response) |
-| How it ran | The coding assistant I used for this work graded each prompt in its session; answers are recorded in a file | Gemini REST API on my free key, temperature 0, JSON response schema |
-| Prompt | Rubric text plus one query and its listings per call, written by `judge views` | Same prompts |
-| Saved answers | `contracts/data/catalog/llm_answers_claude-opus-5-5.jsonl` | `contracts/data/catalog/llm_answers_gemini-3.6-flash.jsonl`, the raw API responses |
+| | Primary judge | Second judge | Third judge |
+|---|---|---|---|
+| Model | Claude Opus 5.5 (`claude-opus-5-5`) | Gemini 3.6 Flash (`gemini-3.6-flash`) | Gemma 4 31B (`gemma-4-31b-it`), an open-weights model |
+| How it ran | The coding assistant I used for this work graded each prompt in its session; answers are recorded in a file | Gemini REST API on free keys, temperature 0, JSON response schema | Same API and settings as Gemini |
+| Prompt | Rubric text plus one query and its listings per call, written by `judge views` | Same prompts | Same prompts |
+| Saved answers | `contracts/data/catalog/llm_answers_claude-opus-5-5.jsonl` | `llm_answers_gemini-3.6-flash.jsonl`, raw API responses | `llm_answers_gemma-4-31b-it.jsonl`, raw API responses |
+
+Every response was served as the model asked for, with no alias routing.
 
 **Why Claude is the primary judge.** I asked for the strongest Gemini model my free key allows,
 pinned, at temperature 0. On that key the Pro models have no free quota, and Gemini 3.6 Flash allows
-20 requests per day per project (`limit: 20` in the API's own error). A second key turned out to share
-that project's quota. The work needs about 120 calls, so I had the assistant judge every prompt itself
-and kept Gemini as the second judge. All 37 Gemini answers were served as `gemini-3.6-flash`, with no
-alias routing.
+20 requests per day per project (`limit: 20` in the API's own error). The work needs about 120 calls
+per judge, so I had the assistant judge every prompt itself and kept Gemini as the second judge, run
+on free keys from several projects. Gemma runs on the same API with its own quota, so I added it as a
+third judge from a different model family. Gemma is slow, so its calls were spread over several keys
+in parallel, each with its own cache. The label files and reports below all come from one replay of
+the merged answers, with no calls, and no prompt has two different answers.
 
 Recording the primary judge's answers against the exact prompt text means the labels can be rebuilt
 with no model: `judge pool --cache` reads the answer for each prompt's hash and fails if one is
 missing. Temperature does not apply to it.
 
-**Order of work.** The primary judge's pool labels were committed (`bb8497a`) before the ESCI sample existed. The
-ESCI sample was committed (`a6c6d1d`) before any judge saw it. The judge's ESCI answers were committed
-(`b597b5b`) before they were scored. The prompt was never changed after the rubric was approved.
+**Order of work.** The primary judge's pool labels were committed (`bb8497a`) before the ESCI sample
+existed. The ESCI sample was committed (`a6c6d1d`) before any judge saw it. The primary judge's ESCI
+answers were committed (`b597b5b`) before they were scored. The prompt was never changed after the
+rubric was approved. One parsing change came later (`8af8809`): Gemma sometimes ends its JSON with a
+stray code fence, which the parser first rejected. Claude's and Gemini's answers parse the same
+either way, and Claude's label files are byte-identical before and after.
 
 ## ESCI check
 
@@ -88,38 +95,59 @@ Confusion matrix, human ESCI grade in rows, judge in columns:
 As relevant or not (grade 2 or 3), the judge finds 123 of the 184 pairs humans marked relevant and
 adds 32 they did not.
 
-**Second judge on ESCI: NOT_RUN.** Its 61 calls did not fit in the daily quota, and the pool came
-first. So Gemini's agreement with human labels is unknown, and its labels serve only as a
-sensitivity check.
+**All three judges on the same 332 test pairs** (reports at `ca89ad4`):
+
+| Judge | Weighted κ (95% interval) | Exact agreement | Judge minus human | Unsure |
+|---|---|---|---|---|
+| Claude Opus 5.5 | **0.601** (0.411 to 0.749) | 53.9% | −0.06 | 40 |
+| Gemini 3.6 Flash | 0.631 (0.461 to 0.751) | 54.5% | −0.02 | 1 |
+| Gemma 4 31B | 0.574 (0.384 to 0.718) | 58.7% | −0.01 | 6 |
+
+The intervals overlap almost entirely, so none of the three judges is measurably better than the
+others. All three share the same pattern: generous to pairs humans called irrelevant (Claude and
+Gemini grade 40 of 83 as 1; Gemma grades 49 of 83 above 0, 7 of them as 3) and strict with exact
+pairs (31, 32 and 28 of 100 graded below 3).
 
 ## Pool labels
 
 | Pool | Rows | Judged | 0 / 1 / 2 / 3 | Unsure |
 |---|---|---|---|---|
 | Main, `llm_labels_claude-opus-5-5.csv` | 945 | 871 (74 rows of four no-text queries stay blank, as under the rules) | 319 / 130 / 63 / 359 | 5 |
-| Main, second judge, `llm_labels_gemini-3.6-flash.csv` | 945 | 862: 37 of 41 queries. The daily quota stopped it before U01, U02, U03 and U05 (9 rows), which stay blank | 257 / 141 / 94 / 370 | 3 |
+| Main, `llm_labels_gemini-3.6-flash.csv` | 945 | 871 | 258 / 141 / 94 / 378 | 3 |
+| Main, `llm_labels_gemma-4-31b-it.csv` | 945 | 871 | 310 / 96 / 154 / 311 | 0 |
 | Extra queries, `llm_labels_extra_claude-opus-5-5.csv` | 509 | 509 | 299 / 42 / 66 / 102 | 0 |
+| Extra queries, `llm_labels_extra_gemini-3.6-flash.csv` | 509 | 509 | 283 / 53 / 49 / 124 | 0 |
+| Extra queries, `llm_labels_extra_gemma-4-31b-it.csv` | 509 | 509 | 267 / 58 / 61 / 123 | 0 |
 
-## Agreement between label sets on the main pool
+## Agreement between label sets
 
-| Pair | Rows | Queries | Weighted κ (95% interval) | Exact agreement | Second minus first |
-|---|---|---|---|---|---|
-| Claude vs rules | 871 | 41 | 0.981 (0.969 to 0.991) | 93.9% | −0.03: rules lower on 39 rows, higher on 14 |
-| Claude vs Gemini | 862 | 37 | 0.945 (0.920 to 0.965) | 81.8% | +0.15: Gemini higher on 143 rows, lower on 14 |
-| Gemini vs rules | 862 | 37 | 0.932 (0.903 to 0.956) | 77.8% | −0.18: rules lower on 172 rows, higher on 19 |
+Main pool, 871 rows over 41 queries:
 
-**Gemini is the more lenient judge.** It gives 1 to 71 rows Claude graded 0 and 2 to 50 rows Claude
-graded 1. Every disagreement involves grade 1 or 2; no row is 0 for one judge and 3 for the other.
+| Pair | Weighted κ (95% interval) | Exact agreement | Second minus first |
+|---|---|---|---|
+| Claude vs rules | 0.981 (0.969 to 0.991) | 93.9% | −0.03 |
+| Claude vs Gemini | 0.946 (0.922 to 0.966) | 82.0% | +0.15: Gemini higher on 143 rows, lower on 14 |
+| Claude vs Gemma | 0.947 (0.920 to 0.967) | 82.7% | +0.01: higher on 79, lower on 72 |
+| Gemini vs Gemma | 0.951 (0.923 to 0.973) | 84.8% | −0.15 |
+| Gemini vs rules | 0.932 (0.905 to 0.957) | 78.1% | −0.18 |
+| Gemma vs rules | 0.929 (0.896 to 0.955) | 78.0% | −0.04 |
+
+Extra queries, 509 rows over 20 queries: Claude vs Gemini 0.964, Claude vs Gemma 0.953, Gemini vs
+Gemma 0.973.
+
+**Gemini is the most lenient judge.** It gives 1 to 71 rows Claude graded 0 and 2 to 50 rows Claude
+graded 1. Gemma uses grade 2 most (154 rows against 63 and 94).
 
 **Agreement on the pool is far higher than on ESCI (0.60).** The pool is mostly clear-cut: 78% of
 Claude's pool grades are 0 or 3. The ESCI test pairs were stratified to between 20% and 30% per
-class, so they hold many more of the middle cases where judges differ. Gemini vs rules is the
-independent check here: Gemini never saw the rules.
+class, so they hold many more of the middle cases where judges differ. Gemini and Gemma against the
+rules are the independent checks here: neither saw the rules.
 
 ## What this limits
 
 - **κ = 0.60 is moderate agreement**, measured on Amazon products, not on this Flipkart catalogue.
-  The interval is wide (0.41 to 0.75) because the 332 pairs come from only 61 queries.
+  The interval is wide (0.41 to 0.75) because the 332 pairs come from only 61 queries. The other two
+  judges land in the same range, so a different model would not have done clearly better.
 - **The primary judge is not blind to the study.** It is the coding assistant used on this branch:
   it wrote the judge, the significance tests and the `vector_exact` fix, ran the rule labels and
   their scores before judging, and knew which modes were being compared. It never saw a row's mode,
@@ -128,7 +156,9 @@ independent check here: Gemini never saw the rules.
   ([relevance_labels.md](relevance_labels.md)).
 - **It also wrote the 20 extra queries**, so it knew what each one meant when it judged them.
 - **The ESCI prompts are smaller** than the pool's: at most 10 listings per call, against 1 to 40.
-- **Both models may have seen ESCI in training.** It is a public dataset.
+- **All three models may have seen ESCI in training.** It is a public dataset.
+- **The free-tier judges ran on several keys.** The answers record the model, not the key, and every
+  response reports the requested model version.
 - **The ESCI sample is clustered.** Exact pairs filled their quota from the first queries in hash
   order, so some queries give many pairs; the interval resamples whole queries for this reason.
 - **No `tune` pairs are Exact**, which did not matter because nothing was tuned.
@@ -144,9 +174,12 @@ python -m pipelines.catalog.judge esci --model claude-opus-5-5 --part test \
 # Pool labels from the recorded answers
 python -m pipelines.catalog.judge pool --model claude-opus-5-5 --pool pool_v2.csv \
     --cache contracts/data/catalog/llm_answers_claude-opus-5-5.jsonl --out labels.csv
-# Second judge (calls Gemini; GEMINI_API_KEY must be set)
-python -m pipelines.catalog.judge pool --model gemini-3.6-flash --pool pool_v2.csv --out gemini.csv
-python -m pipelines.catalog.judge agree --labels A.csv B.csv C.csv --out agreement.json
+# Second and third judges from their recorded answers (no key needed once every answer is recorded)
+python -m pipelines.catalog.judge esci --model gemini-3.6-flash --part test \
+    --cache contracts/data/catalog/llm_answers_gemini-3.6-flash.jsonl --out esci_gemini.json
+python -m pipelines.catalog.judge pool --model gemma-4-31b-it --pool pool_v2.csv \
+    --cache contracts/data/catalog/llm_answers_gemma-4-31b-it.jsonl --out gemma.csv
+python -m pipelines.catalog.judge agree --labels A.csv B.csv C.csv D.csv --out agreement.json
 ```
 
 `judge views` writes the exact prompts a judge must answer, for a model that is not called through
