@@ -461,9 +461,14 @@ def label_pool(judge, pool, out):
     """Same file shape as the rule labels. Queries with no text stay unjudged, as there."""
     with Path(pool).open(encoding="utf-8", newline="") as stream:
         rows = list(csv.DictReader(stream))
-    results, versions = {}, set()
+    results, versions, stopped = {}, set(), []
     for query, constraints, query_rows, _ in pool_batches(pool):
-        entry, grades = judge.grade(query, constraints, query_rows)
+        try:
+            entry, grades = judge.grade(query, constraints, query_rows)
+        except QuotaExhausted:
+            # Cached queries still count; the rest stay blank until a rerun after the reset.
+            stopped.append(query_rows[0]["query_id"])
+            continue
         versions.add(entry["model_version"])
         for number, row in enumerate(query_rows, 1):
             if number in grades:
@@ -485,7 +490,12 @@ def label_pool(judge, pool, out):
                     else ("unsure: " if found[1] else "") + found[2],
                 }
             )
-    return {"rows": len(rows), "judged": len(results), "label_source": source}
+    return {
+        "rows": len(rows),
+        "judged": len(results),
+        "label_source": source,
+        "quota_unjudged_queries": stopped,
+    }
 
 
 def compare_labels(paths):

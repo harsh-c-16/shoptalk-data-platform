@@ -209,6 +209,19 @@ def test_pool_labels_keep_the_rule_file_shape(tmp_path):
     assert report["labels.csv vs other.csv"]["mean_difference"] == pytest.approx(-0.5)
 
 
+def test_daily_quota_leaves_the_remaining_queries_blank(tmp_path):
+    class OutOfQuota(FakeJudge):
+        def grade(self, query, constraints, listings):
+            raise judge.QuotaExhausted("fake: free-tier daily quota used up")
+
+    pool = write_pool(tmp_path / "pool.csv")
+    out = tmp_path / "labels.csv"
+    summary = judge.label_pool(OutOfQuota(), pool, out)
+    assert summary["judged"] == 0 and summary["quota_unjudged_queries"] == ["Q1"]
+    with out.open(encoding="utf-8", newline="") as stream:
+        assert [row["label"] for row in csv.DictReader(stream)] == ["", "", "", ""]
+
+
 def test_recorded_answers_replay_through_the_prompts_views_writes(tmp_path):
     pool = write_pool(tmp_path / "pool.csv")
     cache, views, out = tmp_path / "answers.jsonl", tmp_path / "views.jsonl", tmp_path / "l.csv"
