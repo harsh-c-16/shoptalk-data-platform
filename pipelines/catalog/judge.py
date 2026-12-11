@@ -106,7 +106,8 @@ def batch_prompt(query, constraints, listings):
 def parse_grades(text, count):
     """{item number: (grade, unsure, reason)}; anything malformed stays out and so unjudged."""
     try:
-        entries = json.loads(text)["grades"]
+        # raw_decode ignores trailing text: Gemma sometimes closes its JSON with a stray ``` fence.
+        entries = json.JSONDecoder().raw_decode(str(text).strip())[0]["grades"]
     except (TypeError, ValueError, KeyError):
         return {}
     grades = {}

@@ -61,6 +61,10 @@ def test_prompt_shows_only_listing_fields_and_the_rubric_without_scope():
         ),
         ("not json", {}),
         ('{"other": 1}', {}),
+        (
+            ' {"grades":[{"item":2,"grade":0,"unsure":false,"reason":"r"}]}\n```',
+            {2: (0, False, "r")},
+        ),
     ],
 )
 def test_malformed_answers_stay_unjudged(text, expected):
