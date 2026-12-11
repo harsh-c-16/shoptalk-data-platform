@@ -8,16 +8,19 @@ clients and no outbox write, because Aditya's library is not available yet. Use 
 compare variants on this machine, not as absolute service capacity. The official runs through
 Jaineel's runner are still NOT_RUN.
 
-**Storage.** Sections 1–6 ran with PostgreSQL's data directory on a RAM filesystem (`tmpfs`), which I
+**Storage.** Sections 1–6, apart from the rechecks 2a, 2b and 6a, ran with PostgreSQL's data directory on a RAM filesystem (`tmpfs`), which I
 noticed only after the first write-up, so those runs carry no real disk cost. I repeated import and
 search on the SSD in section 2a. Every conclusion held, but price updates gain far less from P1 on
-real storage. W-ANALYTICS stores its Parquet files on the SSD.
+real storage. W-ANALYTICS stores its Parquet files on the SSD. On 11 December I re-measured search and
+HNSW on the SSD with the full protocol at the current code (sections 2b and 6a); the decisions held.
 
 Evidence commit is `deb084d` for sections 1–6. Sections 2a and 7 ran at `c4ce74d`, the hash in their
 `summary.json`, a local commit since squashed into the one that added this paragraph with the same
 code. After `deb084d`,
 `candidate_count` changed meaning (see [handoff.md](handoff.md#review-of-your-workflow-against-the-real-service));
-that field plays no part in any result here, and hits and ranking did not change. Raw results stay in
+that field plays no part in any result here, and hits and ranking did not change. Sections 2b and 6a
+ran at `cdf16cf`. The search run started at `b597b5b`; the two commits made while it ran changed only
+the LLM judge and label files. Section 8b's rankings come from `25ba082` and 8c's from `bb8497a`. Raw results stay in
 the ignored `artifacts/experiments/` directory, and the commands at the end regenerate them.
 Expectations below come from the design stage. A trial run had already shown rough import and index
 numbers, so they were not blind predictions.
@@ -28,11 +31,11 @@ numbers, so they were not blind predictions.
 |---|---|---|---|
 | Statistics when a load becomes ready | **Keep** (bug fix) | First-minute search 133 → 29 ms | About 0.9 s per import, 33 ms on stock |
 | I1, COPY into staging | **Adopt** | Staging 3.07 → 0.99 s, same digest | None measured |
-| O2, category and price B-tree | **Adopt, for typical latency only** | Lexical p50 42.7 → 13.5 ms; p95 unchanged | 0.48 MB, 0.8 s build |
+| O2, category and price B-tree | **Adopt, for typical latency only** | Lexical p50 42.7 → 13.5 ms in RAM; 34.3 → 14.9 ms on the SSD at the current code (2b); p95 about unchanged | 0.48 MB, 0.8 s build |
 | P1, reused sessions | **Owner-run finding only.** It is outside the frozen matrix, and Jaineel's runner requires reuse off for W-SEARCH, so C-BEST gets O2 alone | Capacity 111 → 370 searches/s with O2 | Idle sessions held open |
 | F-COMPACT | **Adopt** | Q1 1,023 → 10 ms warm, 1,853 → 19 ms cold; 11,146 → 91 files; same results | 29 s per run |
 | F-PARTITION, date and type partitions | **Keep existing layout**; a trade-off | Cold Q5 23% faster, cold Q1 and Q6 slower; warm about level | None measured |
-| HNSW (R-ANN) | **Do not adopt** at this size | Full-search p50 level, p95 worse, recall 0.906 | 37 MB, 1.75 s build |
+| HNSW (R-ANN) | **Do not adopt** at this size | Full-search p50 level, p95 worse, recall 0.906 in RAM; on the SSD (6a) p95 8% worse, recall 0.886, but p99 better | 37 MB, 1.75 s build |
 
 ## 1. A bug found by the measurements: no statistics after a load
 
@@ -125,6 +128,52 @@ differences and 35 of 50 queries more than 10% faster under O2 in each mode, as 
 slower but keeps the same ranking, and I1's advantage grows slightly: 22% against 17% in total. **Price
 updates are the real correction:** P1 is about 3.4× faster on the SSD against 10× in RAM, because each
 commit now waits for a real disk flush. Quote the SSD figure. O2's update cost does not show on the SSD.
+
+## 2b. Re-measurement on the SSD at the current code (11 December)
+
+Sections 2a and 3 ran before teammates changed the search path, and 2a used 10 executions instead of
+30. I reran W-SEARCH with the full protocol (30 executions per query, 3 repetitions) at `cdf16cf`.
+
+**Storage:** PostgreSQL 18.6 with its data directory on the host's NVMe SSD (ext4), `fsync` on,
+default settings except `max_wal_size = 256MB` instead of 1 GB. The disk had about 1.5 GB free when the
+run started, and that setting changes checkpoints during loads, not reads. `--out` was on tmpfs.
+
+What changed in the code since sections 2a and 3:
+
+- `628abeb` (Vichitr, 13 November): lexical ranking now selects the eligible rows in a materialized
+  CTE before text matching.
+- Ranking now applies the product-type restriction from `product_types.py` in every mode, and hits
+  carry `image_urls`.
+- `156bcc9` (mine): `EXPLAIN` now runs the service's own ranking statement, restriction included, so
+  the index-use counts describe what the service actually runs.
+
+So this measures the current code on the SSD. It is not a storage-only comparison; 2a remains that.
+
+| All queries, client ms, B0 / O2 / P1 / O2+P1 | Section 3: RAM, `deb084d` | 2a: SSD, 10 executions | Now: SSD, `cdf16cf` |
+|---|---|---|---|
+| `filter_only` p50 | 31.2 / 11.7 / 20.9 / 4.7 | 31.8 / 12.1 / 21.7 / 4.7 | 32.7 / 12.5 / 22.0 / 5.6 |
+| `filter_only` p95 | 40.6 / 40.8 / 28.6 / 26.4 | 42.0 / 41.3 / 29.5 / 27.5 | 47.4 / 43.1 / 30.6 / 31.3 |
+| `filter_only` p99 | 54.2 / 56.3 / 43.1 / 44.8 | 58.4 / 58.3 / 46.1 / 47.2 | 67.6 / 65.2 / 55.6 / 60.6 |
+| `lexical` p50 | 42.7 / 13.5 / 32.0 / 4.9 | 44.3 / 13.4 / 33.2 / 5.2 | 34.3 / 14.9 / 23.0 / 7.0 |
+| `lexical` p95 | 54.9 / 54.8 / 42.9 / 41.6 | 55.6 / 56.8 / 43.5 / 42.3 | 48.4 / 47.9 / 36.6 / 43.9 |
+| `lexical` p99 | 56.0 / 56.3 / 43.7 / 50.4 | 58.9 / 59.1 / 45.8 / 52.7 | 75.1 / 70.2 / 59.1 / 64.8 |
+
+Each figure is the median of the 3 repetitions; `summary.json` has the minimum and maximum. Price
+update p50 by repetition: B0 7.02–7.26 ms, O2 7.16–7.45 ms, P1 1.72–1.77 ms, O2+P1 1.76–1.81 ms.
+0 hard-filter violations and 0 result differences between variants. Under O2, 35 of 50 queries use the
+index in each mode.
+
+**Conclusion: O2's typical-latency gain holds on the SSD at the current code**: p50 is 2.6× lower for
+`filter_only` (32.7 → 12.5 ms) and 2.3× lower for `lexical` (34.3 → 14.9 ms). p95 still barely moves
+(47.4 → 43.1 and 48.4 → 47.9 ms). Two differences from before are not explained by storage:
+
+- `lexical` B0 p50 is 8.4 ms lower than in section 3, while `filter_only` is level. The lexical rewrite
+  in `628abeb` is the likely cause; I did not test it separately.
+- p99 is 9 to 19 ms higher than in section 3 in every mode and variant. I did not isolate why. Each
+  p99 rests on the slowest 15 of 1,500 searches per repetition.
+
+P1 and O2+P1 price updates are within 0.05 ms of 2a. B0 and O2 updates are about 1 ms slower than in 2a (7.0–7.5 against
+5.8–6.8 ms).
 
 ## 3. W-SEARCH: B0, O2 and P1 on the real catalogue
 
@@ -287,6 +336,47 @@ used. **Keep exact retrieval at this catalogue size.** If R-ANN runs officially,
 `ef=200` adds only 0.007 recall. This does not rule out HNSW on a much larger catalogue: the 10×
 fixture has no vectors, so that was not measured.
 
+## 6a. Re-measurement on the SSD at the current code (11 December)
+
+Same storage and commit as section 2b: `cdf16cf`, data directory on the NVMe SSD,
+`max_wal_size = 256MB`. The frozen vectors are byte-identical to section 6 (output hash
+`fd698508…`). Since section 6, Jaineel's `5e0db74` (14 November) runs the encoder on one thread, so
+encoding took 655.7 s against 182.9 s and query encoding p50 is 2.7 ms against 2.3 ms. The
+product-type restriction described in 2b applies here too.
+
+Vector branch only, database time:
+
+| Group | Exact p50 / p95 | ef=40 p50 / p95, recall | ef=100 p50 / p95, recall | ef=200 p50 / p95, recall |
+|---|---|---|---|---|
+| All | 19.9 / 36.6 | 3.2 / 58.4, 0.859 | 3.8 / 60.5, 0.886 | 4.3 / 58.1, 0.921 |
+| Broad | 22.1 / 62.1 | 2.9 / 4.0, 0.912 | 3.4 / 4.9, 0.912 | 3.8 / 6.0, 0.947 |
+| Selective | 19.0 / 25.1 | 3.1 / 36.8, 0.796 | 3.6 / 35.6, 0.863 | 4.2 / 35.0, 0.882 |
+| Few | 17.7 / 19.7 | 56.3 / 63.9, 0.867 | 56.5 / 64.1, 0.867 | 55.8 / 63.8, 0.956 |
+| Zero | 17.2 / 19.2 | 54.8 / 66.4, – | 55.5 / 65.6, – | 53.7 / 64.9, – |
+
+Underfilled queries: 3.3%, 2.4% and 0.8% overall; 20%, 20% and 6.7% for the few-results group.
+0 hard-filter violations; 46 of 46 queries used the index in every repetition.
+
+Full search including query encoding, at `ef=100`. Pooled over 3 repetitions, with the range of the
+per-repetition values:
+
+| Metric | R-EXACT | R-ANN |
+|---|---|---|
+| Client p50 | 68.2 (65.9–69.7) | 66.0 (65.6–66.4) |
+| Client p95 | 102.5 (95.5–104.5) | 110.6 (107.6–112.4) |
+| Client p99 | 181.0 (167.8–186.5) | 117.7 (115.2–121.8) |
+| Rank p50 / p95 | 30.8 / 61.2 | 25.4 / 70.3 |
+| Query encoding p50 | 2.7 | 2.7 |
+
+Hybrid top-5 overlap with exact: 0.921. HNSW index: 36.9 MB, 1.87 to 2.01 s to build.
+
+**Conclusion: the decision holds on the SSD.** p50 is level, and HNSW's p95 is 8% worse, with
+per-repetition ranges that do not overlap. Recall@5 at `ef=100` is 0.886 against 0.906 in section 6.
+Each repetition builds a new graph and the filters changed, so the two recall figures are not strictly
+comparable. **One result reverses:** exact search's p99 is now 181 ms against 118 ms for HNSW, where
+section 6 had 131 against 117. I did not isolate why. Keep exact retrieval at this catalogue size; if
+p99 becomes the target, measure again.
+
 ## 7. W-ANALYTICS: F-COMPACT and F-PARTITION
 
 **Expectation:** compaction helps queries that touch many Silver files. Partitioning helps only
@@ -331,6 +421,8 @@ tests small-file overhead, not behaviour at the target size.
 
 ## 8. Search quality (NDCG@5)
 
+### 8a. Original pool, rule labels (2 November)
+
 The labels are **rule-derived, not manual**, and Jaineel decided these scores are **diagnostic only**.
 Read [relevance_labels.md](relevance_labels.md) before quoting them.
 
@@ -345,6 +437,95 @@ Read [relevance_labels.md](relevance_labels.md) before quoting them.
 `hybrid_exact` clearly beat it. **No ranking between `lexical`, `hybrid_exact` and `hybrid_ann` is
 claimed:** they swap places between dev and held-out, with only 10 to 23 queries in each column, and
 7 of `hybrid_ann`'s 192 results are unjudged and count as 0.
+
+### 8b. Refreshed pool, LLM-judged labels and paired tests (11 December)
+
+**Labels:** LLM-judged labels, checked against ESCI human labels (κ = 0.60); see
+[llm_judge.md](llm_judge.md). The rule labels and a second LLM judge are rerun as sensitivity checks.
+Like 8a, these scores are not an official evaluation result.
+
+**Expectation:** hybrid beats lexical, because embeddings match meaning and not only words.
+
+Rankings come from one run at `25ba082` on the 945-row refreshed pool. Every query is paired across
+modes, and the 36 queries with at least one relevant result are pooled, dev and held-out together.
+`vector_exact` was not pooled: 45 of its 182 top-5 results are unjudged and count as 0, so its score
+is a lower bound.
+
+| Mode, mean NDCG@5 | Claude labels (36 queries) | Rule labels (36) | Gemini labels (33) |
+|---|---|---|---|
+| `filter_only` | 0.311 | 0.307 | 0.277 |
+| `lexical` | 0.873 | 0.868 | 0.831 |
+| `vector_exact` | 0.657 | 0.669 | 0.611 |
+| `hybrid_exact` | 0.881 | 0.880 | 0.849 |
+| `hybrid_ann` | 0.858 | 0.863 | 0.832 |
+
+Three contrasts were fixed (`846b549`) before the LLM-judged labels existed, though after the
+rule-label scores in 8a were known. Paired bootstrap 95% interval
+(10,000 resamples), sign-flip permutation test (exact when 16 or fewer differences are non-zero,
+otherwise 100,000 random flips), Holm correction across the three. Claude labels:
+
+| Contrast | Mean difference | 95% interval | Better / worse / tied | p | Holm p | Smallest detectable difference | Queries for a 0.05 difference |
+|---|---|---|---|---|---|---|---|
+| `hybrid_exact` − `lexical` | +0.007 | −0.035 to +0.050 | 5 / 5 / 26 | 0.74 | 1.00 | 0.060 | 52 |
+| `hybrid_ann` − `hybrid_exact` | −0.023 | −0.091 to +0.025 | 1 / 4 / 31 | 0.56 | 1.00 | 0.086 | 106 |
+| `lexical` − `filter_only` | **+0.563** | +0.424 to +0.694 | 27 / 0 / 9 | 0.00001, the smallest possible with 100,000 flips | **0.00003** | 0.194 | – |
+
+The smallest detectable difference is for 80% power at α = 0.05 with this spread of differences;
+the last column is the number of queries needed to detect 0.05. Both are planning figures, not the
+power of these tests.
+
+**Sensitivity: no conclusion changes.** With the rule labels and with Gemini's labels, each contrast
+has the same sign and the same significance call. Gemini's run covers 33 queries because its daily
+quota stopped it before four few-result queries.
+
+**Conclusion: the expectation is not shown on these queries.** Only `lexical` over `filter_only` is
+significant. `hybrid_exact` and `lexical` tie on 26 of 36 queries, and 23 of 36 queries score 1.0 under
+`lexical`, `hybrid_exact` and `hybrid_ann` alike, so the set is too easy to separate them. Detecting a
+0.05 difference between hybrid and lexical would take about 52 queries of this spread; detecting one
+between HNSW and exact, about 106.
+
+**Error analysis.**
+
+- **By query group:** every mode scores 1.0 on the 5 few-result queries. Selective queries (12) are
+  near the ceiling: `lexical` 1.000, `hybrid_exact` 0.975, `hybrid_ann` 0.967. Only the 19 broad
+  queries leave room: 0.760, 0.789 and 0.751.
+- **B11 ("laptop skin", computers, 572 eligible) is the whole HNSW gap.** `hybrid_exact` scores 1.0
+  with five laptop skins; `hybrid_ann` scores 0.0 with three laptop batteries and two USB lights. The
+  HNSW branch's top 100 shares nothing with the exact branch's top 100, and 14 listings with the
+  lexical branch's. Without B11, `hybrid_ann` − `hybrid_exact` is +0.005 instead of −0.023. This is
+  one query, so it does not measure how often HNSW misses like this. Over all queries, recall@5 was
+  0.906 in section 6 and 0.886 in section 6a.
+
+### 8c. 20 harder queries (11 December)
+
+The main set ties at the ceiling, so I added 20 queries written to need meaning rather than words: 5
+paraphrases ("scent for men"), 5 use cases ("stop my phone screen from cracking"), 5 typos ("laptop
+bagg") and 5 Hinglish ("chandi ki angoothi"). They are in `contracts/data/catalog/queries_extra.json`,
+committed (`fcffa7c`) before any search ran on them, with no filters, all in one split. They were pooled
+(509 rows) and judged the same way. X17 has no relevant result, so 19 are scored. Only the Claude
+labels exist: the rules have no key for these queries, and Gemini's quota ran out first.
+
+| Mode, mean NDCG@5 | All (19) | Paraphrase (5) | Use case (5) | Typo (5) | Hinglish (4) |
+|---|---|---|---|---|---|
+| `filter_only` | 0.024 | 0.000 | 0.089 | 0.000 | 0.000 |
+| `lexical` | 0.439 | 0.429 | 0.598 | 0.385 | 0.321 |
+| `vector_exact` | 0.350 | 0.563 | 0.141 | 0.345 | 0.352 |
+| `hybrid_exact` | **0.603** | 0.670 | 0.601 | 0.455 | 0.704 |
+| `hybrid_ann` | 0.601 | 0.639 | 0.611 | 0.469 | 0.704 |
+
+`vector_exact` has 42 unjudged results out of 100 here, so its score is again a lower bound.
+
+| Contrast | Mean difference | 95% interval | Better / worse / tied | p | Holm p |
+|---|---|---|---|---|---|
+| `hybrid_exact` − `lexical` | +0.163 | +0.034 to +0.300 | 11 / 4 / 4 | 0.028 | 0.057 |
+| `hybrid_ann` − `hybrid_exact` | −0.002 | −0.022 to +0.013 | 2 / 2 / 15 | 0.88 | 0.88 |
+| `lexical` − `filter_only` | **+0.416** | +0.268 to +0.570 | 14 / 0 / 5 | 0.0001 | **0.0004** |
+
+**Conclusion: hybrid is ahead of lexical on these queries, but not significantly after correction.**
+The gap is 0.163 against 0.007 on the main set, and the interval excludes zero, but the Holm p-value
+is 0.057. The gain is largest for Hinglish and paraphrases and close to zero for use cases.
+Two limits: the judge also wrote these queries, so it knew what each one meant, and 19 queries are
+few. HNSW and exact remain level.
 
 ## Reproducing
 
@@ -361,6 +542,25 @@ python -m analytics.queries.experiment --out artifacts/experiments/w-analytics -
 ```
 
 Run these with PostgreSQL and `--out` on real storage. Eviction does nothing on a RAM filesystem.
+Sections 2b and 6a ran the `search` and `ann_experiment` commands above as written, with PostgreSQL on
+the SSD; their `--out` held only result files, on tmpfs. Sections 8b and 8c:
+
+```bash
+python -m pipelines.catalog.relevance score --namespace NS --labels contracts/data/catalog/rule_labels.csv \
+    --modes filter_only,lexical,vector_exact,hybrid_exact,hybrid_ann --out ndcg_rules_pool_v2.json
+python -m pipelines.catalog.significance compare --run ndcg_rules_pool_v2.json \
+    --labels contracts/data/catalog/llm_labels_claude-opus-5-5.csv \
+    contracts/data/catalog/llm_labels_gemini-3.6-flash.csv contracts/data/catalog/rule_labels.csv \
+    --out significance_main.json
+python -m pipelines.catalog.relevance score --namespace NS \
+    --labels contracts/data/catalog/llm_labels_extra_claude-opus-5-5.csv \
+    --queries contracts/data/catalog/queries_extra.json \
+    --modes filter_only,lexical,vector_exact,hybrid_exact,hybrid_ann --out ndcg_extra_claude.json
+python -m pipelines.catalog.significance compare --run ndcg_extra_claude.json \
+    --labels contracts/data/catalog/llm_labels_extra_claude-opus-5-5.csv \
+    --queries contracts/data/catalog/queries_extra.json --out significance_extra.json
+python -m pipelines.catalog.significance branches --namespace NS --query B11 --out b11.json
+```
 
 Each `summary.json` records the commit and whether the tree was clean. `query_results.parquet` holds
 the raw timings and returned SKUs, and `plans/` holds `EXPLAIN (ANALYZE, BUFFERS)` per query.

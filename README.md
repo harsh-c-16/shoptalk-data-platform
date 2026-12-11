@@ -87,10 +87,11 @@ repetitions and limits.
 | Whole system under load | 1 to 32 concurrent shoppers, full purchase flow | About **2.2-2.7 purchases/s**, **0 failed purchases**; catalogue search p50 **106 ms**; after the load, 818 orders, stock on 288 products and all Gold rows reconcile exactly | [Load, stress and failure tests](docs/harsh/LOAD_AND_STRESS_TEST.md) |
 | Failure and recovery | Analytics pause, lost response, payment decline, saga crash, late payment, refund, last-unit race, duplicate delivery | **8 of 8 passed, 97 of 97 independent checks** | [Load, stress and failure tests](docs/harsh/LOAD_AND_STRESS_TEST.md), [failure demos](docs/jaineel/FAILURE_DEMOS_2026_11_14.md) |
 | Catalogue import | Row-by-row `INSERT` vs `COPY` | Staging **3.74 → 1.13 s**, whole import **11.81 → 9.26 s**, identical output | [Import comparison](docs/harsh/IMPORT_COMPARISON.md) |
-| Search indexing | No index vs category + price B-tree | Lexical search p50 **42.7 → 13.5 ms** (p95 unchanged) | [M2 experiments](docs/harsh/experiments.md) |
+| Search indexing | No index vs category + price B-tree | Lexical search p50 **34.3 → 14.9 ms** on the SSD at the current code, first measured 42.7 → 13.5 ms in RAM (p95 about unchanged) | [M2 experiments](docs/harsh/experiments.md) |
 | Index type per query | B-tree vs hash vs none, category + price | **1.295 ms** vs 2.610 ms vs 4.160 ms; BRIN wins only on price-sorted data | [Presentation comparison](docs/jaineel/PRESENTATION_COMPARISON.md) |
 | Lakehouse layout | Many small Parquet files vs compaction | **11,146 → 91 files**; query 1,023 → 10 ms warm, 1,853 → 19 ms cold, same results | [M2 experiments](docs/harsh/experiments.md) |
-| Vector index | Exact search vs HNSW | Not adopted at this size: p95 worse, recall 0.906 | [M2 experiments](docs/harsh/experiments.md) |
+| Vector index | Exact search vs HNSW | Not adopted at this size: p95 worse, recall 0.906 in RAM and 0.886 on the SSD | [M2 experiments](docs/harsh/experiments.md) |
+| Search quality | Unranked filter vs keyword vs hybrid (keyword + embeddings), NDCG@5 on LLM-judged labels, checked against ESCI human labels (κ = 0.60) | Keyword beats unranked by **+0.56** (significant). Hybrid ties keyword on 36 main queries; **+0.16** on 19 harder queries, not significant after correction (Holm p 0.057) | [M2 experiments §8](docs/harsh/experiments.md#8-search-quality-ndcg5), [LLM judge](docs/harsh/llm_judge.md) |
 | Streaming correctness | Duplicate delivery, out-of-order stock, late event, malformed record | One logical effect per event, newer stock kept, late window corrected, bad record quarantined | [Presentation comparison](docs/jaineel/PRESENTATION_COMPARISON.md) |
 
 Known limits, also measured: PostgreSQL (0.5 CPU in the prototype) is the main bottleneck; under

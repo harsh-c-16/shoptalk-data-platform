@@ -3,13 +3,39 @@
 **Author:** Harsh Chaudhari (B24CM1027)
 **Role:** M2: catalogue, retrieval, quotes, stock read model, Parquet compaction and query benchmarks
 **Brief:** [05_HARSH_CHAUDHARI.md](../specs/05_HARSH_CHAUDHARI.md)
-**Status date:** 16 November 2026
+**Status date:** 11 December 2026
 **Branch:** merged to `main` in PRs #3, #4, #8 and #10; later work is on `harsh` until merged
 
 Results: [experiments.md](experiments.md). What teammates need: [handoff.md](handoff.md). How the
 relevance labels were made: [relevance_labels.md](relevance_labels.md).
 
 `Real` means checked against real PostgreSQL, the real source file or the real publisher.
+
+## 11 December: search quality and SSD re-measurement
+
+Local branch `harsh/search-eval`, not pushed:
+
+- **Fix:** `vector_exact` no longer reports `exhausted` before every eligible listing is returned
+  (`edb9d67`, with a test that failed before the fix).
+- **Refreshed relevance pool:** 945 rows at `25ba082`, `hybrid_ann` pooled, every earlier row kept;
+  per-query rankings saved. [relevance_labels.md](relevance_labels.md)
+- **LLM-judged labels, checked against ESCI human labels (κ = 0.60** on 332 test pairs over 61
+  queries). Second judge Gemini 3.6 Flash: 37 of 41 queries before its daily quota ran out; κ 0.94
+  with the primary judge and 0.93 with the rules. Gemini's own ESCI check is NOT_RUN.
+  [llm_judge.md](llm_judge.md)
+- **Paired tests** ([experiments.md](experiments.md) §8b): only `lexical` over `filter_only` is
+  significant. Hybrid vs lexical and HNSW vs exact cannot be separated on these 36 queries; 23 of
+  them score 1.0 in all three modes. The rule and Gemini labels give the same conclusions.
+- **20 harder queries** (§8c), committed before any search: hybrid − lexical +0.163, interval
+  +0.034 to +0.300, Holm p 0.057.
+- **SSD re-measurement at the current code** (§§2b, 6a): O2's p50 gain holds; HNSW is still not
+  adopted, but its p99 is now better than exact's.
+- **Checks:** 91 passed, 0 skipped, in `test_judge`, `test_significance`, `test_ann_summary`,
+  `test_stress`, `test_relevance_live`, `test_search_live` and `test_vector_search_live`, against
+  PostgreSQL 18.6 on the SSD with `CATALOG_TEST_DATABASE_URL` set.
+
+`configs/evaluation.yaml` is unchanged (`label_sha256` stays unset), so none of this is an official
+evaluation result.
 
 ## 16 November: load, stress and failure tests
 
