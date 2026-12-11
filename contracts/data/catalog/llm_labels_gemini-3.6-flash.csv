@@ -932,15 +932,15 @@ S20,FK-TSHE9RVF5GFVRXF8,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query
 S20,FK-TSHECJAYBRHZHFWA,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
 S20,FK-TSHE9CGGP6VHNMZ5,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
 S20,FK-TSHDZ6S2AG6EQXZZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Matches query exactly as a men's t-shirt.
-U01,FK-SFAEEGTFKDTHTGAD,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
-U01,FK-SFAEEGTF6PZ82MFX,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
-U01,FK-ABQEJ7YQTNQGMXZV,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
-U02,FK-ABQEJ7YQTNQGMXZV,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
-U03,FK-WTBDPEWSAHZZSHB3,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+U01,FK-SFAEEGTFKDTHTGAD,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for saree falls.
+U01,FK-SFAEEGTF6PZ82MFX,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for saree falls.
+U01,FK-ABQEJ7YQTNQGMXZV,0,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,An abaya dress is completely irrelevant to saree falls.
+U02,FK-ABQEJ7YQTNQGMXZV,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for blue abaya.
+U03,FK-WTBDPEWSAHZZSHB3,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for wrist band
 U04,FK-WATEHZTQHHDMFZQZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch by Carlos.
 U04,FK-WATEHZP5RHMMCBPZ,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch by Carlos.
 U04,FK-WATEHZP4KYR8JVHP,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for watch by Carlos.
-U05,FK-WATEHVHJMDH9ME88,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
-U05,FK-WATEHVHJHMCGW3VN,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
-U05,FK-WATEHVHJSUBGKZVG,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
-U05,FK-WATEHVHJTFRSSSYK,,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,
+U05,FK-WATEHVHJMDH9ME88,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a watch.
+U05,FK-WATEHVHJHMCGW3VN,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a watch.
+U05,FK-WATEHVHJSUBGKZVG,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a watch.
+U05,FK-WATEHVHJTFRSSSYK,3,llm:gemini-3.6-flash:rubric-5d4b6e5d35d5,Exact match for a watch.
